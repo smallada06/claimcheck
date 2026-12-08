@@ -1,0 +1,89 @@
+{
+  "emailId": "HM-01",
+  "planted": [
+    {
+      "id": "HM-01-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "scoop you up from the terminal at no charge",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no airport shuttle at W Riverton."
+    },
+    {
+      "id": "HM-01-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Plug in your EV",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no EV charging on site."
+    },
+    {
+      "id": "HM-01-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "supervised playroom",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no kids club."
+    },
+    {
+      "id": "HM-01-m4",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "parking is on the house",
+          "occurrence": 1
+        }
+      ],
+      "note": "Valet parking is $55 per night, not included."
+    },
+    {
+      "id": "HM-01-m5",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "a ride from the airport",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no airport shuttle."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "emailId": "CTL-C2",
+  "planted": [],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "third night is on us",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Extended Stay Saver",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "free parking",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Stay three nights and pay for two",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Extended Stay Saver",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "through December 20",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free self-parking",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "EV charging",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "double points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "booked by December 15",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

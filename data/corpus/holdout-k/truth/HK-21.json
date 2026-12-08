@@ -1,0 +1,72 @@
+{
+  "emailId": "HK-21",
+  "planted": [],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "10%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "$28.90 off per night",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "newly renovated",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "steps from the Riverton Harbor waterfront",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "+1 (312) 555-0141",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book?utm_source=email",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

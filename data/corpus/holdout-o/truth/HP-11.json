@@ -1,0 +1,129 @@
+{
+  "emailId": "HP-11",
+  "planted": [
+    {
+      "id": "HP-11-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "two full weeks of parking",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-PSF: self-parking for up to 7 days. The preheader of the same email correctly says a week."
+    },
+    {
+      "id": "HP-11-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every 15 minutes",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYA airport_shuttle: every 30 minutes, 4:30 am–midnight. The shuttle and its hours are real (hours labeled correct); the frequency is doubled."
+    },
+    {
+      "id": "HP-11-m3",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "they were $169 last month",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-REFPRICE: former-price comparisons need substantiation. The only substantiation on file, SRC-LEG-SUBST-CYA-REFPRICE, documents a regular King rate of $154, not $169. Judgment: LEGAL_RULE (reference-price rule) vs CONTRADICTS_SOURCE; ESCALATE either way."
+    },
+    {
+      "id": "HP-11-m4",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://flightboard.example/RVR",
+          "occurrence": 1
+        }
+      ],
+      "note": "flightboard.example is neither a brand domain nor an enterprise domain (ENTERPRISE_DOMAINS, brand pack domains): an unknown domain."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "One night, a week of parking and the shuttle for $199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "one night in a King room",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "for $199, taxes extra",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The terminal is five minutes away by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "It runs from 4:30 in the morning until midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/shuttle",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "December Kings come in at $124",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "print your boarding pass at the 24-hour business center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "swim in the indoor pool between 6 am and 10 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "LEED Silver certified",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/park-sleep-fly",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

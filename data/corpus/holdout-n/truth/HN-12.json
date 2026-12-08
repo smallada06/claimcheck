@@ -1,0 +1,78 @@
+{
+  "emailId": "HN-12",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "take 10% off",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "King rooms are $134 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens rooms are $144",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "with no resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Book direct while signed in to your Marriott Bonvoy account and you'll save another 10%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Register for Holiday Double Points and earn 2X points on your stay",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a five-minute drive from the airport",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "our free shuttle runs every 30 minutes from 4:30 am to midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Outdoor parking is $12 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "The indoor pool is open 6 am to 10 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the business center prints boarding passes around the clock",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

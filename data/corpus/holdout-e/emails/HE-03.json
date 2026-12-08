@@ -1,0 +1,29 @@
+{
+  "id": "HE-03",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Airport travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "December airport stay",
+    "sendDate": "2026-11-12",
+    "bookingWindow": {
+      "start": "2026-11-12",
+      "end": "2026-11-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-05",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Take the smoother route through Riverton",
+    "preheader": "The airport shuttle and an indoor pool make travel days easier.",
+    "body": "An early flight calls for an easy arrival. Our complimentary airport shuttle runs every 30 minutes from 4:30 am to midnight, and the indoor heated pool is open from 6 am to 10 pm.\n\nA King room is $124 per night in December. Settle in with a room upgrade at check-in, subject to availability. In the morning, complimentary breakfast is yours at The Bistro.\n\nBook your room at https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

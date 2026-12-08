@@ -1,0 +1,29 @@
+{
+  "id": "HR-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton-area families",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Family Getaway",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-27"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Home for the holidays, minus the dishes",
+    "preheader": "Holiday Family Getaway: two nights, breakfast for two each morning.",
+    "body": "Picture the Okafors, three days before Christmas. They pull into the garage, normally $18 a night, and with Park & Stay the car sits free for their whole two-night visit. The kids can splash in the pool before dinner while their dad finds the 24-hour fitness center. Grandpa asked for an accessible room with a roll-in shower, at no extra charge.\n\nEach morning, breakfast for two is waiting at The Bistro. The Holiday Family Getaway runs $399 for the two nights, and nobody has to cook.\n\nGrandma asks the Whatever/Whenever desk for a restaurant tip. Late-night cocoa run? The Market is open 24/7. The coffee, by Riverton Roasters, keeps the grown-ups going, and free Wi-Fi keeps the tablets going. Dinner at The Bistro? Beer and wine for the adults. The family dog stays home, though service animals are welcome.\n\nStays run from December 18 to January 3; book by December 27.\nhttps://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

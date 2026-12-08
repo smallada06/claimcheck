@@ -1,0 +1,29 @@
+{
+  "id": "HS-04",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "All W Riverton subscribers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Black Friday Flash Sale",
+    "sendDate": "2026-11-27",
+    "bookingWindow": {
+      "start": "2026-11-27",
+      "end": "2026-12-01"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2027-03-31"
+    }
+  },
+  "email": {
+    "subject": "Black Friday: 30% off. Five days. Go.",
+    "preheader": "Prepaid, non-refundable, and worth it: stays from December 1 to March 31.",
+    "body": "Doors open Friday. They close Tuesday, December 1.\n\nThe Black Friday Flash Sale takes 30% off our Best Available Rate on stays between December 1 and March 31. Ring in New Year's Eve on the rooftop at 30% off, too. Rates are prepaid and non-refundable, so pick your dates like you mean them.\n\nHeads up: only 12 rooms left at this price.\n\nThe $35 nightly destination fee still applies on top of the sale rate, and so do taxes.\n\nWhat you get for it: a heated rooftop pool that stays open all winter, a full-service spa, DJ sets Thursday to Saturday, and city bikes on the house from 8 am to 8 pm. Bring the dog; a one-time $150 pet fee covers the stay.\n\nAnd every day in the lounge, two-for-one house cocktails from 5 to 7.\n\nGrab it: https://w-hotels.example/riverton/offers/black-friday?code=BF30\nQuestions? Call us at (312) 555-0141.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

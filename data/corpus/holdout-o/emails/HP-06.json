@@ -1,0 +1,29 @@
+{
+  "id": "HP-06",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, November",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Member Rate and Lounge Social Hour",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Members, November is calling",
+    "preheader": "10% off when you book signed in, plus two-for-one cocktails at the lounge.",
+    "body": "Members, this one's yours.\n\nSign in before you book and the Member Rate knocks 10% off. A Wonderful King this November is $289 a night, which comes to $324 with the $35 nightly destination fee, plus taxes.\n\nThen make an evening of it. Lounge Social Hour pours two-for-one house cocktails from 5 to 7 every day, and DJs take over the W Lounge Thursday through Saturday from 9 pm. Up early instead? The gym is open all 24 hours.\n\nBringing the dog? Pets are welcome for a one-time $150 fee: https://w-hotels.example/riverton/pets\n\nBack in your room, the bath amenities are by Maison Verde, and complimentary Wi-Fi reaches every corner of the hotel. Need a hand? Whatever/Whenever is on call day and night.\n\nMember rates: https://bonvoy.example/member-rates\nBook: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

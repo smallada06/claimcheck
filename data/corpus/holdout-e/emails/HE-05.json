@@ -1,0 +1,29 @@
+{
+  "id": "HE-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton weekend travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "January city weekend",
+    "sendDate": "2026-12-10",
+    "bookingWindow": {
+      "start": "2026-12-10",
+      "end": "2026-12-28"
+    },
+    "stayWindow": {
+      "start": "2027-01-05",
+      "end": "2027-01-20"
+    }
+  },
+  "email": {
+    "subject": "A fresh year, a Riverton weekend",
+    "preheader": "Rooftop swims and a weekend away.",
+    "body": "Start the new year with a Riverton weekend. Take a swim in our heated rooftop pool, then make time for the 24-hour fitness studio.\n\nBook direct while signed in and save 10% on your room. While our restaurant is renovated, enjoy a $20 food and beverage credit per night.\n\nFind your January stay at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

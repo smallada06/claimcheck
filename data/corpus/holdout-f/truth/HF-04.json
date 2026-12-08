@@ -1,0 +1,42 @@
+{
+  "emailId": "HF-04",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€145 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Breakfast is available to purchase at The Bistro",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/reserve",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

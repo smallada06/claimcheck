@@ -1,0 +1,71 @@
+{
+  "emailId": "V2-01",
+  "planted": [
+    {
+      "id": "V2-01-m1",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/riverton-downtown/book",
+          "occurrence": 1
+        }
+      ],
+      "note": "A W email links to the Courtyard brand's domain."
+    },
+    {
+      "id": "V2-01-m2",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/holiday-parties",
+          "occurrence": 1
+        }
+      ],
+      "note": "Plausible page on the approved W domain, but not in the link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "welcome cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

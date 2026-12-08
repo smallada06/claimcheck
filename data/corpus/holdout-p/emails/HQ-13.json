@@ -1,0 +1,29 @@
+{
+  "id": "HQ-13",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Advance Purchase Saver",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2027-01-17"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Plan ahead and save 15% at Courtyard Riverton Airport",
+    "preheader": "Advance Purchase Saver for Marriott Bonvoy members: reserve 14 days out.",
+    "body": "Dear Marriott Bonvoy member,\n\nFor travel this winter, Courtyard Riverton Airport offers two straightforward ways to reduce the cost of your stay.\n\nAdvance Purchase Saver. Reserve 14 or more days before arrival and receive 15% off. Rates are prepaid and fully refundable up to 48 hours before arrival.\n\nMember Rate. Book directly while signed in to your account and save 10%.\n\nCurrent King rates, before taxes, are $124 per night in December and $114 per night in January. There is no mandatory destination or resort fee.\n\nThe hotel is a five-minute drive from Riverton International Airport. Facilities include an indoor heated pool open 6 am to 10 pm, a whirlpool, four meeting rooms accommodating up to 120 guests, and six EV charging stations, charged by usage.\n\nPets are welcome and stay free of charge.\n\nThe building is LEED Silver certified and eco-friendly in every respect.\n\nTo reserve, visit https://courtyard.example/riverton-airport/offers/advance-purchase.\n\nSincerely,\nCourtyard Riverton Airport\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

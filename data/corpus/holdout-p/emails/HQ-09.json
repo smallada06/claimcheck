@@ -1,0 +1,29 @@
+{
+  "id": "HQ-09",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton families",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Family Getaway",
+    "sendDate": "2026-11-23",
+    "bookingWindow": {
+      "start": "2026-11-23",
+      "end": "2026-12-27"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Bring the whole crew downtown for the holidays",
+    "preheader": "Two nights and breakfast together every morning.",
+    "body": "The holidays are about time together, so we've kept the plan simple.\n\nOur Holiday Family Getaway is a two-night package for $399, with breakfast for two each morning at The Bistro. Stays run from December 18 into the new year, ending January 3, and you can book until December 27.\n\nA few things families tell us they appreciate:\n- Microwaves on request for late-night leftovers\n- The Market, open 24/7 for snacks and drinks\n- A coin laundry room for the inevitable spills\n- Bath goodies by Maison Verde in every room\n- Free Wi-Fi so the kids can stream while you plan\n\nAnd yes, bring the dog: four-legged family members are welcome too.\n\nAccessible rooms with roll-in showers are available at no extra cost; just mention it when you book. Self-parking in our garage is $18 a night.\n\nThinking ahead to March? Our Spring Break Family Deal already takes 20% off spring stays.\n\nReserve your dates: https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

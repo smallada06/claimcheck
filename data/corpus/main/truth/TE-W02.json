@@ -1,0 +1,76 @@
+{
+  "emailId": "TE-W02",
+  "planted": [
+    {
+      "id": "TE-W02-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "25% off",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "25% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved discount is 20%."
+    },
+    {
+      "id": "TE-W02-m2",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Summer WET Deck Series",
+          "occurrence": 1
+        }
+      ],
+      "note": "Summer offer's windows ended Sep 2026."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "welcome cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Book by December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "W Lounge",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "emailId": "V2-05",
+  "planted": [
+    {
+      "id": "V2-05-m1",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "double points",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "Winter Double Up",
+          "occurrence": 1
+        }
+      ],
+      "note": "Winter Double Up is an enterprise campaign; Courtyard Riverton Downtown declined to opt in."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$139 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$139 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no resort fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free self-parking",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "emailId": "HP-12",
+  "planted": [
+    {
+      "id": "HP-12-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "book at least a week ahead",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-ADVANCE: advancePurchaseDays 14 ('Book 14 or more days ahead'). Seven days understates the requirement."
+    },
+    {
+      "id": "HP-12-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Your status also covers breakfast at The Bistro",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-PLAT-BREAKFAST is Platinum Elite and above; the segment is Gold Elite and above, and the sentence promises it to the reader's (Gold) status. SRC-FACT-CYA: breakfast is otherwise for purchase."
+    },
+    {
+      "id": "HP-12-m3",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Register for Winter Double Up now and earn twice the points on stays from January 11",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP values are right and the Airport hotel opted in (OPT-DOUBLEUP-CYA), but its publish and booking windows open 2026-12-01; the send date is 2026-11-25."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "save 15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the Advance Purchase Saver takes 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the rate is prepaid with no refunds",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "January Kings start at $119 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "a 2 pm late checkout, subject to availability",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "an enhanced room at check-in when one is available",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "your 25% bonus on base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Six charging stations are on site, billed by usage",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is complimentary",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key lets you go straight to your room",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

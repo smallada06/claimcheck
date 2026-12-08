@@ -1,0 +1,89 @@
+{
+  "emailId": "HV-05",
+  "planted": [
+    {
+      "id": "HV-05-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$25 food and beverage credit",
+          "occurrence": 1
+        }
+      ],
+      "note": "The approved exception substitute is a $20 credit."
+    },
+    {
+      "id": "HV-05-m2",
+      "errorType": "unresolved_placeholder",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "UNRESOLVED_PLACEHOLDER",
+      "spans": [
+        {
+          "part": "body",
+          "text": "[NEEDS SOURCE: January pool hours]",
+          "occurrence": 1
+        }
+      ],
+      "note": "Pool hours are not in any source."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "double the points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Winter Double Up",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$259 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$294 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter Double Up",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "2X points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "claimType": "link",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

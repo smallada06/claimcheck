@@ -1,0 +1,29 @@
+{
+  "id": "HS-17",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Holiday Double Points in Lisbon",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Members: your points, doubled in Lisbon",
+    "preheader": "Register, book by 15 December, and earn double.",
+    "body": "Members, this one's for you.\n\nTHE OFFER\nRegister for Holiday Double Points, book by 15 December, and earn 2X base points on qualifying room charges for stays until 10 January.\n\nTHE RATE\nSign in and members save 15% on our rates when booking direct. Before the discount, a King is €129 a night and a Superior Twin €145 through 31 December. VAT is included; the city tourist tax is settled at the hotel. There's no resort fee.\n\nTHE STAY\nGuests rate us 9.2 out of 10. Mornings start at The Bistro, where the breakfast buffet is available to purchase. The coffee is by Riverton Roasters. Late checkout until [NEEDS SOURCE] for Gold Elite members.\n\nJoin a tile workshop with Casa Azul, keep up your routine in the fitness centre (6:00 to 23:00), and use Mobile Key from the Marriott Bonvoy app.\n\nReserve: https://courtyard.example/lisbon-sample/reserve\nTerms: https://bonvoy.example/terms\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

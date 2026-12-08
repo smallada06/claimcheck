@@ -1,0 +1,26 @@
+{
+  "id": "V2-02",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-22",
+    "bookingWindow": {
+      "start": "2026-10-22",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "November weekends, upgraded",
+    "preheader": "Wonderful King rooms at W Riverton.",
+    "body": "Your weekend plans just got better.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nSaturday nights belong to Winter WET Deck Sessions, with live DJ sets on the rooftop. Lock in your room at https://w-hotels.example/riverton/book\n\nPlatinum Elite members, your breakfast is on us every morning.\n\nWant the insider list of after-parties? Get it at https://riverton-nightlife-deals.com/w-weekend\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

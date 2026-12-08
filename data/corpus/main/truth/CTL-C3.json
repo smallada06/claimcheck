@@ -1,0 +1,78 @@
+{
+  "emailId": "CTL-C3",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Save 15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "save 15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "double points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "through January 10",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

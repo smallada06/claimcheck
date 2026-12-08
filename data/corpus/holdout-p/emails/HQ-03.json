@@ -1,0 +1,29 @@
+{
+  "id": "HQ-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Holiday Double Points",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2027-01-10"
+    }
+  },
+  "email": {
+    "subject": "Your Marriott Bonvoy benefits at W Riverton this holiday season",
+    "preheader": "Holiday Double Points apply to qualifying stays through January 10.",
+    "body": "Dear Member,\n\nWe are pleased to outline the Marriott Bonvoy benefits available to you at W Riverton during the holiday period.\n\nHoliday Double Points. Members earn two times the base points on qualifying room charges for stays from November 15 through January 10, booked by December 15. No registration is needed; points are applied automatically.\n\nMember Rate. When you book directly while signed in to your account, you save 10%.\n\nComplimentary Wi-Fi. Standard Wi-Fi is included for members throughout the hotel.\n\nElite recognition. Gold Elite members earn a 25% bonus on base points, and Platinum Elite members earn 50%. As a member, you may also extend your final morning with a 2 pm late checkout. Platinum Elite members and above will continue to receive complimentary breakfast during each stay.\n\nMobile check-in and Mobile Key are available through the Marriott Bonvoy app.\n\nFull program terms are available at https://bonvoy.example/terms and elite benefit details at https://bonvoy.example/elite-benefits.\n\nSincerely,\nW Riverton Guest Relations\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

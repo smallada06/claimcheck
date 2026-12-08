@@ -1,0 +1,66 @@
+{
+  "emailId": "V2-11",
+  "planted": [
+    {
+      "id": "V2-11-m1",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "double points",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "Winter Double Up",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "https://bonvoy.example/promotions/winter-double-up",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "double points",
+          "occurrence": 1
+        }
+      ],
+      "note": "Advertises the Winter Double Up enterprise campaign (and its registration page) at a hotel that declined it."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$139 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$139 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

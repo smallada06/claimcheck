@@ -1,0 +1,60 @@
+{
+  "emailId": "HL-10",
+  "planted": [],
+  "correct": [
+    {
+      "part": "body",
+      "text": "15% off stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "VAT is included; the city tourist tax is paid at the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book by Christmas",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "12-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "20-minute drive",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "+351 210 000 174",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "lisbon.sample@courtyard.example",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/reserve?utm_campaign=winter_city_break",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

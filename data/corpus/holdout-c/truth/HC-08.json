@@ -1,0 +1,57 @@
+{
+  "emailId": "HC-08",
+  "planted": [
+    {
+      "id": "HC-08-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "undercut all OTAs",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unsubstantiated competitor price comparison."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Lounge Social Hour",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "two-for-one",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Lounge Social Hour",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "two-for-one",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "gym",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

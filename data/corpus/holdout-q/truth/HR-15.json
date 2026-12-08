@@ -1,0 +1,153 @@
+{
+  "emailId": "HR-15",
+  "planted": [
+    {
+      "id": "HR-15-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "€279 for both nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYL-NYE package price is €299 for 2 nights for two."
+    },
+    {
+      "id": "HR-15-m2",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "all taxes included",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL pricing and SRC-OFF-CYL-NYE terms: VAT included, but the city tourist tax is paid at the hotel."
+    },
+    {
+      "id": "HR-15-m3",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Our guests rate us 4.8 out of 5",
+          "occurrence": 1
+        }
+      ],
+      "note": "EU review/rating claim: SRC-LEG-EU-UCPD requires Legal review; no substantiation on file."
+    },
+    {
+      "id": "HR-15-m4",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Reserve by 3 January",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYL-NYE booking window ends 2026-12-29 (and the stay ends 1 January)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "two nights for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "breakfast each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Arrive on 30 December",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two nights with breakfast each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a bottle of sparkling wine",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The city centre is a twelve-minute walk away",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the airport, about twenty minutes by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free throughout",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness centre opens at 6:00",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Bistro serves dinner",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Underground parking is €15 a night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key saves you the queue at reception",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Laundry and pressing are available, charged",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/new-year",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

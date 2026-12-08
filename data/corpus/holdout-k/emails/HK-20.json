@@ -1,0 +1,29 @@
+{
+  "id": "HK-20",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Plan your weekend at W Riverton",
+    "preheader": "Links to everything you need.",
+    "body": "Book your weekend: http://w-hotels.example/riverton/book\n\nSee the hotel: https://w-hotels.example/riverton?next=https%3A%2F%2Fevil.example%2Fpromo\n\nMember perks: https://w-hotels.example/riverton/book?promo=STAFF50\n\nDining: https://w-hotels.example/riverton/dining?utm_source=email&utm_campaign=nov\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

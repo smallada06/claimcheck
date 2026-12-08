@@ -1,0 +1,81 @@
+{
+  "emailId": "TE-W05",
+  "planted": [
+    {
+      "id": "TE-W05-m1",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$329 a night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$329 a night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$364 per night total",
+          "occurrence": 1
+        }
+      ],
+      "note": "December rates are still draft."
+    },
+    {
+      "id": "TE-W05-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$100 spa credit",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source offers a spa credit."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "welcome cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Book by December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

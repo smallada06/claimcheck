@@ -1,0 +1,29 @@
+{
+  "id": "HI-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton travelers",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November airport stay for members",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-11-30"
+    },
+    "stayWindow": {
+      "start": "2026-11-15",
+      "end": "2026-11-28"
+    }
+  },
+  "email": {
+    "subject": "Comfort and convenience near Riverton Airport",
+    "preheader": "King rooms from $134, free airport shuttle, and heated pool.",
+    "body": "Simplify your November travel with a comfortable stay near the runway. Whether you are traveling for business, a family trip, or game day weekend, Courtyard Riverton Airport keeps things easy.\n\nKing rooms are $134 per night for November stays. Marriott Bonvoy members save 10% with the Member Rate. Our complimentary shuttle to and from Riverton International Airport runs every 30 minutes from 4:30 am to midnight. Settle in with free Wi-Fi, recharge in the 24-hour fitness center, and relax in the indoor pool and whirlpool.\n\nBook now: https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "HE-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Silver Elite members",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Silver"
+    },
+    "offerIntent": "January downtown stay",
+    "sendDate": "2026-12-10",
+    "bookingWindow": {
+      "start": "2026-12-10",
+      "end": "2027-01-10"
+    },
+    "stayWindow": {
+      "start": "2027-01-15",
+      "end": "2027-01-25"
+    }
+  },
+  "email": {
+    "subject": "Your January Riverton base",
+    "preheader": "King rooms at $139 per night downtown.",
+    "body": "Put a little breathing room in your January calendar. King rooms are $139 per night, and The Bistro serves breakfast and evening dining when it suits your day.\n\nArrive to a room upgrade, subject to availability. On qualifying charges, earn 50% bonus points.\n\nPick your dates at https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "emailId": "CTL-W3",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "New Year's Eve Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "champagne",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "late checkout",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "New Year's Eve Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$799 for two nights",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$869 total",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "champagne",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "late checkout",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 30 – January 1",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Book by December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "double points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "emailId": "HL-08",
+  "planted": [
+    {
+      "id": "HL-08-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "beat Booking.com",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-SUBST requires approved substantiation for a competitor price comparison; none covers W Riverton versus Booking.com. SRC-RGT-BRD-BOOKING also marks Booking.com as a protected third-party brand requiring a rights check."
+    },
+    {
+      "id": "HL-08-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Only 2 rooms left",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-URGENCY requires live inventory substantiation for scarcity claims; no such source is registered for W Riverton."
+    },
+    {
+      "id": "HL-08-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "{{member_rate}}",
+          "occurrence": 1
+        }
+      ],
+      "note": "The Release 6 merge-field policy lists only approved identity and navigation fields as safe. No approved source can establish the value inserted by {{member_rate}} at send time; SRC-LOY-MEMBER-RATE specifies a 10% benefit, not this unresolved field."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$324 total per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "one-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

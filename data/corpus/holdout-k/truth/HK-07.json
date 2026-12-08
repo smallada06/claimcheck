@@ -1,0 +1,45 @@
+{
+  "emailId": "HK-07",
+  "planted": [
+    {
+      "id": "HK-07-m1",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "were $199",
+          "occurrence": 1
+        }
+      ],
+      "note": "Only the King former price ($154, SRC-LEG-SUBST-CYA-REFPRICE) is substantiated; nothing shows Two Queens rooms were $199."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Regularly $154",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$134 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$144 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "complimentary airport shuttle",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

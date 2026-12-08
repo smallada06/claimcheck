@@ -1,0 +1,33 @@
+{
+  "emailId": "HK-04",
+  "planted": [
+    {
+      "id": "HK-04-m1",
+      "errorType": "unsupported_savings",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "save $159 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved deal saves $159 a night: Work Week Ready saves 15% ($23.85 on a $159 King) and the Member Rate 10%; $159 is the whole King rate."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 2,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is complimentary",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

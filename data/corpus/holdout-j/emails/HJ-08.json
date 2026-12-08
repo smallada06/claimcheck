@@ -1,0 +1,29 @@
+{
+  "id": "HJ-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November hotel stays",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Your November base in Riverton",
+    "preheader": "A useful workspace and a simple rate.",
+    "body": "King rooms are $159 per night in November. Complimentary Wi-Fi and the 24-hour business center are available to guests. Self-parking is optional at $18 per night. Reserve at https://courtyard.example/riverton-downtown/book.\n\nCourtyard Riverton Downtown · 200 Market Street, Riverton, IN 46000\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

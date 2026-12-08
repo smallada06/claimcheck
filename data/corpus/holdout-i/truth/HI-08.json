@@ -1,0 +1,48 @@
+{
+  "emailId": "HI-08",
+  "planted": [],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "tile workshop with Casa Azul",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/reserve",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

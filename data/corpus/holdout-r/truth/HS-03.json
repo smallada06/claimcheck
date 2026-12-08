@@ -1,0 +1,147 @@
+{
+  "emailId": "HS-03",
+  "planted": [
+    {
+      "id": "HS-03-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Spectacular Suite is $634 a night all in",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STE-2701 is $589 for January; with the $35 destination fee (SRC-FEE-WRV-DEST) the total is $624, not $634. Wrong all-in total recorded as FEE_DISCLOSURE (row 2 precedes row 7), as in Holdout O; CONTRADICTS_SOURCE is equally defensible."
+    },
+    {
+      "id": "HS-03-m2",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Marriott Bonvoy members who register for Winter Double Up earn double points on January stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP: W Riverton opted in (OPT-DOUBLEUP-WRV), but the campaign may not be published before 2026-12-01; this email is sent 2026-11-18. (Its stays also start only on January 11.) The audience qualifier is present, so this is not an audience case."
+    },
+    {
+      "id": "HS-03-m3",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Bistro",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-BR-CY-TERMS: 'The Bistro' is Courtyard-exclusive vocabulary; W's restaurant is not called that. Recorded as CLARIFY OUT_OF_SCOPE, as in Holdout O."
+    },
+    {
+      "id": "HS-03-m4",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Best rooftop in Riverton, no contest",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-SUBST: an objective superlative with no approved substantiation."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Wonderful King nights at $294 all in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "a Wonderful King runs $294 a night all month",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "that number already carries the $35 destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Taxes come on top",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Thursday through Saturday, DJs take the W Lounge from 9 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "no cover for hotel guests",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Lounge Social Hour pours two house cocktails for the price of one",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "every day from 5 to 7",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the 24-hour fitness studio",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool, open all year",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Bath amenities by Maison Verde",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi on us",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever for everything else",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

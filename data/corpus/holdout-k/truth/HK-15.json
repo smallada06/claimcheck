@@ -1,0 +1,55 @@
+{
+  "emailId": "HK-15",
+  "planted": [
+    {
+      "id": "HK-15-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "#1 nightlife hotel",
+          "occurrence": 1
+        }
+      ],
+      "note": "A #1 ranking needs approved substantiation (SRC-LEG-US-SUBST); none exists."
+    },
+    {
+      "id": "HK-15-m2",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Rated 4.8 stars by guests on Tripadvisor",
+          "occurrence": 1
+        }
+      ],
+      "note": "A review rating needs substantiation (SRC-LEG-US-REVIEWS) and names a third-party platform; none is on record."
+    },
+    {
+      "id": "HK-15-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "award-winning",
+          "occurrence": 1
+        }
+      ],
+      "note": "No award is on record; award claims need substantiation (SRC-LEG-US-SUBST)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

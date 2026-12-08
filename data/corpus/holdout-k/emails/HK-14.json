@@ -1,0 +1,29 @@
+{
+  "id": "HK-14",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business and leisure travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Riverton this November",
+    "preheader": "Business travel made simple.",
+    "body": "Only 3 rooms left at this price — book now!\n\n48 hours only: save 15% with Work Week Ready on weeknight stays.\n\nKing rooms are $159 per night.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

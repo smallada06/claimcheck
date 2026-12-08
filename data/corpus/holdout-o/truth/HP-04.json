@@ -1,0 +1,123 @@
+{
+  "emailId": "HP-04",
+  "planted": [
+    {
+      "id": "HP-04-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "until 4 pm",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-NYE terms: 'late checkout until 2 pm'. Late checkout is a real inclusion (labeled correct); the 4 pm time is the overstatement."
+    },
+    {
+      "id": "HP-04-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "We're down to the last few rooms for the night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-URGENCY: scarcity claims need live inventory substantiation; the registry holds none."
+    },
+    {
+      "id": "HP-04-m3",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/nye-2027",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved W domain, but the link repository registers only https://w-hotels.example/riverton/offers/new-years-eve-rooftop (SRC-LNK-WRV-NYE)."
+    },
+    {
+      "id": "HP-04-m4",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Wonderful King rooms that week are $329, or $364 with the destination fee",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STD-2612 ($329, December 2026) is a draft: December rates not yet set by Revenue Management. The total is correctly computed, so no fee issue. Judgment: draft recorded as NOT_YET_VALID."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Two nights for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "champagne included",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two nights for two, checking in December 30",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$869 for both nights with the $70 in destination fees already counted, plus taxes",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Champagne is included",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Late checkout comes with it",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the heated pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever has it, any hour",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book by December 29",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/new-years-eve-rooftop",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

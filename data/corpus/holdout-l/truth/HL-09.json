@@ -1,0 +1,72 @@
+{
+  "emailId": "HL-09",
+  "planted": [],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$134 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "regularly $154 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "at least 14 days ahead",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "prepaid and non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "five-minute drive",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "shuttle is complimentary",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "(312) 555-0163",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "riverton.airport@courtyard.example",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book?utm_source=email",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

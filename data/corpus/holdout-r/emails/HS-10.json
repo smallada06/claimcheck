@@ -1,0 +1,29 @@
+{
+  "id": "HS-10",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Extended-stay and project travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Extended Stay Saver",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-22",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Stay three, pay for two",
+    "preheader": "Three nights for the price of two through December 20, plus 1,000 bonus points for members.",
+    "body": "Q: What's the catch?\nA: Honestly, not much. Book three consecutive nights by December 15 and the lowest-priced one is free. Stays run through December 20.\n\nQ: What does a room cost?\nA: In November, Kings are $159 a night, rooms with two queens $169 and a King Suite $219, plus taxes. There's no destination or resort fee.\n\nQ: Can I park?\nA: Yes. Our garage is $18 a night, or free with Park & Stay on any stay of two nights or more.\n\nQ: Can I get work done?\nA: The business center is open around the clock with printing, Wi-Fi is free throughout, and three meeting rooms hold up to 60.\n\nQ: Where are you?\nA: Seven minutes on foot from the convention center.\n\nQ: And breakfast?\nA: The Bistro serves it every morning (charged), with coffee by Riverton Roasters.\n\nQ: Any other deals?\nA: Work Week Ready takes 15% off Sunday-to-Thursday nights. Marriott Bonvoy members earn 1,000 bonus points per qualifying stay.\n\nhttps://courtyard.example/riverton-downtown\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "emailId": "TE-C03",
+  "planted": [
+    {
+      "id": "TE-C03-m1",
+      "errorType": "conflicting_sources",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$399 for two nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "Two approved sources say $399 and $429."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Holiday Family Getaway",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "daily breakfast",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Family Getaway",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast for two",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "parking is free",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

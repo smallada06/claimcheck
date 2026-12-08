@@ -1,0 +1,26 @@
+{
+  "id": "HO-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Lisbon December",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Lisbon, your way",
+    "preheader": "Rooms from 129€ and 15% off longer stays.",
+    "body": "Make December your Lisbon month. King rooms start from 129€ per night with complimentary breakfast, and the Winter City Break takes 15% off stays of two nights or more.\n\nPrices are lower than on any travel website, so there's no reason to book anywhere else.\n\nWi-Fi is free throughout the hotel, and the fitness centre is open daily.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

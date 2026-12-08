@@ -1,0 +1,26 @@
+{
+  "id": "HV-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business and leisure travelers",
+    "offerIntent": "Holiday Family Getaway",
+    "sendDate": "2026-11-09",
+    "bookingWindow": {
+      "start": "2026-11-09",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "The holidays, together",
+    "preheader": "Holiday Family Getaway at Courtyard Riverton Downtown.",
+    "body": "Bring everyone home for the holidays — we've saved you a spot.\n\nThe Holiday Family Getaway is a two-night package with daily breakfast for two at The Bistro, for stays December 18 – January 3. Package price: [NEEDS SOURCE: Holiday Family Getaway two-night price].\n\nKids will love our indoor pool.\n\nDetails and booking: https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

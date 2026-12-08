@@ -1,0 +1,26 @@
+{
+  "id": "TE-C05",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "After-work leisure",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Unwind after the workday",
+    "preheader": "Pool, spa and more at Courtyard Riverton Downtown.",
+    "body": "After a long day of meetings, take a swim in our indoor pool or book a massage at the spa.\n\nJoin us for a complimentary happy hour every weekday from 5 to 6 pm.\n\nRooms start at $159 per night in November, with free Wi-Fi and no resort fee.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

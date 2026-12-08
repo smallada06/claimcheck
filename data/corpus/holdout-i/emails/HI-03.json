@@ -1,0 +1,29 @@
+{
+  "id": "HI-03",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members flying from Riverton International",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Park, Sleep & Fly packages with wellness and audio amenities",
+    "sendDate": "2026-11-12",
+    "bookingWindow": {
+      "start": "2026-11-12",
+      "end": "2026-11-28"
+    },
+    "stayWindow": {
+      "start": "2026-11-15",
+      "end": "2026-11-28"
+    }
+  },
+  "email": {
+    "subject": "Park, Sleep & Fly near Riverton International",
+    "preheader": "Convenient airport parking, an indoor pool, and premium amenities.",
+    "body": "Early flight out of Riverton? Make departure morning seamless with Courtyard Riverton Airport.\n\nOur Park, Sleep & Fly package includes a King room, self-parking for up to 7 days, and our free airport shuttle, all for $199. Before takeoff, stay active with morning fitness classes by Lumen Fitness in our fitness studio, or relax in your soundproofed room with Bang & Olufsen wireless speakers. Enjoy our indoor pool and whirlpool open daily until 10 pm.\n\nBook your package: https://courtyard.example/riverton-airport/offers/park-sleep-fly\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

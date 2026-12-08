@@ -1,0 +1,139 @@
+{
+  "emailId": "HR-16",
+  "planted": [
+    {
+      "id": "HR-16-m1",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "We're five minutes on foot from the city centre",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL location: Lisbon city center is a 12-minute walk."
+    },
+    {
+      "id": "HR-16-m2",
+      "errorType": "partner_out_of_scope",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Coffee by Riverton Roasters at breakfast",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYR-RIVERTON-ROASTERS is scoped to Courtyard Riverton Downtown (US) only."
+    },
+    {
+      "id": "HR-16-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Our Best Rate Guarantee means we'll match it",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-SUBST-BRG substantiates 'Best Rate Guarantee' for the US only; in the EU, price guarantees require Legal review (SRC-LEG-EU-UCPD)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "15% lighter",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "15% off when you stay two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "rooms from €119 a night between January and March",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Prices include VAT",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the city tourist tax is paid at the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break takes 15% off stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "booked by 15 February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Signed-in Marriott Bonvoy members save 10% with the Member Rate",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Book a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "The breakfast buffet is available to buy",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is on us",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "underground parking costs €15 a night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Check in on your phone and use Mobile Key through the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The airport is about twenty minutes away by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

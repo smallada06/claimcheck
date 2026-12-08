@@ -1,0 +1,26 @@
+{
+  "id": "HC-01",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Work Week Ready",
+    "sendDate": "2026-11-04",
+    "bookingWindow": {
+      "start": "2026-11-04",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-08",
+      "end": "2026-11-26"
+    }
+  },
+  "email": {
+    "subject": "Work smarter, stay longer.",
+    "preheader": "Work Week Ready: 15% off weeknights in Riverton.",
+    "body": "Heading downtown for the week? Work Week Ready takes 15% off Sunday through Thursday stays.\n\nKing rooms start at $159 per night with no resort fees.\n\nAfter a long day of meetings, loosen up in the whirlpool or book a session in the sauna.\n\nGarage parking is complimentary for every guest.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

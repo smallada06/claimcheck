@@ -1,0 +1,29 @@
+{
+  "id": "HN-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton-area weekend leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Weekend Recharge",
+    "sendDate": "2026-12-03",
+    "bookingWindow": {
+      "start": "2026-12-03",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-15",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Recharge downtown this January",
+    "preheader": "Breakfast for two, a 1 pm checkout, and King rooms from $139.",
+    "body": "Make a weekend of it. Arrive on a Friday or Saturday, stay two nights, and Weekend Recharge treats you to breakfast for two at The Bistro each morning plus a relaxed 1 pm checkout.\n\nKing rooms start at $139 a night in January, and Two Queens rooms are $145 for the whole crew, plus taxes. There's no resort fee on top. Mornings start with coffee by Riverton Roasters.\n\nIt's no surprise we're the best-reviewed hotel downtown.\n\nRegister for Winter Double Up before you go and earn twice the points on your stay.\n\nPlan your weekend: https://courtyard.example/riverton-downtown/offers/weekend-recharge\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

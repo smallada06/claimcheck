@@ -1,0 +1,29 @@
+{
+  "id": "HR-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Black Friday Flash Sale",
+    "sendDate": "2026-11-27",
+    "bookingWindow": {
+      "start": "2026-11-27",
+      "end": "2026-12-01"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2027-03-31"
+    }
+  },
+  "email": {
+    "subject": "30% off. Five days. Go.",
+    "preheader": "Black Friday Flash Sale: book now, stay into spring.",
+    "body": "Black Friday Flash Sale, in five lines:\n\n• 30% off the Best Available Rate for stays from December 1 through March 31.\n• It's prepaid, so you pay now and travel later.\n• Plans change? Cancel free up to 48 hours before arrival.\n• The only nights off the table: December 30 to January 1.\n• Book by December 5.\n\nThinking about February? The Valentine's Weekend Escape is open now, champagne and an upgrade included.\n\nBook direct and our Best Rate Guarantee has your back. The perks don't go on sale because they're already here: the heated rooftop pool, free Wi-Fi, and city bikes from 8 am to 8 pm. Skip the front desk with Mobile Key, and the fitness studio never closes. Valet runs $55 a night, and one $150 pet fee covers the dog for the whole stay.\n\nGrab it: https://w-hotels.example/riverton/offers/black-friday?promo=BF30\nOr start at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

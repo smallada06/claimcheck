@@ -1,0 +1,29 @@
+{
+  "id": "HN-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton market",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "January member stays",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "January, but make it loud",
+    "preheader": "Members: double points and a Wonderful King at $294 all in.",
+    "body": "Beat the January blues at W Riverton. A Wonderful King runs $294 a night, which is the $259 room plus the $35 destination fee, plus taxes. Signed in as a member? Book direct and take another 10% off.\n\nRegister for Winter Double Up and every night earns double points. Weekend stays earn triple points on top of that.\n\nPlatinum Elite? Breakfast is on us every morning.\n\nThe rooftop pool stays heated all winter, and fresh off a 2025 makeover, every room is ready for its close-up. Bring the dog, too: four-legged guests are welcome for a one-time $150 pet fee.\n\nPet policy: https://w-hotels.example/riverton/pets\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

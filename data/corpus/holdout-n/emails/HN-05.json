@@ -1,0 +1,29 @@
+{
+  "id": "HN-05",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Regional drive-in leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Park & Stay and Extended Stay Saver",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-27",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Drive in, park free, stay a little longer",
+    "preheader": "Park & Stay plus a night on us when you stay three.",
+    "body": "Road trip to Riverton? With Park & Stay, your car sleeps in our garage at no charge when you stay two nights or more. Otherwise, garage parking is $18 a night.\n\nMaking it a long one? Book three nights in a row and pay for just two with the Extended Stay Saver. And Fall Into Savings is still running: 25% off your stay.\n\nDriving electric? Four charging stations in the garage keep you topped up, charged by usage.\n\nPark & Stay: https://courtyard.example/riverton-downtown/offers/park-and-stay\nExtended Stay Saver: https://courtyard.example/riverton-downtown/offers/extended-stay-saver\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

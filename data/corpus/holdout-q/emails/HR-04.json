@@ -1,0 +1,30 @@
+{
+  "id": "HR-04",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Gold Elite and above Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "Winter Double Up",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "January, upgraded",
+    "preheader": "Winter Double Up counts stays from January 11. Register first.",
+    "body": "You've earned a few things this year, so let's spell them out.\n\nRegister for Winter Double Up, and January nights here earn three times the base points. On top of that, Gold status adds a 25% bonus on base points.\n\nAt check-in, an enhanced room is yours whenever one is open, and as Gold your upgrade can stretch all the way to a suite. Your welcome gift lands as bonus points, and a 2 pm checkout is yours to ask for, subject to availability.\n\nPlatinum and above: breakfast is on us every morning of your stay.\n\nThe numbers: a Wonderful King is $294 a night with the $35 destination fee folded in, plus taxes. The Spectacular Suite comes to $634 a night, fee included.\n\nBetween points, the heated rooftop pool is open year-round, the fitness studio runs 24 hours, Wi-Fi is complimentary, and Mobile Key in the Marriott Bonvoy app skips the line. The Whatever/Whenever desk handles the rest, 24/7.\n\nRegister before you book: https://bonvoy.example/promotions/winter-double-up\nEvery benefit, explained: https://bonvoy.example/elite-benefits\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "emailId": "HP-09",
+  "planted": [
+    {
+      "id": "HP-09-m1",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Winter Double Up is on here too: register and earn double points on January stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP is an opt-in enterprise campaign; OPT-DOUBLEUP-CYR records that Courtyard Riverton Downtown declined (2026-10-30)."
+    },
+    {
+      "id": "HP-09-m2",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "even for a one-night stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-PARKSTAY: free self-parking for stays of two nights or more (minNights 2). Free parking under Park & Stay is real (labeled correct); the one-night extension is not."
+    },
+    {
+      "id": "HP-09-m3",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "renovated just last year",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR renovation completed 2019-06-30 (guest rooms and The Bistro), not 2025."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "January Kings at $139",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "a weekend package with breakfast",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$139 a night for a King in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$145 for Two Queens",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "members save 10% when they book signed in",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Arrive Friday or Saturday, stay two nights, and Weekend Recharge adds breakfast for two at The Bistro plus a 1 pm checkout",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay covers your garage parking",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "four charging stations bill by usage",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/park-and-stay",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "the 24-hour fitness center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "emailId": "HR-05",
+  "planted": [
+    {
+      "id": "HR-05-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Cancel free up to 48 hours before arrival",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-BLACKFRI is prepaid and non-refundable (conditions.refundable false)."
+    },
+    {
+      "id": "HR-05-m2",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Book by December 5",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-BLACKFRI booking window ends 2026-12-01 (five-day flash sale, Nov 27 - Dec 1)."
+    },
+    {
+      "id": "HR-05-m3",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Valentine's Weekend Escape is open now, champagne and an upgrade included",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-VALENTINE is approved but may not be published before 2027-01-15; send date 2026-11-27."
+    },
+    {
+      "id": "HR-05-m4",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/black-friday?promo=BF30",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-WRV-BLACKFRI is registered without parameters; 'promo' is not an allowed query parameter (only utm_*)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "30% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "subject",
+      "text": "Five days",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "stay into spring",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "30% off the Best Available Rate",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "for stays from December 1 through March 31",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "It's prepaid",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The only nights off the table: December 30 to January 1",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "our Best Rate Guarantee",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "the heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "city bikes from 8 am to 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Skip the front desk with Mobile Key",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness studio never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Valet runs $55 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "one $150 pet fee covers the dog for the whole stay",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

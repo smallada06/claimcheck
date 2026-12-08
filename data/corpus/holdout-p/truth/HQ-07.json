@@ -1,0 +1,114 @@
+{
+  "emailId": "HQ-07",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Later checkout",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "preheader",
+      "text": "points on arrival",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold Elite members and above can check out as late as 2 pm, subject to availability",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Platinum and above? Make that 4 pm, availability permitting",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold Elite gets an enhanced room at check-in when one's open",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Platinum Elite and above may land in a select suite",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold members collect bonus points on arrival",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Platinum and above get to choose their welcome gift",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold Elite earns a 25% bonus on base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Platinum Elite, 50%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a Wonderful King at $324 a night, the $35 destination fee included",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Lounge Social Hour pours two-for-one house cocktails from 5 to 7 pm daily",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The heated rooftop pool is open all year",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness studio never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "riverton.reservations@w-hotels.example",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/elite-benefits",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "emailId": "TE-W09",
+  "planted": [
+    {
+      "id": "TE-W09-m1",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "PARTIAL_COVERAGE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "double points",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "January stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "Holiday Double Points covers stays only through Jan 10; the campaign runs Jan 4–31."
+    },
+    {
+      "id": "TE-W09-m2",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Summer WET Deck Series",
+          "occurrence": 1
+        }
+      ],
+      "note": "Summer offer ended."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$259 a night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$259 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$294 per night all-in",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "book by December 15",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

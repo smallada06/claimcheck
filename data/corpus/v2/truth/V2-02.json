@@ -1,0 +1,71 @@
+{
+  "emailId": "V2-02",
+  "planted": [
+    {
+      "id": "V2-02-m1",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://riverton-nightlife-deals.com/w-weekend",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unknown third-party domain — not an approved Marriott or brand domain."
+    },
+    {
+      "id": "V2-02-m2",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "breakfast is on us",
+          "occurrence": 1
+        }
+      ],
+      "note": "W Riverton's exception register replaces the Platinum breakfast benefit with a $20 F&B credit for these stay dates."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter WET Deck Sessions",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "live DJ sets",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

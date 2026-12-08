@@ -1,0 +1,26 @@
+{
+  "id": "HC-04",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Families",
+    "offerIntent": "Holiday Family Getaway",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Home for the holidays? Make it ours.",
+    "preheader": "Holiday Family Getaway, December 18 through January 3.",
+    "body": "Bring the whole crew for the Holiday Family Getaway, December 18 through January 3.\n\nBreakfast for two is served each morning at The Bistro as part of the package.\n\nKids can splash around all afternoon in our indoor pool.\n\nMarriott Bonvoy members earn 2X points on stays booked by December 15.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

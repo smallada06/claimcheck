@@ -1,0 +1,29 @@
+{
+  "id": "HM-07",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Almost gone: November weekends",
+    "preheader": "A handful of rooms remain.",
+    "body": "Just a handful of Wonderful King rooms remain for Thanksgiving week.\n\nCatch live jazz every Sunday on the 32nd-floor terrace, then sleep in: brunch runs until 3 pm.\n\nAll 412 rooms were redone last spring, and every one looks out over the river.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

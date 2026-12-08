@@ -1,0 +1,71 @@
+{
+  "emailId": "HV-04",
+  "planted": [
+    {
+      "id": "HV-04-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "we guarantee you won't find a lower rate",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price guarantee in an EU market."
+    },
+    {
+      "id": "HV-04-m2",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/lisbon-nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "A Courtyard email links to the W domain."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://www.courtyard.example/lisbon-sample/offers/winter-city-break/",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

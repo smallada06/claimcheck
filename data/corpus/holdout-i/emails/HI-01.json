@@ -1,0 +1,29 @@
+{
+  "id": "HI-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November weekend rooms and entertainment",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Your November weekend at W Riverton",
+    "preheader": "Heated rooftop swims and bath amenities by Maison Verde.",
+    "body": "Turn up the weekend in Riverton. Check in, drop your bags, and head up to the heated rooftop pool. Every guest room features bath amenities by Maison Verde and a Peloton bike ready in the 24-hour fitness studio.\n\nCatch the game day excitement at the W Lounge, or watch the Super Bowl from your suite. Wonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nBook your escape: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

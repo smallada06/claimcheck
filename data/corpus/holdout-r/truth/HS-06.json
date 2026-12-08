@@ -1,0 +1,150 @@
+{
+  "emailId": "HS-06",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "November from $324 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "January from $294",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "both with the destination fee in",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Wonderful Kings start at $324 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "the $289 room rate plus the $35 destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "before taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "The Spectacular Suite comes in at $684 all in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Studio Noir holds the DJ residency in the W Lounge through New Year's Eve",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "Thursday to Saturday from 9 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "On Saturdays until December 19, Winter WET Deck Sessions heat up the pool",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "with live sets",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a welcome cocktail for every hotel guest",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Wonderful Kings drop to $294 a night all in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Spectacular Suites, $624",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two-for-one house cocktails, 5 to 7 daily",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The heated rooftop pool, every month of the year",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "City bikes, free, 8 am to 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The waterfront is a one-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the convention center, eighteen",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Every room and suite redone in April",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Bath amenities by Maison Verde",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "Dogs welcome for a one-time $150 fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

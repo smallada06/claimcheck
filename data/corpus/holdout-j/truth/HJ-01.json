@@ -1,0 +1,44 @@
+{
+  "emailId": "HJ-01",
+  "planted": [
+    {
+      "id": "HJ-01-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$279 per night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$314 total per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STD-2611 sets a Wonderful King at $289 per night in November; with SRC-FEE-WRV-DEST the all-in nightly total is $324, not $314."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

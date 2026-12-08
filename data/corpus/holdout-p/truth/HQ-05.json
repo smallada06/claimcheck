@@ -1,0 +1,157 @@
+{
+  "emailId": "HQ-05",
+  "planted": [
+    {
+      "id": "HQ-05-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "until 3 pm",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-NYE terms: late checkout until 2 pm. The late checkout itself is included; the time is wrong."
+    },
+    {
+      "id": "HQ-05-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "only 6 rooms left at this rate",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-URGENCY: scarcity claims need live inventory substantiation; none is on file."
+    },
+    {
+      "id": "HQ-05-m3",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/nye-faq",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved W domain, but no INV-LINKS entry for this path; the registered NYE page is SRC-LNK-WRV-NYE."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "champagne",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "New Year's Eve Rooftop Package",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two nights for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Dec 30 and 31, checking out on the first",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$869 for both nights with the destination fee already counted",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "taxes extra",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Package rate $799",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "plus $35 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "champagne for the two of you",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Heated rooftop pool, open to hotel guests all year",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "In-room dining runs 24 hours",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "(charged to the room)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The harbor is a one-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Valet available at $55 per night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "DJ sets in the W Lounge from 9 pm on the 31st, a Thursday",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book by December 29",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/new-years-eve-rooftop",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "HF-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton weekend travelers",
+    "offerIntent": "November room stays",
+    "sendDate": "2026-11-01",
+    "bookingWindow": {
+      "start": "2026-11-01",
+      "end": "2026-11-09"
+    },
+    "stayWindow": {
+      "start": "2026-11-10",
+      "end": "2026-11-14"
+    }
+  },
+  "email": {
+    "subject": "A few more nights in Riverton",
+    "preheader": "Make time for the heated rooftop pool this November.",
+    "body": "Give yourself a little room to enjoy Riverton this November. Rooms start at $279 per night ($314 per night total, including the $35 nightly destination fee).\n\nWant to settle into a particular space? A Fabulous King starts at $339 per night ($374 per night total, including the $35 nightly destination fee), while a Spectacular Suite starts at $629 per night ($664 per night total, including the $35 nightly destination fee). The heated rooftop pool is open year-round to hotel guests.\n\nBook your stay at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nTerms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

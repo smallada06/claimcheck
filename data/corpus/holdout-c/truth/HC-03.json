@@ -1,0 +1,65 @@
+{
+  "emailId": "HC-03",
+  "planted": [
+    {
+      "id": "HC-03-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "pay less here than on Expedia or any other booking site",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unsubstantiated price comparison."
+    },
+    {
+      "id": "HC-03-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "jacuzzi",
+          "occurrence": 1
+        }
+      ],
+      "note": "No jacuzzi listed on the fact sheet."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter WET Deck Sessions",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter WET Deck Sessions",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "live DJ sets",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "welcome cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

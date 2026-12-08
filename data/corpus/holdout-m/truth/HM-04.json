@@ -1,0 +1,83 @@
+{
+  "emailId": "HM-04",
+  "planted": [
+    {
+      "id": "HM-04-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "triple points",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved triple-points offer for this hotel and dates."
+    },
+    {
+      "id": "HM-04-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "5,000-point welcome bonus",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for a 5,000-point welcome bonus."
+    },
+    {
+      "id": "HM-04-m3",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "15 percent off",
+          "occurrence": 1
+        }
+      ],
+      "note": "Member Rate is 10%."
+    },
+    {
+      "id": "HM-04-m4",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "points never expire",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source says points never expire."
+    },
+    {
+      "id": "HM-04-m5",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "guaranteed 4 pm checkout",
+          "occurrence": 1
+        }
+      ],
+      "note": "4 pm late checkout is a Platinum Elite benefit, subject to availability."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "label": "AI-authored, outcome-blind first run; authored by Codex GPT-6 Sol",
+  "corpusCommit": "f1070a9",
+  "checkerCommit": "f1070a9",
+  "evaluatedAt": "2026-11-04T05:11:35.733Z",
+  "mode": "mock",
+  "report": {
+    "set": "holdout-j",
+    "mode": "mock",
+    "generatedAt": "2026-11-04T05:11:35.733Z",
+    "metrics": {
+      "emails": 8,
+      "plantedTotal": 6,
+      "caught": 6,
+      "catchRate": 1,
+      "caughtCorrectVerdict": 6,
+      "strictRate": 1,
+      "correctTotal": 28,
+      "correctExtracted": 28,
+      "falsePositives": 0,
+      "falsePositiveRate": 0,
+      "verdictsTotal": 40,
+      "provenanceComplete": 40,
+      "provenanceWithSource": 40,
+      "provenanceNoSourceExplicit": 0,
+      "provenanceCoverage": 1,
+      "sourcedClaims": 33,
+      "sourcedClaimShare": 0.825,
+      "unlabeledFlags": 0,
+      "byErrorType": [
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unlicensed_mark",
+          "label": "Unlicensed third-party mark",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        }
+      ],
+      "confusion": {
+        "PASS": {
+          "PASS": 28,
+          "CLARIFY": 0,
+          "ESCALATE": 0,
+          "MISSED": 0
+        },
+        "CLARIFY": {
+          "PASS": 0,
+          "CLARIFY": 1,
+          "ESCALATE": 0,
+          "MISSED": 0
+        },
+        "ESCALATE": {
+          "PASS": 0,
+          "CLARIFY": 0,
+          "ESCALATE": 5,
+          "MISSED": 0
+        }
+      }
+    },
+    "emails": [
+      {
+        "id": "HJ-01",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "November at W Riverton",
+        "planted": [
+          {
+            "id": "HJ-01-m1",
+            "errorType": "wrong_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-RATE-WRV-STD-2611 sets a Wonderful King at $289 per night in November; with SRC-FEE-WRV-DEST the all-in nightly total is $324, not $314.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "$279 per night",
+                "occurrence": 1
+              },
+              {
+                "part": "body",
+                "text": "$314 total per night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$35 nightly destination fee",
+            "part": "body",
+            "claimType": "fee",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://w-hotels.example/riverton/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 5,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 0,
+          "ESCALATE": 2
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 5,
+        "provenanceWithSource": 5,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HJ-02",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Stay downtown after the meeting",
+        "planted": [
+          {
+            "id": "HJ-02-m1",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-FACT-CYR says this hotel has no pool; it cannot promise an indoor pool.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "indoor pool",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "24-hour business center",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "complimentary Wi-Fi",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://courtyard.example/riverton-downtown/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 4,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 0,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 4,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HJ-03",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Bring Olympic energy to W Riverton",
+        "planted": [
+          {
+            "id": "HJ-03-m1",
+            "errorType": "unlicensed_mark",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "The rights register restricts commercial use of Olympic marks; no executed agreement licenses this W Riverton email.",
+            "spans": [
+              {
+                "part": "subject",
+                "text": "Olympic",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "24-hour fitness studio",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://w-hotels.example/riverton/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 4,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 0,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 4,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HJ-04",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "A downtown King room for November",
+        "planted": [
+          {
+            "id": "HJ-04-m1",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-FACT-CYR says breakfast at The Bistro is sold separately and is not included in standard rates.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "complimentary breakfast",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "AUDIENCE_NOT_ELIGIBLE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "24-hour business center",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://courtyard.example/riverton-downtown/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 6,
+        "verdictCounts": {
+          "PASS": 5,
+          "CLARIFY": 0,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 6,
+        "provenanceWithSource": 6,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 5
+      },
+      {
+        "id": "HJ-05",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Arrive your way at W Riverton",
+        "planted": [
+          {
+            "id": "HJ-05-m1",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-FEE-WRV-VALET lists optional valet parking at $55 per night; SRC-FACT-WRV also says it is charged, not free.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Valet parking is free",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "24-hour fitness studio",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://w-hotels.example/riverton/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 4,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 0,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 4,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HJ-06",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Make November work downtown",
+        "planted": [
+          {
+            "id": "HJ-06-m1",
+            "errorType": "invented_link",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "LINK_NOT_REGISTERED",
+            "note": "The URL uses an approved Courtyard domain but is absent from the link repository; the exact page needs owner confirmation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "https://courtyard.example/riverton-downtown/november-special",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "LINK_NOT_REGISTERED"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "24-hour business center",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 4,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 1,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 4,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HJ-07",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "A November room at W Riverton",
+        "planted": [],
+        "correct": [
+          {
+            "text": "$289 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$324 total per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$35 destination fee",
+            "part": "body",
+            "claimType": "fee",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "complimentary Wi-Fi",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://w-hotels.example/riverton/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 7,
+        "verdictCounts": {
+          "PASS": 7,
+          "CLARIFY": 0,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 7,
+        "provenanceWithSource": 7,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 7
+      },
+      {
+        "id": "HJ-08",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Your November base in Riverton",
+        "planted": [],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "Complimentary Wi-Fi",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "24-hour business center",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "Self-parking is optional at $18 per night",
+            "part": "body",
+            "claimType": "fee",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://courtyard.example/riverton-downtown/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 6,
+        "verdictCounts": {
+          "PASS": 6,
+          "CLARIFY": 0,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 6,
+        "provenanceWithSource": 6,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 6
+      }
+    ]
+  }
+}

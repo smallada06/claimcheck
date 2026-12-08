@@ -1,0 +1,39 @@
+{
+  "emailId": "HK-12",
+  "planted": [
+    {
+      "id": "HK-12-m1",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "taxes included",
+          "occurrence": 1
+        }
+      ],
+      "note": "The Courtyard Riverton Downtown fact sheet (SRC-FACT-CYR) says rates exclude taxes."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$169 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

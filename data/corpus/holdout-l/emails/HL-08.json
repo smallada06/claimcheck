@@ -1,0 +1,29 @@
+{
+  "id": "HL-08",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November member rooms",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-29"
+    }
+  },
+  "email": {
+    "subject": "A city night, your way",
+    "preheader": "A Wonderful King and an easy waterfront walk.",
+    "body": "Wonderful King rooms are $289 per night, $324 total per night with the $35 nightly destination fee, plus taxes. The waterfront is a one-minute walk away.\n\nOur room prices beat Booking.com. Only 2 rooms left for these dates. Your member savings: {{member_rate}}. Reserve at https://w-hotels.example/riverton/book.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

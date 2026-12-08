@@ -1,0 +1,29 @@
+{
+  "id": "HP-09",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, January",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "January member stays",
+    "sendDate": "2026-12-03",
+    "bookingWindow": {
+      "start": "2026-12-03",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "New year, same easy stay",
+    "preheader": "January Kings at $139, and a weekend package with breakfast.",
+    "body": "Marriott Bonvoy members, January is a good month to visit.\n\nWinter Double Up is on here too: register and earn double points on January stays.\n\nRates: $139 a night for a King in January, $145 for Two Queens, and members save 10% when they book signed in.\n\nComing for the weekend? Arrive Friday or Saturday, stay two nights, and Weekend Recharge adds breakfast for two at The Bistro plus a 1 pm checkout. Details: https://courtyard.example/riverton-downtown/offers/weekend-recharge\n\nDriving in? Park & Stay covers your garage parking, even for a one-night stay. If you drive electric, the garage's four charging stations bill by usage. More: https://courtyard.example/riverton-downtown/offers/park-and-stay\n\nOur rooms were renovated just last year, and the 24-hour fitness center is ready when you are.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

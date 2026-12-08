@@ -1,0 +1,26 @@
+{
+  "id": "V2-09",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Winter City Break",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Lisbon in December",
+    "preheader": "Winter City Break: 15% off stays of two nights or more.",
+    "body": "Trade grey skies for Lisbon light.\n\nBook a Winter City Break and save 15% on stays of two nights or more. King rooms are €129 per night.\n\nOn your last night, enjoy [NEEDS SOURCE: farewell dinner offer details].\n\nDetails at https://courtyard.example/lisbon-sample/offers/winter-city-break — and for a night out, see https://w-hotels.example/lisbon\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

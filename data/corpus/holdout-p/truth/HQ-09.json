@@ -1,0 +1,147 @@
+{
+  "emailId": "HQ-09",
+  "planted": [
+    {
+      "id": "HQ-09-m1",
+      "errorType": "conflicting_sources",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$399",
+          "occurrence": 1
+        }
+      ],
+      "note": "Two approved sources disagree on the package price: SRC-OFF-CYR-HOLFAM-A says $399, SRC-OFF-CYR-HOLFAM-B says $429 (same subject key)."
+    },
+    {
+      "id": "HQ-09-m2",
+      "errorType": "partner_out_of_scope",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Bath goodies by Maison Verde in every room",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-WRV-MAISON-VERDE is scoped to W Riverton only; this is a Courtyard Riverton Downtown email."
+    },
+    {
+      "id": "HQ-09-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "four-legged family members are welcome too",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR (pet_friendly): pets are not permitted at Downtown (service animals welcome)."
+    },
+    {
+      "id": "HQ-09-m4",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Our Spring Break Family Deal already takes 20% off spring stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-SPRING is approved at 20% but may not be published before 2027-02-01; the email sends 2026-11-23."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Holiday Family Getaway",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two-night package",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "breakfast for two each morning at The Bistro",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "from December 18",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "ending January 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "book until December 27",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Microwaves on request",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Market, open 24/7 for snacks and drinks",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "A coin laundry room",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Free Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Accessible rooms with roll-in showers are available at no extra cost",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Self-parking in our garage is $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "emailId": "HM-05",
+  "planted": [
+    {
+      "id": "HM-05-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "only rooftop pool in Riverton",
+          "occurrence": 1
+        }
+      ],
+      "note": "Exclusivity claim with no substantiation."
+    },
+    {
+      "id": "HM-05-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "won't find a better weekend rate anywhere",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unsubstantiated price comparison."
+    },
+    {
+      "id": "HM-05-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "we'll match it and take another tenth off",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price-match guarantee with no approved substantiation for this wording."
+    },
+    {
+      "id": "HM-05-m4",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Riverton's favorite hotel",
+          "occurrence": 1
+        }
+      ],
+      "note": "Popularity claim with no substantiation."
+    },
+    {
+      "id": "HM-05-m5",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "most photographed",
+          "occurrence": 1
+        }
+      ],
+      "note": "Superlative with no substantiation."
+    },
+    {
+      "id": "HM-05-m6",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "top-ranked cocktails in the state",
+          "occurrence": 1
+        }
+      ],
+      "note": "Ranking claim with no substantiation."
+    }
+  ],
+  "correct": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HN-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton city-break guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November rooms",
+    "sendDate": "2026-11-13",
+    "bookingWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-14",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Riverton after dark: your November key is waiting",
+    "preheader": "Wonderful King nights at $324 all in. Go.",
+    "body": "November in Riverton hits different. Grab a Wonderful King for $289 a night plus the $35 destination fee, so $324 a night all in, plus taxes.\n\nFeeling extra? Spectacular Suites go for $649 a night, with floor-to-ceiling attitude. Or split the difference with a Fabulous King at $359 a night, destination fee included, plus taxes.\n\nThe Summer WET Deck Series deal is still on, too: 15% off whenever you book.\n\nYour phone is your room key, so skip the desk and head straight up. Need a table, a ride or a toothbrush at 3 am? Whatever/Whenever is on it, day or night.\n\nBook it: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

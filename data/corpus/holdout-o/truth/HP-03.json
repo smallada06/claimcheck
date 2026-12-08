@@ -1,0 +1,129 @@
+{
+  "emailId": "HP-03",
+  "planted": [
+    {
+      "id": "HP-03-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "refills are on the house",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-WINTERWET: 'one welcome cocktail per hotel guest'. Free refills contradict the single-drink inclusion. The true fact (a welcome cocktail) sits right before it and is labeled correct."
+    },
+    {
+      "id": "HP-03-m2",
+      "errorType": "partner_not_yet_valid",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Atelier Sol",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-WRV-ATELIER-SOL is a draft (pending execution) with publish window starting 2026-12-01; send date is 2026-11-24. Judgment: draft status recorded as NOT_YET_VALID (no exact row for draft)."
+    },
+    {
+      "id": "HP-03-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the greenest hotel in Riverton",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-GREEN / SRC-LEG-US-SUBST: SRC-LEG-SUBST-WRV-RENEW backs '100% renewable electricity' wording only. A comparative environmental superlative has no substantiation."
+    },
+    {
+      "id": "HP-03-m4",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "by December 22",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-WINTERWET booking window ends 2026-12-18 (and the sessions themselves end 12-19). A December 22 booking deadline is outside the approved window. Judgment: CONTRADICTS_SOURCE vs PARTIAL_COVERAGE; verdict primary."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter WET Deck Sessions run through December 19",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "every Saturday through December 19",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The water's heated",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Studio Noir's residency DJs",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "no cover for hotel guests",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Every hotel guest gets a welcome cocktail",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "treatments at the full-service spa are booked and billed separately",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness studio is open 24 hours",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "100% renewable electricity",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/wellness",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/winter-wet-deck-sessions",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

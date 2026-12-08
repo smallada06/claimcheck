@@ -1,0 +1,72 @@
+{
+  "emailId": "TE-C09",
+  "planted": [
+    {
+      "id": "TE-C09-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "Best Rate Guarantee",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "Best Rate Guarantee",
+          "occurrence": 1
+        }
+      ],
+      "note": "Rate guarantee is substantiated in the US only; EU requires Legal review."
+    },
+    {
+      "id": "TE-C09-m2",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "€139 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved Lisbon King rate is €129."
+    },
+    {
+      "id": "TE-C09-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "rooftop pool",
+          "occurrence": 1
+        }
+      ],
+      "note": "No pool on property."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "through December",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "save 10%",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

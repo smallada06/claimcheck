@@ -1,0 +1,60 @@
+{
+  "emailId": "V2-10",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Free self-parking",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "self-parking",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no resort fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/park-and-stay",
+      "claimType": "link",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/email-preferences",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "emailId": "HS-01",
+  "planted": [
+    {
+      "id": "HS-01-m1",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every night of the week",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV live_dj: DJ sets in the W Lounge Thursday–Saturday from 9 pm. 'Every night of the week' contradicts the schedule. The true words around it ('The W Lounge keeps the decks warm') are not listed as correct."
+    },
+    {
+      "id": "HS-01-m2",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Fabulous King is $339 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-FAB-2611 is $339 for November, but SRC-FEE-WRV-DEST adds a mandatory $35/night; SRC-LEG-US-FTC-FEES requires the total ($374). The earlier Wonderful King line does disclose its total; this line does not."
+    },
+    {
+      "id": "HS-01-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "valet's on the house",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV valet: $55 per night, not included (SRC-FEE-WRV-VALET). No offer makes valet free."
+    },
+    {
+      "id": "HS-01-m4",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/wet-deck-saturdays",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved domain, but the registered Winter WET Deck Sessions page is /riverton/offers/winter-wet-deck-sessions (SRC-LNK-WRV-WETDECK). This path is not in the link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "heated pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "preheader",
+      "text": "live sets",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "a cocktail with our compliments",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Every Saturday this month",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Live DJ sets",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "one welcome cocktail for every hotel guest",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a Wonderful King at $324 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "the $35 destination fee already folded in",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Every room and suite was redone this spring",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "grab a city bike (free from 8 am to 8 pm)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "coast to the harbor, one minute from the lobby",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key lives in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness studio never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever is on call 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "emailId": "HQ-01",
+  "planted": [
+    {
+      "id": "HQ-01-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "three-night minimum",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY sets a 2-night minimum (minNights 2); the copy demands three nights."
+    },
+    {
+      "id": "HQ-01-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Wednesday through Saturday",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV (live_dj): DJ sets in the W Lounge run Thursday–Saturday from 9 pm. The start time and no-cover detail are true; the Wednesday start is not."
+    },
+    {
+      "id": "HQ-01-m3",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$364",
+          "occurrence": 1
+        }
+      ],
+      "note": "$364 = $329 + $35, which matches the December Wonderful King rate SRC-RATE-WRV-STD-2612 plus the destination fee, but that rate is a draft (not yet set by Revenue Management). Arithmetic is right; the source is not approved."
+    },
+    {
+      "id": "HQ-01-m4",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://wriverton-holidays.com/takeover",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unknown domain wriverton-holidays.com; W links must be on w-hotels.example (brand pack, INV-LINKS)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Holiday Weekend Takeover",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Book by Dec 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a fifth off our Best Available Rate",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stays from Dec 18 to Jan 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a cocktail apiece the minute you check in",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Open all winter",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "No cover when you're staying with us",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "24-hour fitness studio",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "about sixty seconds from the lobby",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever, on call 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "City bikes on the house from 8 am to 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Reserve before December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

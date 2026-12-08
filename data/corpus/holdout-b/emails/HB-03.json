@@ -1,0 +1,26 @@
+{
+  "id": "HB-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "New Year's Eve package",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "Your NYE plans just got a view",
+    "preheader": "Two-night rooftop package, all-in at $869.",
+    "body": "The NYE Rooftop Package: two nights, a bottle of bubbly and a lazy 2 pm checkout on New Year's Day — $869 all in, destination fees included.\n\nArrive December 30, leave January 1. Reservations close December 15.\n\nIt's the lowest-priced rooftop New Year's package in town.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

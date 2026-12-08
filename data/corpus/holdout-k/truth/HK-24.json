@@ -1,0 +1,60 @@
+{
+  "emailId": "HK-24",
+  "planted": [],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Park, Sleep & Fly",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "self-parking",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "airport shuttle",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "$199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Riverton International Airport is a 5-minute drive away",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "at least 14 days ahead",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Advance Purchase Saver",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "prepaid and non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    }
+  ]
+}

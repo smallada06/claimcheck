@@ -1,0 +1,117 @@
+{
+  "emailId": "HP-02",
+  "planted": [
+    {
+      "id": "HP-02-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Fabulous King: $339 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-FAB-2611 ($339) is correct, but W Riverton has a mandatory $35/night destination fee (SRC-FEE-WRV-DEST); SRC-LEG-US-FTC-FEES requires the total ($374) wherever a price is shown. No total is given for this room."
+    },
+    {
+      "id": "HP-02-m2",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$689 a night all in",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STE-2611 Spectacular Suite is $649; with the $35 destination fee (SRC-FEE-WRV-DEST) the all-in total is $684, not $689. The correct total is therefore missing. Judgment: FEE_DISCLOSURE (decision-table row 2 comes first) vs CONTRADICTS_SOURCE; ESCALATE either way."
+    },
+    {
+      "id": "HP-02-m3",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "taxes are already baked in",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV pricing: taxesIncluded false, approved phrase 'plus taxes'. The email itself says 'plus taxes' two paragraphs earlier."
+    },
+    {
+      "id": "HP-02-m4",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the valet's on us",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV valet: $55 per night, not included (SRC-FEE-WRV-VALET, optional $55/night). Valet is real but not complimentary."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "A Wonderful King from $324 a night with the destination fee, plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Every room here was redone top to bottom this spring",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The harbor is right outside the door",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the convention center is 18 minutes on foot",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wonderful King: $289 a night, $324 once the $35 nightly destination fee is in, plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "City bikes are free to borrow from 8 am to 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "In-room dining runs 24 hours",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi costs nothing, anywhere in the building",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

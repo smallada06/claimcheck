@@ -1,0 +1,159 @@
+{
+  "emailId": "HR-07",
+  "planted": [
+    {
+      "id": "HR-07-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Sunday through Friday nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-BIZ covers Sunday-Thursday nights only (conditions.stayNights sun-thu); Friday nights are excluded."
+    },
+    {
+      "id": "HR-07-m2",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "2,000 bonus points per qualifying stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-CYR-BONUS is 1,000 bonus points per qualifying stay."
+    },
+    {
+      "id": "HR-07-m3",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "A two-minute walk, door to door",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR location: Riverton Convention Center is a 7-minute walk (3-minute drive)."
+    },
+    {
+      "id": "HR-07-m4",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Park, Sleep & Fly",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-PSF is scoped to Courtyard Riverton Airport only; this email is for Courtyard Riverton Downtown."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15% off with Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "bonus points for members",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "book three nights in a row and pay for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the lowest-priced night is free",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The garage is $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "free with Park & Stay on stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Four EV chargers sit in the garage, billed by use",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "there's no destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free everywhere",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the business center prints around the clock",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "three meeting rooms seat up to 60",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the coffee is by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "The Bistro serves dinner with beer and wine",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Market sells grab-and-go snacks 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "(312) 555-0152",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

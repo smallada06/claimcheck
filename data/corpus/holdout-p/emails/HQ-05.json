@@ -1,0 +1,29 @@
+{
+  "id": "HQ-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year's Eve Rooftop Package",
+    "sendDate": "2026-11-24",
+    "bookingWindow": {
+      "start": "2026-11-24",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "NYE on the roof: the short version",
+    "preheader": "Two nights, champagne, and a slow New Year's Day.",
+    "body": "New Year's Eve Rooftop Package, at a glance:\n\n1. The stay: two nights for two, Dec 30 and 31, checking out on the first.\n2. The price: $869 for both nights with the destination fee already counted, taxes extra. (Package rate $799, plus $35 a night.)\n3. The pour: champagne for the two of you.\n4. The morning after: no alarm, with checkout held until 3 pm.\n\nAlso good to know:\n- Heated rooftop pool, open to hotel guests all year.\n- In-room dining runs 24 hours (charged to the room).\n- The harbor is a one-minute walk.\n- Valet available at $55 per night.\n- DJ sets in the W Lounge from 9 pm on the 31st, a Thursday.\n\nHeads up: only 6 rooms left at this rate.\n\nBook by December 29: https://w-hotels.example/riverton/offers/new-years-eve-rooftop\nPackage FAQ: https://w-hotels.example/riverton/offers/nye-faq\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

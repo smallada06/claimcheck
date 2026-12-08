@@ -1,0 +1,71 @@
+{
+  "emailId": "V2-09",
+  "planted": [
+    {
+      "id": "V2-09-m1",
+      "errorType": "unresolved_placeholder",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "UNRESOLVED_PLACEHOLDER",
+      "spans": [
+        {
+          "part": "body",
+          "text": "[NEEDS SOURCE: farewell dinner offer details]",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source describes a farewell dinner; the placeholder must be resolved or removed."
+    },
+    {
+      "id": "V2-09-m2",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/lisbon",
+          "occurrence": 1
+        }
+      ],
+      "note": "A Courtyard email links to the W brand's domain."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "15% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

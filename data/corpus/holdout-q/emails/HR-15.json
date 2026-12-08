@@ -1,0 +1,29 @@
+{
+  "id": "HR-15",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Lisbon leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year in Lisbon",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "See the new year in from Lisbon",
+    "preheader": "New Year in Lisbon: two nights for two, breakfast each morning.",
+    "body": "There is a particular hush over Lisbon on the morning of 1 January, and we would like you to hear it.\n\nArrive on 30 December. New Year in Lisbon gives the two of you two nights with breakfast each morning and a bottle of sparkling wine to open whenever the moment feels right. The package is €279 for both nights, all taxes included.\n\nOur guests rate us 4.8 out of 5, and on New Year's Eve you will see why.\n\nThe city centre is a twelve-minute walk away; the airport, about twenty minutes by car. Before you leave, try a tile workshop with Casa Azul. Wi-Fi is free throughout, the fitness centre opens at 6:00 for anyone keeping resolutions, and The Bistro serves dinner if you would rather stay in. Driving? Underground parking is €15 a night, and Mobile Key saves you the queue at reception. Laundry and pressing are available, charged.\n\nReserve by 3 January: https://courtyard.example/lisbon-sample/offers/new-year\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "emailId": "HO-04",
+  "planted": [
+    {
+      "id": "HO-04-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "EV chargers",
+          "occurrence": 1
+        }
+      ],
+      "note": "W Riverton has no EV charging."
+    },
+    {
+      "id": "HO-04-m2",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the Bistro",
+          "occurrence": 1
+        }
+      ],
+      "note": "'The Bistro' is Courtyard vocabulary."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Two cocktails for the price of one",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Lounge Social Hour",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "two cocktails for the price of one",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "gym",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

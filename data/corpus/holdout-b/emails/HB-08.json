@@ -1,0 +1,26 @@
+{
+  "id": "HB-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "December planning",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-17"
+    }
+  },
+  "email": {
+    "subject": "Plan your December trip",
+    "preheader": "Extended Stay Saver: stay 3, pay 2 through Dec 20.",
+    "body": "Need a longer stay in early December? With the Extended Stay Saver you stay three nights and pay for just two, on stays through December 20.\n\nRates start at $149 per night.\n\nWe also offer a free shuttle to Riverton International Airport.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "emailId": "HS-09",
+  "planted": [
+    {
+      "id": "HS-09-m1",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Marriott Bonvoy members who register can earn double points with Winter Double Up on stays from January 11",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP is live from 2026-12-01 (this email sends 2026-12-03), but OPT-DOUBLEUP-CYR: Courtyard Riverton Downtown declined. The members qualifier is present."
+    },
+    {
+      "id": "HS-09-m2",
+      "errorType": "retired_source",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Fall Into Savings is still running, too: 25% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-FALL was retired 2026-10-05 and its windows ended 2026-11-10/11-15. Retired recorded as EXPIRED, as in Holdout O."
+    },
+    {
+      "id": "HS-09-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "or a cocktail at The Bistro bar",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR bar_lounge: no separate bar or lounge; The Bistro serves beer and wine in the evening. No cocktails, no bar."
+    },
+    {
+      "id": "HS-09-m4",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Spring Break Family Deal: 20% off March stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-SPRING is approved but may not be published before 2027-02-01."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Arrive Friday or Saturday",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "stay two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "sleep in until 1",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Friday and Saturday arrivals",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a two-night minimum",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast for two at The Bistro is included every morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "checkout slides to 1 pm",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Kings are $139 a night in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "rooms with two queens are $145",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "no destination fee to add on",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "just taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay makes garage parking free on stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Four EV charging stations are in the garage",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "coffee by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "a glass of wine at The Bistro",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

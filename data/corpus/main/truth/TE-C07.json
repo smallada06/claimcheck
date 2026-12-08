@@ -1,0 +1,63 @@
+{
+  "emailId": "TE-C07",
+  "planted": [
+    {
+      "id": "TE-C07-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$189 a night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$189 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved Two Queens rate is $169."
+    },
+    {
+      "id": "TE-C07-m2",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Winter City Break",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "save 15%",
+          "occurrence": 1
+        }
+      ],
+      "note": "Winter City Break is an EU (Lisbon) offer."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "meeting rooms",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "emailId": "TE-C05",
+  "planted": [
+    {
+      "id": "TE-C05-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "Pool",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "indoor pool",
+          "occurrence": 1
+        }
+      ],
+      "note": "No pool on property."
+    },
+    {
+      "id": "TE-C05-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "spa",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "massage",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "spa",
+          "occurrence": 1
+        }
+      ],
+      "note": "No spa on property."
+    },
+    {
+      "id": "TE-C05-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "complimentary happy hour",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source offers a happy hour."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no resort fee",
+      "claimType": "fee",
+      "occurrence": 1
+    }
+  ]
+}

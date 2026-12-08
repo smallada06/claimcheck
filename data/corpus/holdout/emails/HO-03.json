@@ -1,0 +1,26 @@
+{
+  "id": "HO-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "New Year's Eve package",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "Countdown on the rooftop",
+    "preheader": "Two nights, bubbly at midnight and a lazy New Year's morning.",
+    "body": "Ring in 2027 above the city. The NYE Rooftop Package runs $749 for two nights — $819 all-in with the nightly destination fee — and includes a bottle of bubbly and a 2 pm check-out on January 1.\n\nUpgrade to a private cabana on the WET Deck for the countdown, included with every package.\n\nStays December 30 – January 1. Reserve by December 15.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

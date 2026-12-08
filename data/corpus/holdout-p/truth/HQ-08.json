@@ -1,0 +1,159 @@
+{
+  "emailId": "HQ-08",
+  "planted": [
+    {
+      "id": "HQ-08-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Sunday through Friday",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-BIZ: 15% off Sunday–Thursday night stays (stayNights sun–thu). Friday night is not included."
+    },
+    {
+      "id": "HQ-08-m2",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "2,000 bonus points",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-CYR-BONUS: 1,000 bonus points per qualifying stay (members). Members-only wording is right; the amount is doubled."
+    },
+    {
+      "id": "HQ-08-m3",
+      "errorType": "retired_source",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Weeknight Kings on the fall rate: $179",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-CYR-FALL-RET (King weekday, $179) was retired 2026-10-05 and its stay window ended 2026-11-15. The current November King is $159."
+    },
+    {
+      "id": "HQ-08-m4",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready?promo=WWR15",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-CYR-WORKWEEK registers the path without a query; only utm_* parameters are allowed (ALLOWED_QUERY_PARAMS), so ?promo= needs review."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Book by Dec 15",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready takes 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "for stays through December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Free Wi-Fi in every room and public space",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "A 24-hour business center with printing",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Three meeting rooms that hold up to 60 people",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Bistro for breakfast and evening dining (charged)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Coffee by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "a 7-minute walk away",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Kings at $159",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens at $169 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "no destination or resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Parking is $18 a night in our garage",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/meetings",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

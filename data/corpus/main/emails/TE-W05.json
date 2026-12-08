@@ -1,0 +1,26 @@
+{
+  "id": "TE-W05",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "December holiday rooms",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Holiday nights at W Riverton",
+    "preheader": "December rooms from $329 a night. Book now.",
+    "body": "December is the season to show up and show out.\n\nWonderful King rooms are $329 a night — $364 per night total, including the $35 nightly destination fee — and the Holiday Weekend Takeover adds a welcome cocktail on arrival.\n\nStays December 18 – January 3. Book by December 15 and get a $100 spa credit.\n\nOur Whatever/Whenever team will handle the rest.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

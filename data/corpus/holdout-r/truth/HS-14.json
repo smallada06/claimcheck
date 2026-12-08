@@ -1,0 +1,114 @@
+{
+  "emailId": "HS-14",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "December Kings at $124 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "five minutes from the airport",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a King is $124 a night in December",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "a room with two queens is $134",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "You won't find a destination or resort fee on your bill",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "one night in a King, seven days of parking and the shuttle for $199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "taxes extra",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book at least 14 days out with the Advance Purchase Saver and save 15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "those rates are prepaid and can't be refunded",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Marriott Bonvoy members who register for Holiday Double Points and book by December 15 earn 2X points on stays through January 10",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Our free shuttle to Riverton International leaves every 30 minutes from 4:30 am until midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The indoor pool is heated and open from 6 am to 10 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the business center will print your boarding pass at any hour",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "pets are welcome with a $75 cleaning fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Our building is LEED Silver certified",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "(312) 555-0163",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "HC-08",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Locals and hotel guests",
+    "offerIntent": "Lounge Social Hour",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-31"
+    },
+    "stayWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Two drinks. One price.",
+    "preheader": "Lounge Social Hour: two-for-one cocktails, 5–7 pm.",
+    "body": "Lounge Social Hour is two-for-one house cocktails, 5 to 7 pm daily.\n\nWi-Fi is complimentary throughout the hotel, and the gym is open 24 hours.\n\nWe undercut all OTAs on every room type.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "HB-04",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "Lounge and rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Lounge life",
+    "preheader": "Happy hour, the W way.",
+    "body": "Every evening from 5 to 7, Lounge Social Hour pours buy-one-get-one house cocktails.\n\nStaying with us this month? W Riverton rooms run $309 per night, $344 with the nightly destination fee.\n\nPlus, our kids' club keeps little ones busy while you unwind at the spa.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

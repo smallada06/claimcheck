@@ -1,0 +1,26 @@
+{
+  "id": "HC-06",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Couples, nightlife",
+    "offerIntent": "New Year's Eve Rooftop Package",
+    "sendDate": "2026-11-25",
+    "bookingWindow": {
+      "start": "2026-11-25",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "Midnight, from the top.",
+    "preheader": "New Year's Eve Rooftop Package — two nights on the roof.",
+    "body": "The New Year's Eve Rooftop Package: two nights, champagne at midnight and a 2 pm checkout on January 1 — $799 for the stay plus the $35 nightly destination fee, or $869 total.\n\nSpend the countdown on the hottest rooftop in the city.\n\nLove it or your money back.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

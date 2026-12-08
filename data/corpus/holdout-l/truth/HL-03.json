@@ -1,0 +1,73 @@
+{
+  "emailId": "HL-03",
+  "planted": [
+    {
+      "id": "HL-03-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "three days before arrival",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-ADVANCE requires purchase at least 14 days ahead; three days does not qualify."
+    },
+    {
+      "id": "HL-03-m2",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "were $194 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-REFPRICE requires a documented former price. SRC-LEG-SUBST-CYA-REFPRICE substantiates $154 for a King at this hotel through November, not $194."
+    },
+    {
+      "id": "HL-03-m3",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "(312) 555-0152",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-CYR-PHONE registers this number for Courtyard Riverton Downtown. Courtyard Riverton Airport uses SRC-LNK-CYA-PHONE, (312) 555-0163."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "15% off King rooms",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "five-minute drive",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "shuttle runs at no charge",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

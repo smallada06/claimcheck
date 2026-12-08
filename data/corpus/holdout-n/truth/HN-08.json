@@ -1,0 +1,91 @@
+{
+  "emailId": "HN-08",
+  "planted": [
+    {
+      "id": "HN-08-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "you can cancel free up to 24 hours before arrival",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-ADVANCE is prepaid and non-refundable (conditions.refundable false)."
+    },
+    {
+      "id": "HN-08-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Gold members can also stretch checkout to 4 pm",
+          "occurrence": 1
+        }
+      ],
+      "note": "4 pm late checkout is SRC-LOY-ELITE-LATE-4PM, eligibility Platinum and above; the campaign audience is Gold (SRC-LOY-LATE-CO gives Gold a 2 pm checkout)."
+    },
+    {
+      "id": "HN-08-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the greenest hotel at the airport",
+          "occurrence": 1
+        }
+      ],
+      "note": "Overstatement next to a real fact: SRC-LEG-SUBST-CYA-LEED backs 'LEED Silver' wording only, not general environmental superlatives (SRC-LEG-US-GREEN, SRC-LEG-US-SUBST)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "take 15% off with the Advance Purchase Saver",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "at least 14 days before you arrive and save 15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "King rooms are $119 a night in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "you'll earn a 25% bonus on base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a five-minute drive from the airport",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

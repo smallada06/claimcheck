@@ -1,0 +1,33 @@
+{
+  "emailId": "HJ-06",
+  "planted": [
+    {
+      "id": "HJ-06-m1",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/riverton-downtown/november-special",
+          "occurrence": 1
+        }
+      ],
+      "note": "The URL uses an approved Courtyard domain but is absent from the link repository; the exact page needs owner confirmation."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "24-hour business center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

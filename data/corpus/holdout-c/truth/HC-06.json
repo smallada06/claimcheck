@@ -1,0 +1,59 @@
+{
+  "emailId": "HC-06",
+  "planted": [
+    {
+      "id": "HC-06-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "hottest rooftop in the city",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unsubstantiated superlative."
+    },
+    {
+      "id": "HC-06-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "your money back",
+          "occurrence": 1
+        }
+      ],
+      "note": "Guarantee with no approved source."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "New Year's Eve Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "New Year's Eve Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "champagne",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$869 total",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

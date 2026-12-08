@@ -1,0 +1,26 @@
+{
+  "id": "CTL-C1",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Work Week Ready business promo",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Make your November work trip easier",
+    "preheader": "Work Week Ready: 15% off weeknight stays at Courtyard Riverton Downtown.",
+    "body": "Heading to Riverton for work this November? We've made it simple.\n\nWith Work Week Ready, you save 15% on Sunday–Thursday stays. King rooms start at $159 per night before the discount, and there is no resort fee.\n\nEvery stay includes free Wi-Fi, a 24-hour fitness center and a desk that's actually built for work. Grab breakfast or an evening bite at The Bistro.\n\nMarriott Bonvoy members earn 1,000 bonus points per stay through December 20. Need to meet? Our meeting rooms hold up to 60 people.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

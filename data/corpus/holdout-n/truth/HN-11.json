@@ -1,0 +1,60 @@
+{
+  "emailId": "HN-11",
+  "planted": [],
+  "correct": [
+    {
+      "part": "body",
+      "text": "every Saturday, the heated rooftop pool comes alive with live DJ sets",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "every hotel guest gets a welcome cocktail",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two-for-one house cocktails in the lounge daily from 5 to 7 pm",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$324 a night including the $35 destination fee, plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "grab a city bike between 8 am and 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the waterfront, a minute's walk from the lobby",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the bath amenities by Maison Verde",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "the Wi-Fi is free",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/winter-wet-deck-sessions",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "HF-02",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Families planning a holiday visit",
+    "offerIntent": "Holiday Family Getaway package",
+    "sendDate": "2026-12-01",
+    "bookingWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-20",
+      "end": "2026-12-21"
+    }
+  },
+  "email": {
+    "subject": "Bring the family downtown for the holidays",
+    "preheader": "Two nights, breakfast together, and an easy base in Riverton.",
+    "body": "Turn a holiday visit into a little time away together. The Holiday Family Getaway starts at $389 for two nights, with daily breakfast for two at The Bistro.\n\nBetween plans, you can use the hotel's complimentary Wi-Fi or pick up a bite at The Bistro.\n\nSee your dates and book at https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nTerms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

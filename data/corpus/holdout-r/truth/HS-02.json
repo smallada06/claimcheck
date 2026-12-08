@@ -1,0 +1,159 @@
+{
+  "emailId": "HS-02",
+  "planted": [
+    {
+      "id": "HS-02-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every evening of your stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY terms: one welcome cocktail per guest on arrival. A cocktail every evening contradicts the inclusion. 'Each guest gets a welcome cocktail' is the true remainder of the same clause and is not listed as correct."
+    },
+    {
+      "id": "HS-02-m2",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Our WOW Suite is yours in December for $1,185 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-WOW-2612 ($1,150 + $35 fee = $1,185) is a DRAFT awaiting Revenue Management sign-off. Draft recorded as NOT_YET_VALID (judgment item)."
+    },
+    {
+      "id": "HS-02-m3",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "by December 31",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-NYE booking window ends 2026-12-29. A December 31 booking deadline is outside it (and after the package's first night). Recorded as CONTRADICTS_SOURCE (judgment item)."
+    },
+    {
+      "id": "HS-02-m4",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Platinum Elite members, breakfast is on us every morning of your stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-PLAT-BREAKFAST is replaced at W Riverton by SRC-EXC-WRV-PLAT-BREAKFAST (a $20 F&B credit per night) for stays 2026-11-01 to 2027-01-31 while the restaurant is renovated."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Twenty percent off holiday stays",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "a rooftop New Year's Eve for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "From December 18 through January 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "20% off our Best Available Rate",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "when you stay two nights or longer",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Reserve by December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "gives the two of you two nights, December 30 to January 1",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "with champagne",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a lazy 2 pm checkout on New Year's Day",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "It comes to $869 all in",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the destination fee for both nights included",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Everyone signed in as a Marriott Bonvoy member saves 10% when they book direct",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Pets welcome",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "one-time $150 pet fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/new-years-eve-rooftop",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

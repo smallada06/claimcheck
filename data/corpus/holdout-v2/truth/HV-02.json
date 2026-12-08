@@ -1,0 +1,82 @@
+{
+  "emailId": "HV-02",
+  "planted": [
+    {
+      "id": "HV-02-m1",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Winter Double Up",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "doubles the points",
+          "occurrence": 1
+        }
+      ],
+      "note": "The hotel declined the Winter Double Up enterprise campaign."
+    },
+    {
+      "id": "HV-02-m2",
+      "errorType": "unresolved_placeholder",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "UNRESOLVED_PLACEHOLDER",
+      "spans": [
+        {
+          "part": "body",
+          "text": "[needs source - oversized vehicle parking]",
+          "occurrence": 1
+        }
+      ],
+      "note": "Lower-case placeholder without a colon."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$139 a night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "no resort fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$139 a night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no resort fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free self-parking",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

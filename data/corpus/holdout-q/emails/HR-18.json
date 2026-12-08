@@ -1,0 +1,29 @@
+{
+  "id": "HR-18",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Marriott Bonvoy members, Lisbon",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Member savings in Lisbon",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "For members: Lisbon, quietly",
+    "preheader": "Member Rate, double points, a winter discount.",
+    "body": "Three ways to make a Lisbon stay go further.\n\nThe first is yours for signing in: the Member Rate, 10% off. The second is seasonal: Winter City Break, 15% off any stay of two nights or more. The third takes one click: register for Holiday Double Points and your nights earn 2X.\n\nBefore any of that, a King is €129 a night and a Superior Twin €145, with VAT included and the city tourist tax paid at the hotel.\n\nWhat's here: a fitness centre open 6:00–23:00, The Bistro for breakfast and dinner, two meeting rooms, laundry and pressing on request (charged), and parking below ground at €15 a night. What isn't: a pool or a spa, so spend the afternoon at a tile workshop with Casa Azul instead.\n\nTwelve minutes on foot and you're in the city centre; the airport is a twenty-minute drive.\n\nReserve: https://courtyard.example/lisbon-sample/reserve\nWrite to us: lisbon.sample@courtyard.example\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

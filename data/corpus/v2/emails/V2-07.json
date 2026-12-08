@@ -1,0 +1,31 @@
+{
+  "id": "V2-07",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-22",
+    "bookingWindow": {
+      "start": "2026-10-22",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Make November a weekend thing",
+    "preheader": "Wonderful King rooms at W Riverton.",
+    "body": "Weekends were made for this.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nHead up to the heated rooftop pool, then let the lounge take it from there. Arriving by car? Valet parking is free all weekend.\n\nBook at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  },
+  "previousEmail": {
+    "subject": "Make November a weekend thing",
+    "preheader": "Wonderful King rooms at W Riverton.",
+    "body": "Weekends were made for this.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nHead up to the heated rooftop pool, then let the lounge take it from there.\n\nBook at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

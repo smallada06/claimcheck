@@ -1,0 +1,29 @@
+{
+  "id": "HQ-17",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "European leisure travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year in Lisbon",
+    "sendDate": "2026-11-25",
+    "bookingWindow": {
+      "start": "2026-11-25",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "New Year in Lisbon: two nights, breakfast and something sparkling",
+    "preheader": "€299 for two, arriving the 30th. Book by Dec 29.",
+    "body": "Ring in 2027 with us.\n\nThe New Year in Lisbon package includes:\n• Two nights for two guests, arriving on the 30th\n• Breakfast each morning\n• A bottle of sparkling wine\n• All for €299, normally €349\n\nThe city tourist tax is settled at the hotel; VAT is already in the price.\n\nAt midnight, toast the fireworks from our rooftop bar. Our Whatever/Whenever team can arrange restaurant tables and taxis.\n\nMarriott Bonvoy members: register for Holiday Double Points and earn double points on stays through 10 Jan, when you book by 15 Dec.\n\nYou'll find the lowest price for this package online right here, guaranteed.\n\nPrefer to keep fit over the holiday? The fitness room is complimentary for guests. Rooms with step-free access can be requested when you book, at no surcharge.\n\nBooking closes on 29 Dec.\n\nReserve: https://courtyard.example/lisbon-sample/offers/new-year\nOur hotel: https://courtyard.example/lisbon-sample\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

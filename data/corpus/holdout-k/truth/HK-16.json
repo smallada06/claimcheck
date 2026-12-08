@@ -1,0 +1,39 @@
+{
+  "emailId": "HK-16",
+  "planted": [
+    {
+      "id": "HK-16-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "cheaper than Expedia",
+          "occurrence": 1
+        }
+      ],
+      "note": "A price comparison with a named competitor needs substantiation (SRC-LEG-US-SUBST), and it names a third-party brand."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "10%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

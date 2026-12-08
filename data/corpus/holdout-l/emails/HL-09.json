@@ -1,0 +1,29 @@
+{
+  "id": "HL-09",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Airport travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Advance Purchase Saver",
+    "sendDate": "2026-11-04",
+    "bookingWindow": {
+      "start": "2026-11-04",
+      "end": "2026-11-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Make the airport part easy",
+    "preheader": "A King room, a short ride and a plan in place.",
+    "body": "King rooms are $134 per night, plus taxes. Before the November promotion, King rooms were regularly $154 per night. With Advance Purchase Saver, book at least 14 days ahead to receive 15% off. The rate is prepaid and non-refundable.\n\nThe airport is a five-minute drive away, and our shuttle is complimentary. Call (312) 555-0163 or email riverton.airport@courtyard.example. Reserve: https://courtyard.example/riverton-airport/book?utm_source=email.\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

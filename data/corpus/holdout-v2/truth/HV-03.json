@@ -1,0 +1,65 @@
+{
+  "emailId": "HV-03",
+  "planted": [
+    {
+      "id": "HV-03-m1",
+      "errorType": "added_after_edit",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "complimentary spa treatment",
+          "occurrence": 1
+        }
+      ],
+      "note": "Added after the check; spa treatments are charged."
+    },
+    {
+      "id": "HV-03-m2",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/spa",
+          "occurrence": 1
+        }
+      ],
+      "note": "Link changed after the check to an unregistered page."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "spa",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

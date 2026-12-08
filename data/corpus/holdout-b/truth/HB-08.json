@@ -1,0 +1,71 @@
+{
+  "emailId": "HB-08",
+  "planted": [
+    {
+      "id": "HB-08-m1",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$149 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "December rates are still draft."
+    },
+    {
+      "id": "HB-08-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "free shuttle to Riverton International Airport",
+          "occurrence": 1
+        }
+      ],
+      "note": "No airport shuttle."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Extended Stay Saver",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "stay 3, pay 2",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "through Dec 20",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Extended Stay Saver",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "stay three nights and pay for just two",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "through December 20",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

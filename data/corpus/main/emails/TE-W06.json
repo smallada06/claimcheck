@@ -1,0 +1,26 @@
+{
+  "id": "TE-W06",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Weekend at the W, sorted",
+    "preheader": "Wonderful King rooms from $259 a night.",
+    "body": "Check in Friday, check out Sunday, repeat as needed.\n\nWonderful King rooms start at $259 per night ($294 per night total, including the $35 nightly destination fee).\n\nDriving? Ask about our Park & Stay package for free self-parking.\n\nThe heated rooftop pool and 24-hour fitness studio are yours all weekend.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

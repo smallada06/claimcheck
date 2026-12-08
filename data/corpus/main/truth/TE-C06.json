@@ -1,0 +1,52 @@
+{
+  "emailId": "TE-C06",
+  "planted": [
+    {
+      "id": "TE-C06-m1",
+      "errorType": "retired_source",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$179 a night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$179 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "$179 fall weekday rate was retired; current approved November King rate ($159) contradicts it (rule 4 precedes rule 5)."
+    },
+    {
+      "id": "TE-C06-m2",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Whatever/Whenever",
+          "occurrence": 1
+        }
+      ],
+      "note": "'Whatever/Whenever' is W vocabulary."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

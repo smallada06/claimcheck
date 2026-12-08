@@ -1,0 +1,121 @@
+{
+  "emailId": "HP-15",
+  "planted": [
+    {
+      "id": "HP-15-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "€279",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYL-NYE package price is €299 for 2 nights."
+    },
+    {
+      "id": "HP-15-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "A free airport transfer",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL airport_shuttle: 'No airport shuttle.'"
+    },
+    {
+      "id": "HP-15-m3",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/lisbon-sample/offers/new-year?ref=newsletter",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-CYL-NYE registers the URL without parameters; ALLOWED_QUERY_PARAMS permits only utm_* parameters, so '?ref=' needs review."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Two nights for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "breakfast and a bottle of bubbles",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two nights for two from 30 December",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "breakfast each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a bottle of sparkling wine",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the city tax is paid at the hotel",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key through the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "laundry and pressing service (charged)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Two meeting rooms are available",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is complimentary",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book by 29 December",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/reserve",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

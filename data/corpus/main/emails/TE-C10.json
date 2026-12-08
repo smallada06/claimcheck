@@ -1,0 +1,26 @@
+{
+  "id": "TE-C10",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Leisure and business travelers",
+    "offerIntent": "Last-minute holiday stays",
+    "sendDate": "2026-12-18",
+    "bookingWindow": {
+      "start": "2026-12-18",
+      "end": "2026-12-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-26",
+      "end": "2027-01-10"
+    }
+  },
+  "email": {
+    "subject": "Last-minute holiday stay? We've got rooms",
+    "preheader": "Work Week Ready savings and double points through the new year.",
+    "body": "Holiday travel plans still up in the air? Courtyard Riverton Downtown has you covered.\n\nSave 15% with Work Week Ready, and earn double points on your stay.\n\nPark for free with Park & Stay when you book two nights or more, and stay productive with free Wi-Fi.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

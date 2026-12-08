@@ -1,0 +1,68 @@
+{
+  "emailId": "TE-C10",
+  "planted": [
+    {
+      "id": "TE-C10-m1",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "Work Week Ready",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "Save 15%",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "Work Week Ready",
+          "occurrence": 1
+        }
+      ],
+      "note": "Work Week Ready's publish window ended Dec 15."
+    },
+    {
+      "id": "TE-C10-m2",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "double points",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "double points",
+          "occurrence": 1
+        }
+      ],
+      "note": "Holiday Double Points booking window ended Dec 15."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Park for free",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

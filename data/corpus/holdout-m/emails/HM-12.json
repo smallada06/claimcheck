@@ -1,0 +1,29 @@
+{
+  "id": "HM-12",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "No surprises at checkout",
+    "preheader": "What you see is what you pay.",
+    "body": "Wonderful King rooms are $289 per night with no hidden extras. We've scrapped the destination charge for November.\n\nWe're the official hotel of the Riverton Marathon, and Peloton bikes are waiting in every suite.\n\nYour stay is carbon neutral, and breakfast for two comes with every room.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

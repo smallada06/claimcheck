@@ -1,0 +1,120 @@
+{
+  "emailId": "HS-18",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Kings at €119 a night in January and February",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "VAT included",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "takes 15% off any stay of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "booked by 15 February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Check in with Mobile Key from the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Walk twelve minutes into the city centre",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness centre before it closes at 23:00",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast at The Bistro (the buffet is charged separately)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "reach the airport in about twenty minutes by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a King room is €119 a night for January and February stays",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "VAT included",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "with the city tourist tax paid at the hotel",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Underground parking is €15 a night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi costs nothing",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "accessible rooms are available on request at no extra charge",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break stays run until 28 February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "lisbon.sample@courtyard.example",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

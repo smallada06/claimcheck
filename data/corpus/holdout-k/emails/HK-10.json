@@ -1,0 +1,29 @@
+{
+  "id": "HK-10",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Travelers flying through Riverton",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Plan ahead and save at Courtyard Riverton Airport",
+    "preheader": "Early bookers save more.",
+    "body": "Plan ahead with the Advance Purchase Saver: save 15% when you book at least 7 days ahead, with free cancellation.\n\nKing rooms are $134 per night before the discount.\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

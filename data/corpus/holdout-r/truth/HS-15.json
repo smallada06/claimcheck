@@ -1,0 +1,139 @@
+{
+  "emailId": "HS-15",
+  "planted": [
+    {
+      "id": "HS-15-m1",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "From January, Kings start at €119",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-CYL-KING-2701 (€119, Jan–Mar 2027) may not be published before 2026-12-01; this email sends 2026-11-18."
+    },
+    {
+      "id": "HS-15-m2",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Every price you see includes every tax, so there's nothing to pay on arrival",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL pricing: VAT included, but the city tourist tax is paid at the hotel. No figure in the wording."
+    },
+    {
+      "id": "HS-15-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Best Rate Guarantee",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-SUBST-BRG substantiates 'Best Rate Guarantee' for the US only; SRC-LEG-EU-UCPD requires Legal review of price guarantees in the EU."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15% off stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "until 28 February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "takes 15% off when you stay two nights or longer",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book by 15 February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stay until 28 February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Through December, a King room is €129 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "a Superior Twin €145",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "We're a twelve-minute walk from the city centre",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "about twenty minutes by car from the airport",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast is a buffet at The Bistro, available to purchase each morning",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The fitness centre opens at 6:00 and closes at 23:00",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free throughout",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "underground parking costs €15 a night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

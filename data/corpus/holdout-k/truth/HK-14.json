@@ -1,0 +1,59 @@
+{
+  "emailId": "HK-14",
+  "planted": [
+    {
+      "id": "HK-14-m1",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Only 3 rooms left",
+          "occurrence": 1
+        }
+      ],
+      "note": "A scarcity claim needs live inventory evidence; the registry has none (SRC-LEG-US-URGENCY)."
+    },
+    {
+      "id": "HK-14-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "48 hours only",
+          "occurrence": 1
+        }
+      ],
+      "note": "Work Week Ready (SRC-OFF-CYR-BIZ) stays bookable until Dec 15; it does not end 48 hours after the Oct 20 send."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "weeknight stays",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

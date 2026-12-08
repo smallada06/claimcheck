@@ -1,0 +1,29 @@
+{
+  "id": "HK-19",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business and leisure travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Questions about your stay?",
+    "preheader": "We're here to help.",
+    "body": "Questions about your booking? Email reservations@courtyard-riverton.com or call +1 (312) 555-0199.\n\nTo reach the front desk directly, call +1 (312) 555-0152.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

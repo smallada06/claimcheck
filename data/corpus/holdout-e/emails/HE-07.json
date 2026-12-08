@@ -1,0 +1,30 @@
+{
+  "id": "HE-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Gold Elite members and above",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "December airport stay for Gold Elite",
+    "sendDate": "2026-11-15",
+    "bookingWindow": {
+      "start": "2026-11-15",
+      "end": "2026-11-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-10",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "A smooth December arrival",
+    "preheader": "A shuttle, a King room, and time to settle in.",
+    "body": "Your December trip is easier from the airport. A King room is $124 per night, and our complimentary shuttle runs to and from Riverton International Airport every 30 minutes from 4:30 am to midnight.\n\nEnjoy a room upgrade at check-in and 2 pm late checkout, both subject to availability.\n\nReserve at https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

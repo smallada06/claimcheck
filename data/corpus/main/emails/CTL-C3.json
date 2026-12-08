@@ -1,0 +1,26 @@
+{
+  "id": "CTL-C3",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Winter City Break (EU)",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "A winter city break in Lisbon",
+    "preheader": "Save 15% with Winter City Break at Courtyard Lisbon Sample.",
+    "body": "Lisbon in December: mild days, bright evenings and the city to yourself.\n\nBook a Winter City Break and save 15% on stays of two nights or more. King rooms are €129 per night before the discount.\n\nStart the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center.\n\nMarriott Bonvoy members get the Member Rate and earn double points on stays through January 10.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

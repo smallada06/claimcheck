@@ -1,0 +1,73 @@
+{
+  "emailId": "TE-W10",
+  "planted": [
+    {
+      "id": "TE-W10-m1",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Holiday Family Getaway",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$399 for two nights",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "breakfast for two",
+          "occurrence": 1
+        }
+      ],
+      "note": "Holiday Family Getaway is a Courtyard Riverton Downtown package."
+    },
+    {
+      "id": "TE-W10-m2",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Valentine's Weekend Escape",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "champagne",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "room upgrade",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved, but its publish window opens Jan 15, 2027."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

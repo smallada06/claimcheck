@@ -1,0 +1,29 @@
+{
+  "id": "HN-10",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Couples planning New Year's Eve",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year in Lisbon",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "Ring in 2027 in Lisbon",
+    "preheader": "Two nights for two, breakfast and bubbles for €299.",
+    "body": "Spend New Year's Eve in Lisbon. New Year in Lisbon gives the two of you two nights, breakfast each morning and a bottle of sparkling wine to open at midnight, all for €299, VAT included; the city tourist tax is paid at the hotel.\n\nOnly three rooms are left for New Year's Eve, so don't wait.\n\nCheck in from your phone and the Wi-Fi is free throughout the hotel. Questions about your stay? Call +351 21 000 0174 or write to lisbon.reservations@courtyard.example.\n\nSee the package: https://courtyard.example/lisbon-sample/offers/new-year\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

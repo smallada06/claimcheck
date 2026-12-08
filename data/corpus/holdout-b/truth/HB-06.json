@@ -1,0 +1,63 @@
+{
+  "emailId": "HB-06",
+  "planted": [
+    {
+      "id": "HB-06-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$379 for both nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved sources say $399 and $429 (and conflict)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Holiday Family Getaway",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "breakfast daily for two",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Family Getaway",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast for two",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 through January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "park free",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HM-11",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekday stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "November rates, all winter long",
+    "preheader": "Lock it in today.",
+    "body": "King rooms are $159 per night, and you can stay at that rate any night through the end of February.\n\nThis rate is good until Valentine's Day. Book whenever you like; there's no deadline.\n\nWork Week Ready takes 15% off weekday stays, weekends included.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

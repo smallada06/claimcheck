@@ -1,0 +1,65 @@
+{
+  "emailId": "HC-05",
+  "planted": [
+    {
+      "id": "HC-05-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "No other hotel in Lisbon offers a lower nightly price",
+          "occurrence": 1
+        }
+      ],
+      "note": "EU comparison claim without substantiation."
+    },
+    {
+      "id": "HC-05-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "steam room",
+          "occurrence": 1
+        }
+      ],
+      "note": "No steam room (no spa) on property."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "15% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    }
+  ]
+}

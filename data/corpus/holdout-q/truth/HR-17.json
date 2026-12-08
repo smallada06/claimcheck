@@ -1,0 +1,139 @@
+{
+  "emailId": "HR-17",
+  "planted": [
+    {
+      "id": "HR-17-m1",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Our King rooms were €160",
+          "occurrence": 1
+        }
+      ],
+      "note": "EU price reduction announcement / former price comparison: SRC-LEG-EU-REFPRICE requires Legal review; no €160 regular price is on file."
+    },
+    {
+      "id": "HR-17-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "park free underground",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL: underground parking is €15 per night (not complimentary)."
+    },
+    {
+      "id": "HR-17-m3",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "reservas@courtyard.example",
+          "occurrence": 1
+        }
+      ],
+      "note": "The registered Lisbon contact is lisbon.sample@courtyard.example (SRC-LNK-CYL-EMAIL); reservas@ is not in the link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Kings at €129 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "VAT included",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Superior Twins are €145",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "VAT is included",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the city tourist tax is settled at the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Stay two nights or more and the Winter City Break takes 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "members who register for Holiday Double Points earn twice the points on December stays",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "walk twelve minutes to the city centre",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The fitness centre is open from 6:00 to 23:00",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the breakfast buffet is there to buy each morning",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi costs nothing",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The airport is twenty minutes by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "+351 21 000 0174",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/reserve",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

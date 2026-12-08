@@ -1,0 +1,29 @@
+{
+  "id": "HQ-10",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Weekend Recharge",
+    "sendDate": "2026-12-03",
+    "bookingWindow": {
+      "start": "2026-12-03",
+      "end": "2027-03-12"
+    },
+    "stayWindow": {
+      "start": "2027-01-08",
+      "end": "2027-03-28"
+    }
+  },
+  "email": {
+    "subject": "Weekend Recharge is back: breakfast and a 1 pm checkout",
+    "preheader": "Two nights, breakfast for two, starting January 8.",
+    "body": "WEEKEND RECHARGE\nArrive Thursday, Friday or Saturday, stay two nights or more, and we'll cover breakfast for two at The Bistro each morning, plus a 1 pm late checkout.\n\nTHE RATE\nJanuary Kings are $139 a night, plus taxes. Planning further out? February Kings drop to $129.\n\nTHE PERKS\nPark & Stay: free self-parking on stays of two nights or more, through January 31.\nFour EV charging stations in the garage, billed by use.\nA 24-hour fitness center for the Saturday sweat.\nCoffee by Riverton Roasters to start the day.\n\nTHE BONUS\nMembers can register for Winter Double Up and earn double points on weekend stays.\n\nTHE DETAILS\nWeekend Recharge stays run January 8 to March 28; book by March 12.\n\nQuestions? Call the front desk at (312) 555-0199.\n\nBook it: https://courtyard.example/riverton-downtown/offers/weekend-recharge\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

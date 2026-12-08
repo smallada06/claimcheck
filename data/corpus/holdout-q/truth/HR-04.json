@@ -1,0 +1,153 @@
+{
+  "emailId": "HR-04",
+  "planted": [
+    {
+      "id": "HR-04-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "three times the base points",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP is 2X base points (W Riverton opted in, OPT-DOUBLEUP-WRV); 'three times' states 3X."
+    },
+    {
+      "id": "HR-04-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "as Gold your upgrade can stretch all the way to a suite",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-UPGRADE: Gold Elite gets an enhanced room; upgrades that may include select suites are Platinum Elite and above. The sentence promises suites to Gold readers."
+    },
+    {
+      "id": "HR-04-m3",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "breakfast is on us every morning of your stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-EXC-WRV-PLAT-BREAKFAST (stays 2026-11-01..2027-01-31) replaces the Platinum breakfast benefit at W Riverton with a $20 food and beverage credit per night during the restaurant renovation."
+    },
+    {
+      "id": "HR-04-m4",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$634 a night, fee included",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STE-2701: Spectacular Suite $589/night in January 2027 + SRC-FEE-WRV-DEST $35 = $624 all-in, not $634."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter Double Up counts stays from January 11",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "preheader",
+      "text": "Register first",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold status adds a 25% bonus on base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "an enhanced room is yours whenever one is open",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Your welcome gift lands as bonus points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a 2 pm checkout is yours to ask for, subject to availability",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a Wonderful King is $294 a night with the $35 destination fee folded in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the heated rooftop pool is open year-round",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness studio runs 24 hours",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is complimentary",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Whatever/Whenever desk handles the rest, 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/elite-benefits",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

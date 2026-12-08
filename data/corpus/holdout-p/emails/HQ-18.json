@@ -1,0 +1,29 @@
+{
+  "id": "HQ-18",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "European leisure travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter City Break",
+    "sendDate": "2026-11-19",
+    "bookingWindow": {
+      "start": "2026-11-19",
+      "end": "2026-12-30"
+    },
+    "stayWindow": {
+      "start": "2026-11-19",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Two nights in Lisbon, 15% lighter",
+    "preheader": "Winter City Break at Courtyard Lisbon Sample, for stays of two nights or more.",
+    "body": "Short break, simple plan.\n\n1. Stay at least two nights and Winter City Break takes 15% off.\n2. Pick your room: a King at €129 or a Superior Twin at €145 per night, VAT included. The municipal tourist tax is paid on site.\n3. Walk into town: the city center is 12 minutes on foot. From Lisbon Airport, allow about 20 minutes by car.\n4. Spend an afternoon at a tile workshop with Casa Azul.\n5. Keep moving: the fitness room opens at 6:00 and closes at 23:00.\n\nAlso useful: two meeting rooms if work comes along, complimentary Wi-Fi throughout, accessible rooms on request at no surcharge, underground parking at €15 a night, and a laundry and pressing service (charged). Breakfast is available to buy each morning at The Bistro. No resort fee is added to your bill.\n\nQuestions? +351 21 000 0174 or lisbon.sample@courtyard.example\n\nReserve: https://courtyard.example/lisbon-sample/reserve\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

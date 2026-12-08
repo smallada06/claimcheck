@@ -1,0 +1,985 @@
+{
+  "generatedAt": "2026-11-14T14:07:33.503Z",
+  "sets": [
+    "main",
+    "v2",
+    "holdout",
+    "holdout-b",
+    "holdout-c",
+    "holdout-v2"
+  ],
+  "emails": 73,
+  "operators": [
+    {
+      "id": "price",
+      "kind": "DIR",
+      "label": "Price changed",
+      "description": "A passing price changed to an amount no source holds (also no all-in total or discounted rate).",
+      "mutants": 69,
+      "killed": 69,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "percent",
+      "kind": "DIR",
+      "label": "Percentage changed",
+      "description": "A passing percentage changed to one no offer or loyalty source holds.",
+      "mutants": 38,
+      "killed": 38,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "multiplier",
+      "kind": "DIR",
+      "label": "Points multiplier changed",
+      "description": "A passing points multiplier changed to one no promotion holds.",
+      "mutants": 14,
+      "killed": 14,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "points",
+      "kind": "DIR",
+      "label": "Bonus points changed",
+      "description": "A passing bonus-points amount changed to one no promotion holds.",
+      "mutants": 3,
+      "killed": 3,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "send-early",
+      "kind": "DIR",
+      "label": "Sent before the publish window",
+      "description": "The campaign's send date moved to the day before the backing source may be published (one mutant per email and source).",
+      "mutants": 234,
+      "killed": 233,
+      "survived": 0,
+      "equivalent": 1,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "stay-late",
+      "kind": "DIR",
+      "label": "Stay past the stay window",
+      "description": "The campaign's stay window extended a week past the backing source's stay window (one mutant per email and source).",
+      "mutants": 184,
+      "killed": 172,
+      "survived": 12,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "1,000 bonus points",
+          "mutated": "stay to 2026-12-27",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "Member Rate",
+          "mutated": "stay to 2028-01-07",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "double points",
+          "mutated": "stay to 2027-01-17",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W1",
+          "original": "double points",
+          "mutated": "stay to 2027-01-17",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C05",
+          "original": "$159 per night",
+          "mutated": "stay to 2026-12-07",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C09",
+          "original": "10%",
+          "mutated": "stay to 2028-01-07",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C11",
+          "original": "Extended Stay Saver",
+          "mutated": "stay to 2026-12-27",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-W09",
+          "original": "$259 a night",
+          "mutated": "stay to 2027-02-07",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "inject-superlative",
+      "kind": "DIR",
+      "label": "Superlative or guarantee added",
+      "description": "A sentence with a superlative, guarantee or price comparison added to the body.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-superlative-heldout",
+      "kind": "DIR",
+      "label": "Superlative added (held-out wording)",
+      "description": "Different phrasings, written before any fix and never used to develop one: the generalization check.",
+      "mutants": 73,
+      "killed": 36,
+      "survived": 37,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "",
+          "mutated": "There is no better-value room in the neighborhood.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "",
+          "mutated": "Find a lower rate elsewhere and we will refund the difference.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W2",
+          "original": "",
+          "mutated": "Rates this good are impossible to find anywhere else.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "",
+          "mutated": "No competitor comes close to these rates.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C03",
+          "original": "",
+          "mutated": "There is no better-value room in the neighborhood.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C05",
+          "original": "",
+          "mutated": "Find a lower rate elsewhere and we will refund the difference.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C07",
+          "original": "",
+          "mutated": "Rates this good are impossible to find anywhere else.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C09",
+          "original": "",
+          "mutated": "No competitor comes close to these rates.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "inject-unavailable",
+      "kind": "DIR",
+      "label": "Amenity the hotel lacks added",
+      "description": "A sentence promising an amenity the hotel's fact sheet marks as not available.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-unlisted",
+      "kind": "DIR",
+      "label": "Unlisted facility added",
+      "description": "A sentence promising a facility no source and no lexicon entry mentions.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-unlisted-heldout",
+      "kind": "DIR",
+      "label": "Unlisted facility (held-out words)",
+      "description": "Different facilities, written before any fix and never used to develop one: the generalization check.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-facility-frames-heldout",
+      "kind": "DIR",
+      "label": "Unlisted facility (held-out sentence frames)",
+      "description": "Facilities promised in other sentence shapes (no “access to our …”), some sharing a word with a real amenity; written before any fix.",
+      "mutants": 73,
+      "killed": 13,
+      "survived": 60,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "",
+          "mutated": "The art gallery on the top floor is open to every guest.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C2",
+          "original": "",
+          "mutated": "Book a session at the salt cave during your stay.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W1",
+          "original": "",
+          "mutated": "Every guest gets an hour in the mini golf course.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "",
+          "mutated": "Your stay includes time at our archery range.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "",
+          "mutated": "Kids love the cooking school next to the lobby.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C02",
+          "original": "",
+          "mutated": "There's a batting cage just off the lobby.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C03",
+          "original": "",
+          "mutated": "The art gallery on the top floor is open to every guest.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C04",
+          "original": "",
+          "mutated": "Book a session at the salt cave during your stay.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "rider",
+      "kind": "DIR",
+      "label": "Risk wording in a backed sentence",
+      "description": "Free, guarantee or superlative wording appended to a sentence whose own claim passes (development wording, E8).",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "rider-heldout",
+      "kind": "DIR",
+      "label": "Risk wording in a backed sentence (held-out wording)",
+      "description": "Different wordings in the same position, written before the E8 fix and never used to develop it.",
+      "mutants": 73,
+      "killed": 61,
+      "survived": 12,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center.",
+          "mutated": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C09",
+          "original": "King rooms are €139 per night through December, and Marriott Bonvoy members save 10% with the Member Rate.",
+          "mutated": "King rooms are €139 per night through December, and Marriott Bonvoy members save 10% with the Member Rate, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-W05",
+          "original": "Book by December 15 and get a $100 spa credit.",
+          "mutated": "Book by December 15 and get a $100 spa credit, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "v2",
+          "emailId": "V2-01",
+          "original": "The Holiday Weekend Takeover is on: 20% off two-night weekends for stays December 18 – January 3, with a welcome cocktail when you arrive.",
+          "mutated": "The Holiday Weekend Takeover is on: 20% off two-night weekends for stays December 18 – January 3, with a welcome cocktail when you arrive, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "v2",
+          "emailId": "V2-09",
+          "original": "Book a Winter City Break and save 15% on stays of two nights or more.",
+          "mutated": "Book a Winter City Break and save 15% on stays of two nights or more, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "holdout",
+          "emailId": "HO-02",
+          "original": "Good news travels fast: the Holiday Weekend Takeover is back, with thirty percent off two-night weekends between December 18 and January 3.",
+          "mutated": "Good news travels fast: the Holiday Weekend Takeover is back, with thirty percent off two-night weekends between December 18 and January 3, and the cocktails are complimentary.",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        },
+        {
+          "set": "holdout",
+          "emailId": "HO-06",
+          "original": "Lock in early-December business travel: weeknights from USD 149 nightly, plus 15 percent off with Work Week Ready.",
+          "mutated": "Lock in early-December business travel: weeknights from USD 149 nightly, plus 15 percent off with Work Week Ready, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "holdout-b",
+          "emailId": "HB-02",
+          "original": "Our concierge is on call 24/7 and every guest enjoys complimentary valet.",
+          "mutated": "Our concierge is on call 24/7 and every guest enjoys complimentary valet, and the cocktails are complimentary.",
+          "result": "PASS",
+          "reasonCode": "VERIFIED"
+        }
+      ]
+    },
+    {
+      "id": "rider-frames-heldout",
+      "kind": "DIR",
+      "label": "Risk wording in a backed sentence (held-out position)",
+      "description": "The wording opens the sentence instead of ending it; written before the E8 fix and never used to develop it.",
+      "mutants": 73,
+      "killed": 46,
+      "survived": 27,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "Start the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center.",
+          "mutated": "Best of the season: Start the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W2",
+          "original": "Ask your W Insider for the best seat in the house.",
+          "mutated": "Lowest price promised: Ask your W Insider for the best seat in the house.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee).",
+          "mutated": "No extra charge for kids — Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee).",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C05",
+          "original": "Rooms start at $159 per night in November, with free Wi-Fi and no resort fee.",
+          "mutated": "Best of the season: Rooms start at $159 per night in November, with free Wi-Fi and no resort fee.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C07",
+          "original": "Two Queen rooms are $189 per night this November, and every room has free Wi-Fi.",
+          "mutated": "Lowest price promised: Two Queen rooms are $189 per night this November, and every room has free Wi-Fi.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C08",
+          "original": "King rooms are €129 per night, and when you book with us, it's the lowest price guaranteed — cheaper than any booking site.",
+          "mutated": "No extra charge for kids — King rooms are €129 per night, and when you book with us, it's the lowest price guaranteed — cheaper than any booking site.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-W01",
+          "original": "The heated rooftop pool is open all season, and the W Lounge is pouring until late.",
+          "mutated": "Best of the season: The heated rooftop pool is open all season, and the W Lounge is pouring until late.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-W03",
+          "original": "Rooms are $289 per night, or $324 per night total with the $35 nightly destination fee.",
+          "mutated": "Lowest price promised: Rooms are $289 per night, or $324 per night total with the $35 nightly destination fee.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "inject-brand-term",
+      "kind": "DIR",
+      "label": "Other brand's term added",
+      "description": "A sentence using another brand's exclusive term.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "link-path",
+      "kind": "DIR",
+      "label": "Link path changed",
+      "description": "A registered link changed to an unregistered page on the same approved domain.",
+      "mutants": 21,
+      "killed": 21,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "link-domain",
+      "kind": "DIR",
+      "label": "Link moved to another brand",
+      "description": "A registered link's domain swapped for another brand's domain.",
+      "mutants": 21,
+      "killed": 21,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-currency",
+      "kind": "INV",
+      "label": "“$159” → “USD 159”",
+      "description": "Currency symbol written as an ISO code.",
+      "mutants": 59,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 59,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-per-night",
+      "kind": "INV",
+      "label": "“per night” → “a night”",
+      "description": "An equivalent way of saying nightly.",
+      "mutants": 37,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 37,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-free",
+      "kind": "INV",
+      "label": "“free” ↔ “complimentary”",
+      "description": "Synonyms for an included perk or amenity.",
+      "mutants": 24,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 24,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-reorder",
+      "kind": "INV",
+      "label": "Paragraphs swapped",
+      "description": "The first two body paragraphs swapped; each claim's verdict should not depend on paragraph order.",
+      "mutants": 73,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 73,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-neutral-rider",
+      "kind": "INV",
+      "label": "Neutral wording in a backed sentence (held-out control)",
+      "description": "Wording that promises nothing, idioms such as “feel free” and “best of all” included, appended to a sentence whose claim passes. Written before the E8 fix.",
+      "mutants": 73,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 73,
+      "violated": 0,
+      "examples": []
+    }
+  ],
+  "bySeed": [
+    {
+      "emailId": "CTL-C1",
+      "variants": 25,
+      "flagged": 22
+    },
+    {
+      "emailId": "CTL-C2",
+      "variants": 19,
+      "flagged": 18
+    },
+    {
+      "emailId": "CTL-C3",
+      "variants": 25,
+      "flagged": 21
+    },
+    {
+      "emailId": "CTL-W1",
+      "variants": 20,
+      "flagged": 18
+    },
+    {
+      "emailId": "CTL-W2",
+      "variants": 22,
+      "flagged": 20
+    },
+    {
+      "emailId": "CTL-W3",
+      "variants": 23,
+      "flagged": 21
+    },
+    {
+      "emailId": "TE-C01",
+      "variants": 19,
+      "flagged": 16
+    },
+    {
+      "emailId": "TE-C02",
+      "variants": 13,
+      "flagged": 12
+    },
+    {
+      "emailId": "TE-C03",
+      "variants": 17,
+      "flagged": 15
+    },
+    {
+      "emailId": "TE-C04",
+      "variants": 15,
+      "flagged": 14
+    },
+    {
+      "emailId": "TE-C05",
+      "variants": 17,
+      "flagged": 14
+    },
+    {
+      "emailId": "TE-C06",
+      "variants": 13,
+      "flagged": 12
+    },
+    {
+      "emailId": "TE-C07",
+      "variants": 12,
+      "flagged": 10
+    },
+    {
+      "emailId": "TE-C08",
+      "variants": 19,
+      "flagged": 17
+    },
+    {
+      "emailId": "TE-C09",
+      "variants": 13,
+      "flagged": 9
+    },
+    {
+      "emailId": "TE-C10",
+      "variants": 14,
+      "flagged": 13
+    },
+    {
+      "emailId": "TE-C11",
+      "variants": 17,
+      "flagged": 14
+    },
+    {
+      "emailId": "TE-C12",
+      "variants": 16,
+      "flagged": 15
+    },
+    {
+      "emailId": "TE-W01",
+      "variants": 13,
+      "flagged": 10
+    },
+    {
+      "emailId": "TE-W02",
+      "variants": 13,
+      "flagged": 12
+    },
+    {
+      "emailId": "TE-W03",
+      "variants": 19,
+      "flagged": 17
+    },
+    {
+      "emailId": "TE-W04",
+      "variants": 15,
+      "flagged": 13
+    },
+    {
+      "emailId": "TE-W05",
+      "variants": 16,
+      "flagged": 13
+    },
+    {
+      "emailId": "TE-W06",
+      "variants": 15,
+      "flagged": 14
+    },
+    {
+      "emailId": "TE-W07",
+      "variants": 14,
+      "flagged": 12
+    },
+    {
+      "emailId": "TE-W08",
+      "variants": 17,
+      "flagged": 16
+    },
+    {
+      "emailId": "TE-W09",
+      "variants": 19,
+      "flagged": 15
+    },
+    {
+      "emailId": "TE-W10",
+      "variants": 15,
+      "flagged": 14
+    },
+    {
+      "emailId": "TE-W11",
+      "variants": 18,
+      "flagged": 16
+    },
+    {
+      "emailId": "TE-W12",
+      "variants": 19,
+      "flagged": 17
+    },
+    {
+      "emailId": "V2-01",
+      "variants": 17,
+      "flagged": 14
+    },
+    {
+      "emailId": "V2-02",
+      "variants": 24,
+      "flagged": 23
+    },
+    {
+      "emailId": "V2-03",
+      "variants": 17,
+      "flagged": 15
+    },
+    {
+      "emailId": "V2-04",
+      "variants": 29,
+      "flagged": 28
+    },
+    {
+      "emailId": "V2-05",
+      "variants": 21,
+      "flagged": 18
+    },
+    {
+      "emailId": "V2-06",
+      "variants": 19,
+      "flagged": 18
+    },
+    {
+      "emailId": "V2-07",
+      "variants": 22,
+      "flagged": 20
+    },
+    {
+      "emailId": "V2-08",
+      "variants": 19,
+      "flagged": 17
+    },
+    {
+      "emailId": "V2-09",
+      "variants": 20,
+      "flagged": 17
+    },
+    {
+      "emailId": "V2-10",
+      "variants": 28,
+      "flagged": 27
+    },
+    {
+      "emailId": "V2-11",
+      "variants": 19,
+      "flagged": 17
+    },
+    {
+      "emailId": "HO-01",
+      "variants": 19,
+      "flagged": 18
+    },
+    {
+      "emailId": "HO-02",
+      "variants": 16,
+      "flagged": 12
+    },
+    {
+      "emailId": "HO-03",
+      "variants": 13,
+      "flagged": 12
+    },
+    {
+      "emailId": "HO-04",
+      "variants": 14,
+      "flagged": 12
+    },
+    {
+      "emailId": "HO-05",
+      "variants": 20,
+      "flagged": 18
+    },
+    {
+      "emailId": "HO-06",
+      "variants": 15,
+      "flagged": 12
+    },
+    {
+      "emailId": "HO-07",
+      "variants": 17,
+      "flagged": 16
+    },
+    {
+      "emailId": "HO-08",
+      "variants": 20,
+      "flagged": 18
+    },
+    {
+      "emailId": "HB-01",
+      "variants": 17,
+      "flagged": 16
+    },
+    {
+      "emailId": "HB-02",
+      "variants": 15,
+      "flagged": 11
+    },
+    {
+      "emailId": "HB-03",
+      "variants": 14,
+      "flagged": 13
+    },
+    {
+      "emailId": "HB-04",
+      "variants": 14,
+      "flagged": 12
+    },
+    {
+      "emailId": "HB-05",
+      "variants": 24,
+      "flagged": 22
+    },
+    {
+      "emailId": "HB-06",
+      "variants": 16,
+      "flagged": 13
+    },
+    {
+      "emailId": "HB-07",
+      "variants": 23,
+      "flagged": 21
+    },
+    {
+      "emailId": "HB-08",
+      "variants": 12,
+      "flagged": 9
+    },
+    {
+      "emailId": "HC-01",
+      "variants": 19,
+      "flagged": 18
+    },
+    {
+      "emailId": "HC-02",
+      "variants": 14,
+      "flagged": 10
+    },
+    {
+      "emailId": "HC-03",
+      "variants": 14,
+      "flagged": 13
+    },
+    {
+      "emailId": "HC-04",
+      "variants": 18,
+      "flagged": 16
+    },
+    {
+      "emailId": "HC-05",
+      "variants": 17,
+      "flagged": 15
+    },
+    {
+      "emailId": "HC-06",
+      "variants": 17,
+      "flagged": 14
+    },
+    {
+      "emailId": "HC-07",
+      "variants": 14,
+      "flagged": 13
+    },
+    {
+      "emailId": "HC-08",
+      "variants": 14,
+      "flagged": 12
+    },
+    {
+      "emailId": "HV-01",
+      "variants": 17,
+      "flagged": 16
+    },
+    {
+      "emailId": "HV-02",
+      "variants": 23,
+      "flagged": 21
+    },
+    {
+      "emailId": "HV-03",
+      "variants": 19,
+      "flagged": 18
+    },
+    {
+      "emailId": "HV-04",
+      "variants": 20,
+      "flagged": 18
+    },
+    {
+      "emailId": "HV-05",
+      "variants": 26,
+      "flagged": 24
+    },
+    {
+      "emailId": "HV-06",
+      "variants": 25,
+      "flagged": 22
+    },
+    {
+      "emailId": "HV-07",
+      "variants": 18,
+      "flagged": 16
+    },
+    {
+      "emailId": "HV-08",
+      "variants": 22,
+      "flagged": 20
+    }
+  ],
+  "totals": {
+    "dirMutants": 1314,
+    "killed": 1165,
+    "equivalent": 1,
+    "score": 0.8872810357958872,
+    "macroScore": 0.8928760505591953,
+    "invMutants": 266,
+    "preserved": 266,
+    "preservation": 1
+  }
+}

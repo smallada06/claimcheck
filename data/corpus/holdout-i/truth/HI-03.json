@@ -1,0 +1,83 @@
+{
+  "emailId": "HI-03",
+  "planted": [
+    {
+      "id": "HI-03-m1",
+      "errorType": "partner_agreement_expired",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "fitness classes by Lumen Fitness",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYA-LUMEN-FITNESS expired on 2026-09-30 and has status: 'retired'. Under IP_POLICY §3, promoting this retired partner agreement for November 2026 stays clarifies with reason EXPIRED to Brand Partnerships & IP (own-ip)."
+    },
+    {
+      "id": "HI-03-m2",
+      "errorType": "unregistered_third_party_name",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Bang & Olufsen",
+          "occurrence": 1
+        }
+      ],
+      "note": "Bang & Olufsen is an unregistered third-party consumer electronics brand not present in the rights register. Under IP_POLICY §4, advertising third-party brand equipment without an approved agreement on file clarifies with reason NO_SOURCE to Brand Partnerships & IP (own-ip)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Park, Sleep & Fly",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "indoor pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Park, Sleep & Fly",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$199",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free airport shuttle",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "indoor pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "whirlpool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/park-sleep-fly",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

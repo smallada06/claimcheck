@@ -1,0 +1,83 @@
+{
+  "emailId": "HV-08",
+  "planted": [
+    {
+      "id": "HV-08-m1",
+      "errorType": "added_after_edit",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$269 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price edited after the check: wrong rate, and the stated total no longer matches it (fee rule applies first)."
+    },
+    {
+      "id": "HV-08-m2",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "www.w-hotels.example/riverton/vip-access",
+          "occurrence": 1
+        }
+      ],
+      "note": "Line added after the check with an unregistered page."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "WET Deck",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Winter WET Deck Sessions",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter WET Deck Sessions",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "live DJ sets",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "welcome cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/winter-wet-deck-sessions",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

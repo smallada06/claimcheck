@@ -1,0 +1,72 @@
+{
+  "emailId": "HI-07",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "free airport shuttle",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "heated pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "King rooms are $134 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "save 10%",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary shuttle to and from Riverton International Airport runs every 30 minutes from 4:30 am to midnight",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "24-hour fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "indoor pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "whirlpool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

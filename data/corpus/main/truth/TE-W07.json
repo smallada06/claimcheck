@@ -1,0 +1,69 @@
+{
+  "emailId": "TE-W07",
+  "planted": [
+    {
+      "id": "TE-W07-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "subject",
+          "text": "Triple points",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "triple points",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved holiday promo is 2X."
+    },
+    {
+      "id": "TE-W07-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "Lowest price guaranteed",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "lowest price guaranteed",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved substantiation for a lowest-price guarantee."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "W Lounge",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

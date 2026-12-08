@@ -1,0 +1,26 @@
+{
+  "id": "TE-W07",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "Holiday points push",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Triple points for the holidays",
+    "preheader": "Lowest price guaranteed when you book direct.",
+    "body": "Members, this one's for you: earn triple points on every holiday stay this season.\n\nBook direct and your rate is the lowest price guaranteed — no games.\n\nThe Holiday Weekend Takeover takes 20% off December 18 – January 3, and the W Lounge is open late.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

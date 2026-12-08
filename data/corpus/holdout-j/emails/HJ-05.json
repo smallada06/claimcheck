@@ -1,0 +1,29 @@
+{
+  "id": "HJ-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November hotel stays",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Arrive your way at W Riverton",
+    "preheader": "An easy start to a city break.",
+    "body": "Valet parking is free for every guest at W Riverton. Head upstairs to the heated rooftop pool or use the 24-hour fitness studio. Book at https://w-hotels.example/riverton/book.\n\nW Riverton · 100 Harbor Street, Riverton, IN 46000\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

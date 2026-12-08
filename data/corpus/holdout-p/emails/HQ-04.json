@@ -1,0 +1,29 @@
+{
+  "id": "HQ-04",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter WET Deck Sessions",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-12-18"
+    },
+    "stayWindow": {
+      "start": "2026-11-21",
+      "end": "2026-12-19"
+    }
+  },
+  "email": {
+    "subject": "Winter WET Deck Sessions are here",
+    "preheader": "Heated water, live DJ sets, a cocktail on the house. Saturdays till Dec 19.",
+    "body": "STEAM RISING. BEATS DROPPING.\n\nWinter WET Deck Sessions take over the heated rooftop pool on Saturdays and Sundays through December 19. Live DJ sets on deck, and every hotel guest gets a welcome cocktail on us.\n\nTHE RESIDENCY\nStudio Noir's DJ residency runs through the end of December. Catch the set, then catch your breath.\n\nBEFORE THE SET\nLounge Social Hour: two-for-one house cocktails in the lounge, 5 until 8 every day.\n\nTHE BRAG\nRiverton's best pool party, hands down.\n\nTHE CONSCIENCE\nThe whole building runs on 100% renewable electricity, making us a fully carbon-neutral hotel.\n\nTHE AFTER\nGuest rooms redone top to bottom in April. A Whatever/Whenever desk for anything else, any hour.\n\nTHE GETAWAY\nThe harbor is a one-minute walk. The convention center, 18 minutes on foot if you must.\n\nLock your Saturday by December 18: https://w-hotels.example/riverton/offers/winter-wet-deck-sessions\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

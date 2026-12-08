@@ -1,0 +1,26 @@
+{
+  "id": "TE-C01",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "December business stays",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-17"
+    }
+  },
+  "email": {
+    "subject": "Your December business trip, simplified",
+    "preheader": "King rooms from $149 a night at Courtyard Riverton Downtown.",
+    "body": "Year-end meetings in Riverton? We've got you covered.\n\nKing rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center.\n\nSave 15% on weeknights with Work Week Ready, and earn 1,000 bonus points per stay as a Marriott Bonvoy member.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

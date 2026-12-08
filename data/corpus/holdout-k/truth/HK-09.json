@@ -1,0 +1,45 @@
+{
+  "emailId": "HK-09",
+  "planted": [
+    {
+      "id": "HK-09-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Friday and Saturday night stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "Work Week Ready (SRC-OFF-CYR-BIZ) is for Sunday–Thursday night stays only."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "No minimum stay required",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

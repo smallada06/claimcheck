@@ -1,0 +1,29 @@
+{
+  "id": "HE-02",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November business stay",
+    "sendDate": "2026-11-03",
+    "bookingWindow": {
+      "start": "2026-11-03",
+      "end": "2026-11-22"
+    },
+    "stayWindow": {
+      "start": "2026-11-10",
+      "end": "2026-11-28"
+    }
+  },
+  "email": {
+    "subject": "The work trip can feel easier",
+    "preheader": "Breakfast at The Bistro and a place to get things done.",
+    "body": "Make a little space for your next Riverton work trip. The Bistro serves breakfast and evening dining, and our 24-hour business center has printing when you need it.\n\nBook directly while signed in and save 10% on your room. After a qualifying stay, collect 1,000 bonus points.\n\nChoose your dates at https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

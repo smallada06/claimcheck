@@ -1,0 +1,26 @@
+{
+  "id": "TE-W01",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "November nights at W Riverton",
+    "preheader": "Rooms from $289. The city is yours.",
+    "body": "Your November plans just got an upgrade.\n\nBook a Wonderful King from $289 per night and make the rooftop your living room. Every booking includes a $50 dining credit.\n\nThe heated rooftop pool is open all season, and the W Lounge is pouring until late.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

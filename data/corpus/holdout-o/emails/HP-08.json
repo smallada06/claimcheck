@@ -1,0 +1,29 @@
+{
+  "id": "HP-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton families, holiday travel",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Family Getaway and Extended Stay Saver",
+    "sendDate": "2026-11-23",
+    "bookingWindow": {
+      "start": "2026-11-23",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Holiday travel, minus the stress",
+    "preheader": "Family packages and a free third night in Riverton.",
+    "body": "Bringing the whole crew to Riverton for the holidays? We've got room.\n\nThe Holiday Family Getaway is $399 for two nights, with breakfast at The Bistro each morning.\n\nStaying longer? With the Extended Stay Saver, book three nights in a row and pay for two, and the priciest night is the one we cover. Reserve by December 15.\n\nGood to know before you go: the kids will love the indoor pool, The Market is open 24/7 for snacks and drinks, and microwaves are available on request. There's a coin-operated guest laundry for the inevitable spill. Mobility-accessible rooms with roll-in showers cost nothing extra; just ask when you book. Pets aren't permitted, though service animals are always welcome. And with Mobile Key in the Marriott Bonvoy app, nobody waits in line for a key card.\n\nPlan your stay: https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

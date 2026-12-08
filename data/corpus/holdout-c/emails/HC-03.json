@@ -1,0 +1,26 @@
+{
+  "id": "HC-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Hotel guests and locals",
+    "offerIntent": "Winter WET Deck Sessions",
+    "sendDate": "2026-11-12",
+    "bookingWindow": {
+      "start": "2026-11-12",
+      "end": "2026-12-18"
+    },
+    "stayWindow": {
+      "start": "2026-11-14",
+      "end": "2026-12-19"
+    }
+  },
+  "email": {
+    "subject": "Heated water. Cold nights.",
+    "preheader": "Winter WET Deck Sessions are on every Saturday.",
+    "body": "Winter WET Deck Sessions bring live DJ sets to the heated rooftop pool every Saturday.\n\nHotel guests get a welcome cocktail poolside.\n\nBook direct: you'll pay less here than on Expedia or any other booking site.\n\nCap the night with a soak in the jacuzzi.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TE-C07",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Team travel",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Room for the whole team",
+    "preheader": "Two Queen rooms from $189 a night.",
+    "body": "Traveling with colleagues? Two Queen rooms are $189 per night this November, and every room has free Wi-Fi.\n\nStaying the weekend? Add our Winter City Break and save 15% on stays of two nights or more.\n\nOur meeting rooms hold up to 60 people, and the fitness center is open 24 hours.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

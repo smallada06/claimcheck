@@ -1,0 +1,29 @@
+{
+  "id": "HE-08",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November hotel stay with qualified loyalty benefits",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-15",
+      "end": "2026-11-29"
+    }
+  },
+  "email": {
+    "subject": "Make November yours in Riverton",
+    "preheader": "A rooftop pool and room to unwind.",
+    "body": "Take the long way through November at W Riverton. The heated rooftop pool is open year-round, and our 24-hour fitness studio is there when you want to move.\n\nGold Elite members and above can enjoy a room upgrade at check-in, subject to availability. Marriott Bonvoy members can save 10% when they book direct while signed in.\n\nMake your plans at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

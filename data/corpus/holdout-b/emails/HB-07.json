@@ -1,0 +1,26 @@
+{
+  "id": "HB-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Lisbon December",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Lisboa awaits",
+    "preheader": "Winter City Break: 15% off 2+ nights.",
+    "body": "Spend December in Lisbon. With our Winter City Break you save 15% on two nights or more; double Bonvoy points apply to stays through 10 January.\n\nRooms from EUR 129 per night. We promise our rates beat every online travel agency.\n\nBreakfast is served daily at The Bistro.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

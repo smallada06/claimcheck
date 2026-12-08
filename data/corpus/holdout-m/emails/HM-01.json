@@ -1,0 +1,29 @@
+{
+  "id": "HM-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Your weekend, turned all the way up",
+    "preheader": "Rooftop swims, late nights and a ride from the airport.",
+    "body": "Land, text us, and we'll scoop you up from the terminal at no charge.\n\nPlug in your EV in our garage while you sleep. Little ones will love the supervised playroom every afternoon.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nLeave the car with us: parking is on the house all weekend.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

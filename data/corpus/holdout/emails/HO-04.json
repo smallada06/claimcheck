@@ -1,0 +1,26 @@
+{
+  "id": "HO-04",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "Lounge social hour",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Fridays at the W",
+    "preheader": "Two cocktails for the price of one, every evening 5–7.",
+    "body": "Clock out and come up. Lounge Social Hour means two cocktails for the price of one, every evening from 5 to 7.\n\nDriving an electric car? Top up at our EV chargers while you're upstairs.\n\nHungry later? Grab breakfast at the Bistro downstairs, and the 24/7 gym is open whenever you are.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "emailId": "HQ-03",
+  "planted": [
+    {
+      "id": "HQ-03-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "No registration is needed; points are applied automatically",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-2X-HOLIDAY conditions: registration required. The multiplier, stay dates and booking deadline in the same paragraph are correct."
+    },
+    {
+      "id": "HQ-03-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "you may also extend your final morning with a 2 pm late checkout",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-LATE-CO: the 2 pm late checkout is for Gold Elite and above. The campaign audience is all members, and the sentence addresses every member."
+    },
+    {
+      "id": "HQ-03-m3",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "will continue to receive complimentary breakfast during each stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-EXC-WRV-PLAT-BREAKFAST (active for stays Nov 1, 2026 – Jan 31, 2027) replaces the Platinum breakfast at W Riverton with a $20 food and beverage credit per night."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Holiday Double Points apply to qualifying stays through January 10",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "two times the base points on qualifying room charges",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "stays from November 15 through January 10",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "booked by December 15",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "book directly while signed in to your account",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "you save 10%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Standard Wi-Fi is included for members throughout the hotel",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold Elite members earn a 25% bonus on base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Platinum Elite members earn 50%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Mobile check-in and Mobile Key are available through the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/terms",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/elite-benefits",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

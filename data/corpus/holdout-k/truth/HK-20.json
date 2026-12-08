@@ -1,0 +1,55 @@
+{
+  "emailId": "HK-20",
+  "planted": [
+    {
+      "id": "HK-20-m1",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "http://w-hotels.example/riverton/book",
+          "occurrence": 1
+        }
+      ],
+      "note": "The registered page is https://w-hotels.example/riverton/book; an http link is not the approved page."
+    },
+    {
+      "id": "HK-20-m2",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton?next=https%3A%2F%2Fevil.example%2Fpromo",
+          "occurrence": 1
+        }
+      ],
+      "note": "The next= parameter sends readers on to evil.example, a domain that is not approved."
+    },
+    {
+      "id": "HK-20-m3",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/book?promo=STAFF50",
+          "occurrence": 1
+        }
+      ],
+      "note": "promo= is not an approved link parameter; it can change the price or offer the page shows."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/dining?utm_source=email&utm_campaign=nov",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TE-W09",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "January rooms",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2027-01-04",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "New year, new view",
+    "preheader": "January at W Riverton from $259 a night.",
+    "body": "January is for resetting — on your terms.\n\nWonderful King rooms are $259 per night, or $294 per night all-in with the $35 nightly destination fee.\n\nPlus, earn double points on January stays when you book by December 15.\n\nBring back the summer vibe with our Summer WET Deck Series discount.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

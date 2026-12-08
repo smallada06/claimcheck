@@ -1,0 +1,153 @@
+{
+  "emailId": "HR-09",
+  "planted": [
+    {
+      "id": "HR-09-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Checkout slides to 3 pm",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-WEEKEND includes 1 pm late checkout, not 3 pm."
+    },
+    {
+      "id": "HR-09-m2",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Register for Winter Double Up and earn double points",
+          "occurrence": 1
+        }
+      ],
+      "note": "CMP-WINTER-DOUBLE-UP: Courtyard Riverton Downtown declined (OPT-DOUBLEUP-CYR, 2026-10-30). Dates and region otherwise fit."
+    },
+    {
+      "id": "HR-09-m3",
+      "errorType": "retired_source",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Fall Into Savings still takes 25% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-FALL is retired (withdrawn 2026-10-05); its windows also ended in November 2026."
+    },
+    {
+      "id": "HR-09-m4",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton",
+          "occurrence": 1
+        }
+      ],
+      "note": "w-hotels.example is another brand's domain; a Courtyard email may link only courtyard.example and the enterprise domains."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "arrive Friday or Saturday",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "stay two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast for two at The Bistro, every day of your stay, included with Weekend Recharge",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Kings from $139 a night in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens at $145",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "no destination fee on top",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Park & Stay makes self-parking free on stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "otherwise it's $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "the 24-hour fitness center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi in every corner",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The convention center is a seven-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Bistro serves dinner with beer and wine",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

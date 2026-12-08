@@ -1,0 +1,26 @@
+{
+  "id": "HV-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business and leisure travelers",
+    "offerIntent": "November business stays",
+    "sendDate": "2026-10-26",
+    "bookingWindow": {
+      "start": "2026-10-26",
+      "end": "2026-11-24"
+    },
+    "stayWindow": {
+      "start": "2026-11-03",
+      "end": "2026-11-28"
+    }
+  },
+  "email": {
+    "subject": "November stays at Courtyard Riverton Downtown",
+    "preheader": "King rooms at $159, no hidden fees.",
+    "body": "In town for work this month? Here's everything in one place.\n\nKing rooms are $159 per night and Two Queens rooms are $169 per night — no hidden fees.\n\nBook in a minute at courtyard.example/riverton-downtown/book or join Marriott Bonvoy first at bonvoy.example/join.\n\nShopping for our winter sale? Find it at https://bonvoy.example/winter-sale\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

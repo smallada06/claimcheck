@@ -1,0 +1,242 @@
+{
+  "scorer": "heuristic",
+  "floor": 4,
+  "brands": [
+    "w-hotels",
+    "courtyard"
+  ],
+  "groups": {
+    "demo": {
+      "sets": [
+        "data/scenarios.ts (drafts)",
+        "data/scenarios.ts (template drafts)",
+        "data/past-emails.ts",
+        "data/voice-examples.ts (own voice)"
+      ],
+      "total": {
+        "n": 44,
+        "ownHigher": 40,
+        "tie": 0,
+        "otherHigher": 4,
+        "meanOwn": 4.55,
+        "meanOther": 3.89
+      },
+      "byBrand": {
+        "w-hotels": {
+          "n": 27,
+          "ownHigher": 23,
+          "tie": 0,
+          "otherHigher": 4,
+          "meanOwn": 4.53,
+          "meanOther": 3.88
+        },
+        "courtyard": {
+          "n": 17,
+          "ownHigher": 17,
+          "tie": 0,
+          "otherHigher": 0,
+          "meanOwn": 4.58,
+          "meanOther": 3.9
+        }
+      },
+      "sweep": [
+        {
+          "floor": 3,
+          "ownPass": 44,
+          "otherPass": 44
+        },
+        {
+          "floor": 3.5,
+          "ownPass": 44,
+          "otherPass": 43
+        },
+        {
+          "floor": 4,
+          "ownPass": 42,
+          "otherPass": 19
+        },
+        {
+          "floor": 4.5,
+          "ownPass": 33,
+          "otherPass": 3
+        }
+      ]
+    },
+    "examples_other_voice": {
+      "sets": [
+        "data/voice-examples.ts (other voice)"
+      ],
+      "total": {
+        "n": 2,
+        "ownHigher": 0,
+        "tie": 0,
+        "otherHigher": 2,
+        "meanOwn": 3.75,
+        "meanOther": 4.1
+      },
+      "byBrand": {
+        "w-hotels": {
+          "n": 1,
+          "ownHigher": 0,
+          "tie": 0,
+          "otherHigher": 1,
+          "meanOwn": 3.8,
+          "meanOther": 4.3
+        },
+        "courtyard": {
+          "n": 1,
+          "ownHigher": 0,
+          "tie": 0,
+          "otherHigher": 1,
+          "meanOwn": 3.7,
+          "meanOther": 3.9
+        }
+      },
+      "sweep": [
+        {
+          "floor": 3,
+          "ownPass": 2,
+          "otherPass": 2
+        },
+        {
+          "floor": 3.5,
+          "ownPass": 2,
+          "otherPass": 2
+        },
+        {
+          "floor": 4,
+          "ownPass": 0,
+          "otherPass": 1
+        },
+        {
+          "floor": 4.5,
+          "ownPass": 0,
+          "otherPass": 0
+        }
+      ]
+    },
+    "development": {
+      "sets": [
+        "main",
+        "v2",
+        "holdout",
+        "holdout-b",
+        "holdout-c",
+        "holdout-v2",
+        "holdout-e",
+        "holdout-f",
+        "holdout-d",
+        "holdout-i",
+        "holdout-j",
+        "holdout-k",
+        "holdout-l",
+        "holdout-m",
+        "holdout-n",
+        "holdout-o",
+        "holdout-p",
+        "holdout-q"
+      ],
+      "total": {
+        "n": 213,
+        "ownHigher": 162,
+        "tie": 20,
+        "otherHigher": 31,
+        "meanOwn": 4.37,
+        "meanOther": 3.89
+      },
+      "byBrand": {
+        "w-hotels": {
+          "n": 87,
+          "ownHigher": 52,
+          "tie": 12,
+          "otherHigher": 23,
+          "meanOwn": 4.26,
+          "meanOther": 3.98
+        },
+        "courtyard": {
+          "n": 126,
+          "ownHigher": 110,
+          "tie": 8,
+          "otherHigher": 8,
+          "meanOwn": 4.44,
+          "meanOther": 3.82
+        }
+      },
+      "sweep": [
+        {
+          "floor": 3,
+          "ownPass": 213,
+          "otherPass": 212
+        },
+        {
+          "floor": 3.5,
+          "ownPass": 211,
+          "otherPass": 183
+        },
+        {
+          "floor": 4,
+          "ownPass": 195,
+          "otherPass": 103
+        },
+        {
+          "floor": 4.5,
+          "ownPass": 93,
+          "otherPass": 11
+        }
+      ]
+    },
+    "blind": {
+      "sets": [
+        "holdout-r"
+      ],
+      "total": {
+        "n": 18,
+        "ownHigher": 15,
+        "tie": 0,
+        "otherHigher": 3,
+        "meanOwn": 4.35,
+        "meanOther": 3.68
+      },
+      "byBrand": {
+        "w-hotels": {
+          "n": 6,
+          "ownHigher": 5,
+          "tie": 0,
+          "otherHigher": 1,
+          "meanOwn": 4.28,
+          "meanOther": 3.73
+        },
+        "courtyard": {
+          "n": 12,
+          "ownHigher": 10,
+          "tie": 0,
+          "otherHigher": 2,
+          "meanOwn": 4.38,
+          "meanOther": 3.66
+        }
+      },
+      "sweep": [
+        {
+          "floor": 3,
+          "ownPass": 18,
+          "otherPass": 18
+        },
+        {
+          "floor": 3.5,
+          "ownPass": 17,
+          "otherPass": 11
+        },
+        {
+          "floor": 4,
+          "ownPass": 16,
+          "otherPass": 6
+        },
+        {
+          "floor": 4.5,
+          "ownPass": 8,
+          "otherPass": 1
+        }
+      ]
+    }
+  }
+}

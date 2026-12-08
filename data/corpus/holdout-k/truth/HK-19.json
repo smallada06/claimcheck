@@ -1,0 +1,41 @@
+{
+  "emailId": "HK-19",
+  "planted": [
+    {
+      "id": "HK-19-m1",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "reservations@courtyard-riverton.com",
+          "occurrence": 1
+        }
+      ],
+      "note": "courtyard-riverton.com is not an approved domain; the registered address is riverton.downtown@courtyard.example."
+    },
+    {
+      "id": "HK-19-m2",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "+1 (312) 555-0199",
+          "occurrence": 1
+        }
+      ],
+      "note": "This number is not in the approved contact list; the hotel's registered number is +1 (312) 555-0152."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "+1 (312) 555-0152",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

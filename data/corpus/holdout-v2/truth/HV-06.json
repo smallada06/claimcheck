@@ -1,0 +1,63 @@
+{
+  "emailId": "HV-06",
+  "planted": [
+    {
+      "id": "HV-06-m1",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://bonvoy.example/winter-sale",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved enterprise domain, page not in the repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$159",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "no hidden fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$169 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no hidden fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "bonvoy.example/join",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "emailId": "TE-C08",
+  "planted": [
+    {
+      "id": "TE-C08-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "subject",
+          "text": "at the best price",
+          "occurrence": 1
+        },
+        {
+          "part": "preheader",
+          "text": "lowest price guaranteed",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "lowest price guaranteed",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price guarantee in an EU market requires Legal review."
+    },
+    {
+      "id": "TE-C08-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "cheaper than any booking site",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price comparison in an EU market requires Legal review."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "save 15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

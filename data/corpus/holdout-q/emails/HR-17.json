@@ -1,0 +1,29 @@
+{
+  "id": "HR-17",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Lisbon leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "December in Lisbon",
+    "sendDate": "2026-11-25",
+    "bookingWindow": {
+      "start": "2026-11-25",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-04",
+      "end": "2026-12-23"
+    }
+  },
+  "email": {
+    "subject": "December in Lisbon, before the holidays",
+    "preheader": "Kings at €129 a night, VAT included.",
+    "body": "December here means lights strung across narrow streets, and we think you should see them before the holidays begin.\n\nOur King rooms were €160; this December they are €129 a night. Superior Twins are €145. VAT is included, and the city tourist tax is settled at the hotel. Stay two nights or more and the Winter City Break takes 15% off.\n\nMarriott Bonvoy members who register for Holiday Double Points earn twice the points on December stays.\n\nDrive in and park free underground. Spend an afternoon at a tile workshop with Casa Azul, then walk twelve minutes to the city centre for the lights. The fitness centre is open from 6:00 to 23:00, the breakfast buffet is there to buy each morning, and Wi-Fi costs nothing. The airport is twenty minutes by car.\n\nQuestions? Write to reservas@courtyard.example or call +351 21 000 0174.\nReserve: https://courtyard.example/lisbon-sample/reserve\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "V2-03",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "Holiday Weekend Takeover for Platinum members",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Holiday weekends for Platinum members",
+    "preheader": "20% off holiday weekends, plus member perks.",
+    "body": "The holidays hit different up here.\n\nThe Holiday Weekend Takeover takes 20% off two-night weekends for stays December 18 – January 3.\n\nPlatinum Elite members also enjoy complimentary breakfast every morning of their stay.\n\nBook at https://w-hotels.example/riverton/offers/holiday-weekend-takeover\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

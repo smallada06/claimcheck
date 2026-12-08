@@ -1,0 +1,29 @@
+{
+  "id": "HS-09",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Regional weekend leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Weekend Recharge",
+    "sendDate": "2026-12-03",
+    "bookingWindow": {
+      "start": "2026-12-03",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-08",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Weekends were made for this",
+    "preheader": "Arrive Friday or Saturday, stay two nights, sleep in until 1.",
+    "body": "January has one job: to let you recover from December. We're here to help.\n\nWeekend Recharge is built for Friday and Saturday arrivals with a two-night minimum. Breakfast for two at The Bistro is included every morning, and checkout slides to 1 pm.\n\nKings are $139 a night in January and rooms with two queens are $145, with no destination fee to add on, just taxes.\n\nFall Into Savings is still running, too: 25% off when you book by January 15.\n\nMarriott Bonvoy members who register can earn double points with Winter Double Up on stays from January 11.\n\nComing by car? Park & Stay makes garage parking free on stays of two nights or more. Four EV charging stations are in the garage.\n\nStart the day with coffee by Riverton Roasters. In the evening, a glass of wine at The Bistro, or a cocktail at The Bistro bar.\n\nKeep an eye out for our Spring Break Family Deal: 20% off March stays.\n\nBook your weekend: https://courtyard.example/riverton-downtown/offers/weekend-recharge\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

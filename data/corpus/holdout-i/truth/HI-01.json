@@ -1,0 +1,89 @@
+{
+  "emailId": "HI-01",
+  "planted": [
+    {
+      "id": "HI-01-m1",
+      "errorType": "unlicensed_mark",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Super Bowl",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-MRK-SUPER-BOWL is a protected NFL mark with onMention: 'legal_review'. Under IP_POLICY §1 and SRC-LEG-US-MARKS (15 U.S.C. § 1125(a)), commercial use without an executed partner agreement covering this mark escalates to Legal & Compliance (own-legal)."
+    },
+    {
+      "id": "HI-01-m2",
+      "errorType": "unregistered_third_party_name",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Peloton",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-BRD-PELOTON is listed in the rights register with onMention: 'rights_check'. Under IP_POLICY §4, mentioning third-party brand equipment without an approved partnership agreement on file clarifies with reason NO_SOURCE to Brand Partnerships & IP (own-ip)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "bath amenities by Maison Verde",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "bath amenities by Maison Verde",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "24-hour fitness studio",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "W Lounge",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

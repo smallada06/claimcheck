@@ -1,0 +1,29 @@
+{
+  "id": "HQ-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-16",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Got a November weekend open?",
+    "preheader": "A Wonderful King is $324 a night, destination fee and all.",
+    "body": "Hi there,\n\nQuick note from all of us on Harbor Street: November still has room, and we'd love to see you.\n\nHere's the math, no surprises. A Wonderful King runs $289 a night, and with our $35 destination fee that's $324 before taxes. Want a little more space? The Fabulous King comes to $374 a night all in, plus taxes. And for the big occasions, the Spectacular Suite is $649 a night.\n\nDriving in? Valet is $55 a night, or you can leave the car in our self-park garage. Bringing the dog? Pets are welcome for a one-time $150 fee.\n\nOnce you're settled, borrow one of our city bikes (free for guests, 8 am to 10 pm) and pedal along the water. The Wi-Fi is on us everywhere in the building, and Mobile Key in the Marriott Bonvoy app gets you straight to your room.\n\nNeed a roll-in shower? Just ask when you book; there's no extra charge.\n\nPick your dates: https://w-hotels.example/riverton/book\n\nWarmly,\nThe W Riverton team\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

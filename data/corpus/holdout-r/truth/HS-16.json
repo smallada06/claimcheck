@@ -1,0 +1,151 @@
+{
+  "emailId": "HS-16",
+  "planted": [
+    {
+      "id": "HS-16-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "€299 per person",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYL-NYE: €299 is the 2-night package price for two, not per person (the preheader says it correctly)."
+    },
+    {
+      "id": "HS-16-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "only a handful of rooms remain for New Year's Eve",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-EU-UCPD: scarcity claims need Legal review in the EU."
+    },
+    {
+      "id": "HS-16-m3",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "reservas@courtyard-lisboa.pt",
+          "occurrence": 1
+        }
+      ],
+      "note": "Email address on an unknown domain; the registered contact is lisbon.sample@courtyard.example (SRC-LNK-CYL-EMAIL). Unknown-domain contact recorded as UNAPPROVED_LINK (row 3, judgment item); LINK_NOT_REGISTERED is arguable."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "€299 for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "breakfast and a bottle of sparkling wine included",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "twelve minutes on foot from our door",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a bottle of sparkling wine is waiting",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "breakfast is already taken care of",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two nights, 30 December to 1 January",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "with daily breakfast for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Prices include VAT",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "the city tourist tax is paid at the hotel",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Reserve by 29 December",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the fitness centre is open 6:00 to 23:00",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is complimentary",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "our underground car park is €15 a night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile check-in and Mobile Key work through the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "accessible rooms can be requested when you book",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "+351 21 000 0174",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/new-year",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

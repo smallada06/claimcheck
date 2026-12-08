@@ -1,0 +1,65 @@
+{
+  "emailId": "HB-01",
+  "planted": [
+    {
+      "id": "HB-01-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$289/nt",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fee mentioned separately; no all-in total."
+    },
+    {
+      "id": "HB-01-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "car service is free for all W guests",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source offers a car service."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Book before Nov 20",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 daily destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter WET Deck Sessions",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "DJs",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary drink on arrival",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "V2-11",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "January business stays",
+    "sendDate": "2026-12-10",
+    "bookingWindow": {
+      "start": "2026-12-10",
+      "end": "2027-01-25"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-29"
+    }
+  },
+  "email": {
+    "subject": "January business stays, made simple",
+    "preheader": "King rooms at $139 per night, plus double points.",
+    "body": "Planning your first trips of the year? Here's what's waiting.\n\nKing rooms are $139 per night, and every stay comes with free Wi-Fi and a 24-hour fitness center.\n\nBonvoy members, register for Winter Double Up at https://bonvoy.example/promotions/winter-double-up to earn double points.\n\nBook now at https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

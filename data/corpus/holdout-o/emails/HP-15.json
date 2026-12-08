@@ -1,0 +1,29 @@
+{
+  "id": "HP-15",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Lisbon New Year guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year in Lisbon",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "See in the new year from Lisbon",
+    "preheader": "Two nights for two, breakfast and a bottle of bubbles.",
+    "body": "Fireworks over the river, then breakfast in no hurry.\n\nNew Year in Lisbon is two nights for two from 30 December, with breakfast each morning and a bottle of sparkling wine to open at midnight. The price is €279 for both nights, and the city tax is paid at the hotel.\n\nArriving by plane? A free airport transfer brings you to the door, and Mobile Key through the Marriott Bonvoy app lets you skip the front desk. Packing light? Our laundry and pressing service (charged) keeps your evening outfit sharp. Working through the holidays? Two meeting rooms are available, and Wi-Fi is complimentary. Bring something smart for the evening and comfortable shoes for the hills.\n\nBook by 29 December: https://courtyard.example/lisbon-sample/offers/new-year?ref=newsletter\nOr reserve directly: https://courtyard.example/lisbon-sample/reserve\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HR-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-24",
+    "bookingWindow": {
+      "start": "2026-11-24",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "The holidays, turned up",
+    "preheader": "Holiday Weekend Takeover: a quarter off, and a cocktail on arrival.",
+    "body": "Holiday Weekend Takeover is back, and it runs on three house rules.\n\nRule one: stay any time from December 18 to January 3. Rule two: even a single night counts. Rule three: accept the cocktail we hand you when you walk in, one per guest, on us.\n\nBetween rounds, the heated rooftop pool stays open all winter, and the rooftop fire pits keep the deck glowing after dark. Thursday through Saturday, DJ sets in the W Lounge start at nine, with no cover for hotel guests. Every evening from five to seven, Lounge Social Hour pours two house cocktails for the price of one.\n\nRooms were redone top to bottom in April, so the bed is as fresh as the playlist. Skip the front desk with Mobile Key in the Marriott Bonvoy app, free Wi-Fi rides along, and you can borrow a city bike between 8 am and 8 pm, free while they last. Anything else? The Whatever/Whenever desk picks up around the clock.\n\nBook by December 20: https://w-hotels.example/riverton/offers/holiday-weekend-takeover\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

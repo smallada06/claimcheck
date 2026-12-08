@@ -1,0 +1,153 @@
+{
+  "emailId": "HS-05",
+  "planted": [
+    {
+      "id": "HS-05-m1",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Gold members can stretch checkout to 4 pm, too",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-LATE-4PM: 4 pm late checkout is for Platinum Elite and above. Gold readers get 2 pm (SRC-LOY-LATE-CO). Recorded as AUDIENCE_NOT_ELIGIBLE, as in Holdout O; CONTRADICTS_SOURCE would also be ESCALATE."
+    },
+    {
+      "id": "HS-05-m2",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a 50% bonus on base points",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-BONUS-GOLD: Gold Elite earns a 25% bonus on base points. 50% is the Platinum figure."
+    },
+    {
+      "id": "HS-05-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the spa's eucalyptus steam room",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV lists a full-service spa but has no entry for a steam room either way."
+    },
+    {
+      "id": "HS-05-m4",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "(312) 555-0114",
+          "occurrence": 1
+        }
+      ],
+      "note": "Registered W Riverton phone is tel:+13125550141 (SRC-LNK-WRV-PHONE). 555-0114 is not registered (digits transposed)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "a suite at $684 a night all in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "an enhanced room at check-in",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a 2 pm late checkout when we can swing it",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "bonus points as your welcome gift",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Platinum Elite and above: a 4 pm late checkout, subject to availability",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "upgrades that may reach select suites",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "A Spectacular Suite is $684 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "with the destination fee in",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "A Fabulous King is $374, fee included",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "let Whatever/Whenever book you a table",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Anything they book is charged at cost",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/elite-benefits",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

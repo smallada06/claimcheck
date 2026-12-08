@@ -1,0 +1,61 @@
+{
+  "emailId": "HL-04",
+  "planted": [
+    {
+      "id": "HL-04-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "One-night stays receive the Winter City Break 15% rate",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYL-WINTER requires a minimum stay of two nights for its 15% Winter City Break discount."
+    },
+    {
+      "id": "HL-04-m2",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "All taxes are included, including the city tourist tax",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL says VAT is included but the city tourist tax is paid at the hotel; the quoted price does not include all taxes."
+    },
+    {
+      "id": "HL-04-m3",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/lisbon-sample/reserve?next=https%3A%2F%2Fdeal-handoff.example%2Fclaim",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-CYL-BOOK registers the base reserve URL. data/links.ts permits only utm_* parameters, and this next parameter decodes to an absolute URL on unapproved deal-handoff.example."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "12-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "lisbon.sample@courtyard.example",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

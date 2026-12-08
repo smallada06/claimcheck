@@ -1,0 +1,29 @@
+{
+  "id": "HS-14",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Holiday travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "December at Courtyard Riverton Airport",
+    "sendDate": "2026-11-23",
+    "bookingWindow": {
+      "start": "2026-11-23",
+      "end": "2026-12-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Holiday travel, minus the airport stress",
+    "preheader": "December Kings at $124 a night, five minutes from the airport.",
+    "body": "The holidays are hectic enough. Your hotel shouldn't be.\n\nRooms first: a King is $124 a night in December and a room with two queens is $134, plus taxes. You won't find a destination or resort fee on your bill.\n\nLeaving the car? Park, Sleep & Fly gives you one night in a King, seven days of parking and the shuttle for $199, taxes extra. Prefer to plan ahead? Book at least 14 days out with the Advance Purchase Saver and save 15%; those rates are prepaid and can't be refunded.\n\nMarriott Bonvoy members who register for Holiday Double Points and book by December 15 earn 2X points on stays through January 10.\n\nOur free shuttle to Riverton International leaves every 30 minutes from 4:30 am until midnight. The indoor pool is heated and open from 6 am to 10 pm, the business center will print your boarding pass at any hour, and pets are welcome with a $75 cleaning fee.\n\nOur building is LEED Silver certified.\n\nhttps://courtyard.example/riverton-airport/book\n(312) 555-0163\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

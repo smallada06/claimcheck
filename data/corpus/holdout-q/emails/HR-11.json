@@ -1,0 +1,29 @@
+{
+  "id": "HR-11",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Travelers flying from Riverton",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Park, Sleep & Fly",
+    "sendDate": "2026-11-19",
+    "bookingWindow": {
+      "start": "2026-11-19",
+      "end": "2026-12-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Park tonight, fly tomorrow",
+    "preheader": "Park, Sleep & Fly: $199 for the night before your flight, plus taxes.",
+    "body": "Here's the night before your flight, hour by hour.\n\n6:00 pm: Pull in at the hotel, five minutes from the terminal.\n6:15 pm: Park in the outdoor lot; with Park, Sleep & Fly the car can stay up to ten days.\n7:00 pm: Swim in the indoor heated pool (open until 10), then the whirlpool.\n8:00 pm: Cocktails at The Bistro bar, pouring from 5 pm.\n4:30 am: The first complimentary shuttle leaves; after that, one every 15 minutes.\n\nBefore you go, print your boarding pass at the 24-hour business center. Free Wi-Fi covers the check-in app.\n\nNot packaging it? Kings are $124 a night in December and Two Queens $134, plus taxes. That's down from the $169 Kings were going for this fall. Planning ahead? Book 14 days out with Advance Purchase Saver for 15% off, prepaid and non-refundable.\n\nThe package: https://courtyard.example/riverton-airport/offers/park-sleep-fly\nShuttle times: https://courtyard.example/riverton-airport/shuttle\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

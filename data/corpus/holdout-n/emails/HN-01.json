@@ -1,0 +1,29 @@
+{
+  "id": "HN-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Two nights, one long holiday weekend",
+    "preheader": "Holiday Weekend Takeover: 20% off and cocktails on arrival.",
+    "body": "The holidays called. We answered with the Holiday Weekend Takeover: a fifth off your rate when you stay two nights or more, plus a cocktail in your hand the moment you walk in. Lock it in by December 22.\n\nDays belong to the heated rooftop pool. Nights belong to the W Lounge, where DJs spin every night of the week. Rolling in by car? Valet's on the house all weekend.\n\nBurned off the eggnog yet? The fitness studio never closes.\n\nSee the offer: https://w-hotels.example/riverton/offers/holiday-weekend-takeover\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

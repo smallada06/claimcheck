@@ -1,0 +1,555 @@
+@import "tailwindcss";
+
+/*
+ * ClaimCheck design tokens: "the official form". Three materials: ink (the masthead and the colophon, reversed type),
+ * security tint (the band every page opens with, printed with the fine line pattern of a cheque or a security
+ * envelope) and paper (the white page, its ruled panels, and the email sheet, the one thing that casts a shadow).
+ * One blue-black ink and one carbon-copy blue. The only bold mark on the page is the verdict stamp. Brand colors are
+ * for chips/badges only; the three verdict colors are validated for color-blind safety, so leave them alone.
+ */
+@theme {
+  /* One family (Archivo, self-hosted in app/fonts.ts) in three widths; see the type roles below. */
+  --font-sans: var(--font-archivo), "Archivo Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --color-paper: #ffffff; /* the page and its panels */
+  --color-canvas: #f4f6fb; /* security tint: wells, table heads, insets, hover fills (not the page background) */
+  --color-line: #d9deea;
+  --color-line-strong: #b9c1d4;
+  /*
+   * The edge of a form control (input, select, textarea, checkbox, segmented control). WCAG 1.4.11 asks 3:1 for a
+   * control's boundary: 3.49:1 on paper, 3.23:1 on the canvas well, 3.04:1 on accent-soft. Panel rules stay `line`.
+   * Use it as `border-control` (or `ring-control`).
+   */
+  --color-control: #7f89a3;
+  --color-ink: #171c33;
+  --color-ink-soft: #343b57;
+  --color-muted: #5a6480;
+
+  --color-accent: #27348b; /* carbon-copy blue: links, primary actions, focus, active navigation */
+  --color-accent-soft: #eceffa;
+
+  /*
+   * Type and rules on ink (the masthead, the notice strip above it, the footer). Contrast on `ink`: on-ink-soft 10:1,
+   * accent-bright 7:1; on `ink-deep` both are higher. Never use `accent` or `muted` on ink.
+   */
+  --color-ink-deep: #0e1226;
+  --color-on-ink-soft: #c3cae6;
+  --color-on-ink-line: #3b4470;
+  --color-accent-bright: #9aa7f5;
+  /* The stroke of the security pattern in the page band; decoration only, never text or a control edge. */
+  --color-tint-line: #d3daef;
+
+  --color-brand-w: #a21caf;
+  --color-brand-w-soft: #fdf4ff;
+  --color-brand-cy: #0f766e;
+  --color-brand-cy-soft: #f0fdfa;
+
+  --color-pass: #047857;
+  --color-pass-soft: #ecfdf5;
+  --color-pass-line: #6ee7b7;
+  --color-clarify: #b45309;
+  --color-clarify-soft: #fffbeb;
+  --color-clarify-line: #fcd34d;
+  --color-escalate: #be123c;
+  --color-escalate-soft: #fff1f2;
+  --color-escalate-line: #fda4af;
+
+  /*
+   * Verdict colors for chart marks (bars without text). The clarify text color is too close to escalate for an
+   * unlabeled mark, so marks use amber-600; this trio passes the dataviz validator in light mode (lightness band,
+   * chroma floor, CVD ΔE 11.0, normal-vision ΔE 20.0, every mark ≥ 3:1 on white). Marks still ship with a legend,
+   * icons and a table view.
+   */
+  --color-mark-pass: #047857;
+  --color-mark-clarify: #d97706;
+  --color-mark-escalate: #be123c;
+
+  /*
+   * Radii are a hierarchy: chips and controls small, panels 8px, nothing rounder. The scale is remapped so the existing
+   * rounded-* classes follow (rounded-xl was the card radius, rounded-lg the inner box, rounded-md the control).
+   */
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius: 4px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-2xl: 8px;
+  --radius-3xl: 8px;
+  --radius-4xl: 8px;
+
+  /* Flat panels: shadow-2xs/xs/sm/shadow draw nothing (panels use a 1px rule). Only floating things are elevated. */
+  --shadow-2xs: 0 0 #0000;
+  --shadow-xs: 0 0 #0000;
+  --shadow-sm: 0 0 #0000;
+  --shadow: 0 0 #0000;
+  --shadow-md: 0 2px 4px -1px rgb(23 28 51 / 0.08), 0 4px 10px -2px rgb(23 28 51 / 0.08);
+  --shadow-lg: 0 2px 6px -1px rgb(23 28 51 / 0.08), 0 12px 28px -6px rgb(23 28 51 / 0.18);
+  --shadow-xl: 0 2px 6px -1px rgb(23 28 51 / 0.08), 0 16px 36px -8px rgb(23 28 51 / 0.2);
+  --shadow-2xl: 0 4px 10px -2px rgb(23 28 51 / 0.1), 0 24px 48px -12px rgb(23 28 51 / 0.25);
+}
+
+/*
+ * Type roles (one family, three widths). Use these instead of hand-written font-stretch:
+ *   font-display  page h1 (h1 gets it by default)
+ *   font-heading  section headings, card titles (h2/h3 get it by default)
+ *   font-label    dense labels: table column heads, field labels, meta lines, the small line over a heading.
+ *                 Sentence case, no tracking; pair with a text size and color (text-xs text-muted, or text-accent).
+ *   font-stamp    the verdict stamp only (narrow, bold, uppercase)
+ * Body text needs nothing. Identifiers (source IDs, hashes, code) use font-mono; numerals in tables use tabular-nums.
+ */
+@utility font-display {
+  font-stretch: 112%;
+  font-weight: 650;
+  letter-spacing: -0.022em;
+}
+
+@utility font-heading {
+  font-stretch: 104%;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+@utility font-label {
+  /* Narrower than body so a label reads as a label, but not so narrow that 12px turns to hairlines on a projector. */
+  font-stretch: 92%;
+  font-weight: 500;
+  letter-spacing: 0;
+  word-spacing: 0.04em;
+  text-transform: none;
+}
+
+@utility font-stamp {
+  font-stretch: 84%;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@layer base {
+  h1 {
+    font-stretch: 112%;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+  }
+  h2,
+  h3 {
+    font-stretch: 104%;
+  }
+  h2 {
+    letter-spacing: -0.012em;
+  }
+  th,
+  dt,
+  legend,
+  caption {
+    font-stretch: 92%;
+  }
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+  code,
+  kbd,
+  samp,
+  pre {
+    font-stretch: normal;
+  }
+}
+
+html {
+  color-scheme: light;
+  /* In-page anchors land below the sticky header (taller on small screens where the nav wraps to two rows). */
+  scroll-padding-top: 7.5rem;
+}
+
+@media (min-width: 80rem) {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+}
+
+/* In the base layer, so a utility on the element (`whitespace-nowrap`, `text-nowrap`) still wins. */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-optical-sizing: auto;
+  /* Fractional glyph advances: without this, Chrome on Linux rounds each advance and the narrow label cut closes its word gaps. */
+  text-rendering: geometricPrecision;
+  /* The page band is drawn 100vw wide from inside the centered column; clip (not hidden) keeps the sticky masthead working. */
+  overflow-x: clip;
+}
+
+/*
+ * The page band: the tinted strip under the masthead that carries a page's title. Put `page-band` on the first block
+ * inside <main>; it cancels main's top padding, runs the full width of the window and prints the security pattern on
+ * its right-hand side, fading out before it reaches the text. One per page, and only at the top.
+ */
+@utility page-band {
+  /* No stacking context here (no isolation, no z-index): a dialog opened from the band's actions must still cover the
+     sticky masthead. The two layers sit at z-index -1 in the root context, above the page background. */
+  position: relative;
+  margin-top: -2rem;
+  padding-top: 2.25rem;
+  padding-bottom: 2rem;
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    z-index: -1;
+    pointer-events: none;
+  }
+  &::before {
+    left: 50%;
+    width: 100vw;
+    translate: -50% 0;
+    background: var(--color-canvas);
+    border-bottom: 1px solid var(--color-line-strong);
+  }
+  &::after {
+    right: calc(50% - 50vw);
+    width: min(62vw, 60rem);
+    bottom: 1px;
+    background-image: var(--security-pattern);
+    background-size: 40px 20px;
+    mask-image: linear-gradient(to right, transparent, #000 85%);
+  }
+  @media (min-width: 40rem) {
+    margin-top: -2.5rem;
+    padding-top: 3rem;
+    padding-bottom: 2.5rem;
+  }
+  @media print {
+    margin-top: 0;
+    padding-top: 0;
+    &::before,
+    &::after {
+      display: none;
+    }
+  }
+}
+
+:root {
+  /* Two rows of interlaced waves, the second shifted half a period: the guilloche of a cheque, at 1px in tint-line. */
+  --security-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20' fill='none' stroke='%23d3daef' stroke-width='1'%3E%3Cpath d='M0 10Q10 0 20 10T40 10M0 10Q10 20 20 10T40 10M-10 0Q0 -10 10 0T30 0T50 0M-10 0Q0 10 10 0T30 0T50 0M-10 20Q0 10 10 20T30 20T50 20M-10 20Q0 30 10 20T30 20T50 20'/%3E%3C/svg%3E");
+}
+
+/*
+ * The email sheet: the document under review is the one object drawn as paper lying on the desk. Use `sheet` on the
+ * element that shows the email as the reader will see it (the proof sheet, the checked email, the voice comparison).
+ */
+@utility sheet {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line-strong);
+  border-radius: 2px;
+  box-shadow:
+    0 1px 0 rgb(23 28 51 / 0.04),
+    0 2px 4px -1px rgb(23 28 51 / 0.07),
+    0 14px 30px -12px rgb(23 28 51 / 0.2);
+}
+
+/* The masthead link just clicked takes the underline at once (site-nav.tsx marks it); the page follows a round trip later. */
+nav[data-navigating] a[aria-current="page"]:not([data-clicked]) {
+  color: var(--color-on-ink-soft);
+  font-weight: 400;
+}
+nav[data-navigating] a[aria-current="page"]:not([data-clicked])::after {
+  display: none;
+}
+nav[data-navigating] a[data-clicked] {
+  color: #fff;
+  font-weight: 500;
+}
+nav[data-navigating] a[data-clicked]::after {
+  display: block;
+  background-color: var(--color-accent-bright);
+}
+
+/* On ink the focus ring is white; menus that open from the masthead are paper again and take the accent back. */
+.on-ink :focus-visible {
+  outline-color: #fff;
+}
+.on-ink .on-paper :focus-visible {
+  outline-color: var(--color-accent);
+}
+
+/* Motion only answers an action: no hover lifts anywhere (cards used hover:-translate-y-0.5). */
+[class*="hover:translate"]:hover,
+[class*="hover:-translate"]:hover {
+  translate: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/*
+ * A scroll region that says it scrolls: a fade at the bottom edge while there is more below, and at the top edge once
+ * scrolled. Pure CSS (a scroll-driven animation on the scroller's own timeline); when the region does not scroll the
+ * timeline is inactive and neither edge shows. Put `scroll-shade` on the wrapper and `scroll-shade-body` on
+ * the scrolling child. Browsers without scroll timelines simply show no fades.
+ */
+@utility scroll-shade {
+  position: relative;
+  timeline-scope: --scroll-shade;
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0 0.5rem;
+    z-index: 1;
+    height: 2.5rem;
+    pointer-events: none;
+    opacity: 0;
+  }
+  &::before {
+    top: 0;
+    background: linear-gradient(to bottom, var(--color-paper) 0.75rem, transparent);
+    border-top: 1px solid var(--color-line);
+  }
+  &::after {
+    bottom: 0;
+    background: linear-gradient(to top, var(--color-paper) 0.75rem, transparent);
+    border-bottom: 1px solid var(--color-line);
+  }
+  @supports (animation-timeline: scroll()) {
+    &::before {
+      animation: scroll-shade-in linear both;
+      animation-timeline: --scroll-shade;
+      animation-range: 0 2rem;
+    }
+    &::after {
+      animation: scroll-shade-out linear both;
+      animation-timeline: --scroll-shade;
+      animation-range: calc(100% - 2rem) 100%;
+    }
+  }
+}
+
+@utility scroll-shade-body {
+  scroll-timeline: --scroll-shade y;
+}
+
+@keyframes scroll-shade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes scroll-shade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+}
+
+/*
+ * Motion answers an action, and every wait has a shape. Four pieces, all switched off by prefers-reduced-motion above:
+ *   busy-mark    a small turning arc before the label of a button whose action is running
+ *   reading-rule the email sheet while its first check runs: a soft rule moves down the text being read
+ *   stamp-in     a verdict stamp landing when a check's results arrive, one card after another (--stamp-i)
+ *   mark-in      the claim highlights in the email inking in, in reading order (--stamp-i)
+ */
+@utility busy-mark {
+  display: inline-block;
+  flex: none;
+  width: 0.875em;
+  height: 0.875em;
+  border: 1.5px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 9999px;
+  animation: busy-turn 0.7s linear infinite;
+}
+
+@keyframes busy-turn {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@utility reading-rule {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 1px;
+    top: 0;
+    height: 4.5rem;
+    pointer-events: none;
+    background: linear-gradient(to bottom, transparent, rgb(39 52 139 / 0.07) 82%, rgb(39 52 139 / 0.16));
+    border-bottom: 1.5px solid rgb(39 52 139 / 0.45);
+    animation: reading 2.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  }
+}
+
+@keyframes reading {
+  0% {
+    top: 0;
+    opacity: 0;
+  }
+  12%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 4.5rem);
+    opacity: 0;
+  }
+}
+
+@utility stamp-in {
+  animation: stamp-in 0.34s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards;
+  animation-delay: calc(var(--stamp-i, 0) * 55ms + 80ms);
+}
+
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    scale: 1.35;
+  }
+  55% {
+    opacity: 1;
+  }
+}
+
+@utility mark-in {
+  animation: mark-in 0.5s ease-out backwards;
+  animation-delay: calc(var(--stamp-i, 0) * 55ms);
+}
+
+@keyframes mark-in {
+  from {
+    background-color: transparent;
+    text-decoration-color: transparent;
+  }
+}
+
+/* A menu opened from the masthead drops into place from its button's corner. */
+@utility pop-in {
+  transform-origin: top right;
+  animation: pop-in 0.14s ease-out backwards;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    translate: 0 -4px;
+    scale: 0.98;
+  }
+}
+
+/* The Review steps: the next step's panel comes in from the side you are moving towards. */
+@keyframes step-from-right {
+  from {
+    opacity: 0;
+    translate: 18px 0;
+  }
+}
+@keyframes step-from-left {
+  from {
+    opacity: 0;
+    translate: -18px 0;
+  }
+}
+[data-step-motion="forward"] {
+  animation: step-from-right 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+[data-step-motion="back"] {
+  animation: step-from-left 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+/*
+ * Disclosures. Every summary that shows the browser's own triangle gets the same small chevron instead, which turns down
+ * as the section opens (summaries that draw their own marker carry `list-none` and are left alone). The section then
+ * unfolds rather than appearing at once, where the browser can animate to an automatic height; elsewhere it just opens.
+ * Pop-over disclosures (`relative`, an absolutely placed panel) open at once.
+ */
+summary:not(.list-none) {
+  list-style: none;
+}
+summary:not(.list-none)::-webkit-details-marker {
+  display: none;
+}
+summary:not(.list-none)::before {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: 0.42em;
+  height: 0.42em;
+  margin-inline: 0.1em 0.7em;
+  vertical-align: 0.16em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  opacity: 0.7;
+  rotate: -45deg;
+  transition: rotate 0.18s ease-out;
+}
+details[open] > summary:not(.list-none)::before {
+  rotate: 45deg;
+  translate: 0 -0.1em;
+}
+
+@supports selector(::details-content) {
+  details:not(.relative) {
+    interpolate-size: allow-keywords;
+  }
+  details:not(.relative)::details-content {
+    block-size: 0;
+    overflow-y: clip;
+    transition:
+      block-size 0.24s cubic-bezier(0.2, 0.7, 0.2, 1),
+      content-visibility 0.24s allow-discrete;
+  }
+  details:not(.relative)[open]::details-content {
+    block-size: auto;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}

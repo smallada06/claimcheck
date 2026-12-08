@@ -1,0 +1,29 @@
+{
+  "id": "HQ-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers (Marriott Bonvoy members)",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Work Week Ready",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-16",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Work Week Ready: 15% off your weeknights downtown",
+    "preheader": "Plus bonus points for members. Book by Dec 15.",
+    "body": "Heading downtown for work? Here's how to make the week easier.\n\nWork Week Ready takes 15% off when you stay Sunday through Friday nights, for stays through December 20.\n\nMembers also earn 2,000 bonus points per qualifying stay.\n\nWhat you'll use:\n- Free Wi-Fi in every room and public space\n- A 24-hour business center with printing\n- Three meeting rooms that hold up to 60 people\n- The Bistro for breakfast and evening dining (charged)\n- Coffee by Riverton Roasters\n- The convention center, a 7-minute walk away\n\nRates this month: Kings at $159 and Two Queens at $169 a night, plus taxes, with no destination or resort fee. Weeknight Kings on the fall rate: $179.\n\nParking is $18 a night in our garage.\n\nSee the offer: https://courtyard.example/riverton-downtown/offers/work-week-ready?promo=WWR15\nPlan a meeting: https://courtyard.example/riverton-downtown/meetings\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

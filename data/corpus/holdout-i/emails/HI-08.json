@@ -1,0 +1,29 @@
+{
+  "id": "HI-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter Lisbon city break with cultural partnership",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Explore Lisbon this winter with Courtyard",
+    "preheader": "Save 15% on winter stays with cultural experiences.",
+    "body": "Plan a winter escape to sunny Portugal. Take advantage of our Winter City Break package and save 15% on stays of two nights or more from December 1 through December 20.\n\nCourtyard Lisbon is delighted to offer guests an authentic tile workshop with Casa Azul, celebrating Lisbon's iconic azulejo craft traditions. King rooms are €129 per night, and every room includes complimentary Wi-Fi. Start your day with breakfast at The Bistro before setting out to explore the historic neighborhoods.\n\nReserve your stay: https://courtyard.example/lisbon-sample/reserve\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

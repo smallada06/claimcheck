@@ -1,0 +1,57 @@
+{
+  "emailId": "V2-07",
+  "planted": [
+    {
+      "id": "V2-07-m1",
+      "errorType": "added_after_edit",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Valet parking is free",
+          "occurrence": 1
+        }
+      ],
+      "note": "Added after the last check. W Riverton's valet is charged ($55 per night)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "lounge",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

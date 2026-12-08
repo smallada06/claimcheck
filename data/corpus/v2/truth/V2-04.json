@@ -1,0 +1,60 @@
+{
+  "emailId": "V2-04",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter Double Up",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$259 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$294 per night total",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "double points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter Double Up",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "claimType": "link",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$20 food and beverage credit",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "emailId": "HK-03",
+  "planted": [
+    {
+      "id": "HK-03-m1",
+      "errorType": "invalid_date",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "November 31",
+          "occurrence": 1
+        }
+      ],
+      "note": "November has 30 days, so the stated end date can't be checked against the offer window."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "by 2026-11-25",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

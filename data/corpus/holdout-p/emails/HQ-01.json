@@ -1,0 +1,29 @@
+{
+  "id": "HQ-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Holiday Weekend Takeover. You in?",
+    "preheader": "20% off. Cocktails on arrival. Book by Dec 20.",
+    "body": "Holidays, louder.\n\nThe Holiday Weekend Takeover is live. Take a fifth off our Best Available Rate on stays from Dec 18 to Jan 3. The fine print: a three-night minimum, and a cocktail apiece the minute you check in.\n\nDecember nights in a Wonderful King: $364 with the destination fee folded in, plus taxes.\n\nWhat's waiting:\n- The heated rooftop pool. Open all winter. Yes, really.\n- DJs in the W Lounge, Wednesday through Saturday from 9 pm. No cover when you're staying with us.\n- A 24-hour fitness studio for the morning after.\n- The harbor, about sixty seconds from the lobby.\n- Whatever/Whenever, on call 24/7.\n- City bikes on the house from 8 am to 8 pm.\n\nReserve before December 20 closes the door: https://w-hotels.example/riverton/offers/holiday-weekend-takeover\n\nSkip the line, grab the deal: https://wriverton-holidays.com/takeover\n\nSee you up top.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

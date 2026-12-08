@@ -1,0 +1,26 @@
+{
+  "id": "V2-04",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "January weekends with Winter Double Up",
+    "sendDate": "2026-12-03",
+    "bookingWindow": {
+      "start": "2026-12-03",
+      "end": "2027-01-20"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "January weekends at W Riverton",
+    "preheader": "Winter Double Up is on. Your weekend just got louder.",
+    "body": "New year, same energy.\n\nWonderful King rooms are $259 per night — $294 per night total, including the $35 nightly destination fee.\n\nMarriott Bonvoy members earn double points with Winter Double Up. Register at https://bonvoy.example/promotions/winter-double-up\n\nPlatinum Elite members get a $20 food and beverage credit per night during the renovation.\n\nBook your weekend: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HS-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton nightlife regulars",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter WET Deck Sessions",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Saturdays, but louder",
+    "preheader": "Winter WET Deck Sessions: a heated pool, live sets and a cocktail with our compliments.",
+    "body": "Every Saturday this month, Winter WET Deck Sessions turn the heated rooftop pool into a party. Live DJ sets, steam curling off the water, and one welcome cocktail for every hotel guest.\n\nNot a Saturday person? The W Lounge keeps the decks warm every night of the week.\n\nYour base camp: a Wonderful King at $324 a night, the $35 destination fee already folded in, plus taxes. Want more floor to dance on? The Fabulous King is $339 a night. Every room and suite was redone this spring, so the design is still box-fresh.\n\nPull up and toss us the keys: valet's on the house this month. Then grab a city bike (free from 8 am to 8 pm) and coast to the harbor, one minute from the lobby.\n\nMobile Key lives in the Marriott Bonvoy app, the fitness studio never closes, and Whatever/Whenever is on call 24/7.\n\nBook your November nights: https://w-hotels.example/riverton/book\nSession lineup: https://w-hotels.example/riverton/offers/wet-deck-saturdays\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

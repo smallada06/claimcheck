@@ -1,0 +1,29 @@
+{
+  "id": "HL-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton weekend travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Weekend Recharge",
+    "sendDate": "2026-12-05",
+    "bookingWindow": {
+      "start": "2026-12-05",
+      "end": "2027-01-01"
+    },
+    "stayWindow": {
+      "start": "2027-01-08",
+      "end": "2027-03-28"
+    }
+  },
+  "email": {
+    "subject": "Turn a weekend into a reset",
+    "preheader": "A leisurely breakfast and a slower departure.",
+    "body": "With Weekend Recharge, arrive Friday or Saturday for a stay of two nights or more. Breakfast for two at The Bistro and a 1 pm late checkout are included. Weekend Recharge stays through February 30, 2027.\n\nOur guests rate us 4.9 out of 5. Book by New Year's Day: https://courtyard.example/riverton-downtown/offers/weekend-recharge.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

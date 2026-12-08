@@ -1,0 +1,26 @@
+{
+  "id": "V2-05",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "January business stays",
+    "sendDate": "2026-12-04",
+    "bookingWindow": {
+      "start": "2026-12-04",
+      "end": "2027-01-20"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Start the new year with an easy business trip",
+    "preheader": "King rooms at $139 per night in January.",
+    "body": "Back to work after the holidays? We'll keep your trip simple.\n\nKing rooms are $139 per night, with no resort fees. Stay two nights or more and get free self-parking with Park & Stay.\n\nMarriott Bonvoy members can also earn double points with Winter Double Up when they register before booking.\n\nBook at https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

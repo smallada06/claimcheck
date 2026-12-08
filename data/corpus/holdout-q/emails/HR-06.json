@@ -1,0 +1,29 @@
+{
+  "id": "HR-06",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton weekend",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November member weekend",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "A November weekend, member-priced",
+    "preheader": "Members save 10% when they book signed in.",
+    "body": "Friday, 6 pm: bags down, harbor outside. The waterfront is a minute's walk.\nFriday, 9 pm: DJ sets start in the W Lounge, no cover for you.\nSaturday, noon: the heated rooftop pool, then Winter WET Deck Sessions with live DJs and a welcome cocktail per hotel guest.\nSaturday, 5 pm: Lounge Social Hour, two house cocktails for the price of one until 7.\nSunday: nothing planned beyond a long shower with bath amenities by Maison Verde.\n\nThe math, with the destination fee already in: Wonderful King $324 a night, Fabulous King $374, Spectacular Suite $684, plus taxes. Those are standard prices; signed-in members save 10% with the Member Rate. Register for Holiday Double Points and the weekend earns 2X points.\n\nDriving in? Valet is $55 a night. Hungry at 2 am? In-room dining never stops.\n\nBook: https://w-hotels.example/riverton/book\nQuestions: riverton.reservations@w-hotels.example\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

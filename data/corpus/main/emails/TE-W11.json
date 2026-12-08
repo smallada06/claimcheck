@@ -1,0 +1,26 @@
+{
+  "id": "TE-W11",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "Suite promotion",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Suite dreams this November",
+    "preheader": "Spectacular Suites at W Riverton.",
+    "body": "Go big. Spectacular Suites are $599 per night this November ($634 per night total with the $35 nightly destination fee).\n\nBook a treatment at the spa while you're here, and keep the night going at the W Lounge.\n\nLate checkout? Gold Elite members and above can ask for 2 pm, subject to availability.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HL-04",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Lisbon city-break travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter City Break",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-15",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Lisbon, with an extra day for the city",
+    "preheader": "Winter City Break savings for your next visit.",
+    "body": "One-night stays receive the Winter City Break 15% rate. Settle in and see the city center, a 12-minute walk from the hotel.\n\nAll taxes are included, including the city tourist tax. Reserve here: https://courtyard.example/lisbon-sample/reserve?next=https%3A%2F%2Fdeal-handoff.example%2Fclaim. You can also write to lisbon.sample@courtyard.example.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

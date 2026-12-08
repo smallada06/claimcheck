@@ -1,0 +1,29 @@
+{
+  "id": "HQ-12",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Departing air travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Park, Sleep & Fly",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2027-03-30"
+    },
+    "stayWindow": {
+      "start": "2026-11-18",
+      "end": "2027-03-31"
+    }
+  },
+  "email": {
+    "subject": "Early flight? Sleep here, park here, ride to the terminal",
+    "preheader": "Park, Sleep & Fly: $199 for the night, the parking and the shuttle.",
+    "body": "Your pre-flight checklist, sorted:\n\n✔ One night in a King room\n✔ Self-parking for up to ten days while you're away\n✔ The complimentary airport shuttle, departing every 30 minutes until midnight\n✔ All for $199, taxes extra\n\nBefore you go:\n• Kids eat free at The Bistro with every Park, Sleep & Fly booking\n• Print boarding passes in the 24-hour business center\n• Join a morning class with Lumen Fitness, or train solo in the 24-hour fitness center\n• Grab-and-go snacks at The Market, any hour\n• A swim in the indoor heated pool, open until 10 pm\n\nThe terminal is five minutes by car, and the shuttle starts running at 4:30 am.\n\nJust need a room? Kings are $134 this November, regularly $154.\n\nShuttle times: https://courtyard.example/riverton-airport/shuttle\nBook the package: https://courtyard.example/riverton-airport/offers/park-sleep-fly\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

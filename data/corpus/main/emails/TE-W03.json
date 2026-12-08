@@ -1,0 +1,26 @@
+{
+  "id": "TE-W03",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November drive-in weekend",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Drive in, check in, tune out",
+    "preheader": "Complimentary valet all November at W Riverton.",
+    "body": "Roll up, toss us the keys and walk straight into the scene. Complimentary valet parking is on us all month.\n\nRooms are $289 per night, or $324 per night total with the $35 nightly destination fee.\n\nSpa treatments, a heated rooftop pool and the best rates in town. What are you waiting for?\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

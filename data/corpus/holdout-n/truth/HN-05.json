@@ -1,0 +1,65 @@
+{
+  "emailId": "HN-05",
+  "planted": [
+    {
+      "id": "HN-05-m1",
+      "errorType": "retired_source",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Fall Into Savings is still running: 25% off your stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-FALL (Fall Into Savings, 25% off) is retired (withdrawn 2026-10-05); its publish and booking windows also ended 2026-11-10, before the 2026-11-20 send."
+    },
+    {
+      "id": "HN-05-m2",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/riverton-downtown/offers/extended-stay-saver",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved courtyard.example domain, but no such URL in the link repository (data/links.ts has no Extended Stay Saver page)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "your car sleeps in our garage at no charge when you stay two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "garage parking is $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Book three nights in a row and pay for just two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Four charging stations in the garage",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/park-and-stay",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

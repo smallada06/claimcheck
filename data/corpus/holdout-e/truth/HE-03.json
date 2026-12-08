@@ -1,0 +1,71 @@
+{
+  "emailId": "HE-03",
+  "planted": [
+    {
+      "id": "HE-03-m1",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "room upgrade",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-UPGRADE limits this perk to Gold Elite and above; the all_guests audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    },
+    {
+      "id": "HE-03-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "complimentary breakfast",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-PLAT-BREAKFAST limits this perk to Platinum Elite and above; the all_guests audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "indoor pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "airport shuttle",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary airport shuttle runs every 30 minutes from 4:30 am to midnight",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "indoor heated pool is open from 6 am to 10 pm",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$124 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

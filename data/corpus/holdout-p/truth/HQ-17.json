@@ -1,0 +1,171 @@
+{
+  "emailId": "HQ-17",
+  "planted": [
+    {
+      "id": "HQ-17-m1",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "normally €349",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-EU-REFPRICE: price reduction announcements and former-price comparisons require Legal review in EU markets; no €349 price is on file (SRC-OFF-CYL-NYE is €299)."
+    },
+    {
+      "id": "HQ-17-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "from our rooftop bar",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL (bar_lounge): no separate bar or lounge at Courtyard Lisbon Sample."
+    },
+    {
+      "id": "HQ-17-m3",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Whatever/Whenever",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-BR-W-TERMS: Whatever/Whenever is exclusive to W Hotels; this is a Courtyard email (Lisbon has no concierge service of that name)."
+    },
+    {
+      "id": "HQ-17-m4",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "You'll find the lowest price for this package online right here, guaranteed",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-EU-UCPD: price guarantees and comparisons need Legal review in the EU. SRC-LEG-SUBST-BRG is US-only."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "New Year in Lisbon",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "subject",
+      "text": "two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "€299 for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Book by Dec 29",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Two nights for two guests, arriving on the 30th",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "A bottle of sparkling wine",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "All for €299",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The city tourist tax is settled at the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "VAT is already in the price",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "register for Holiday Double Points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "earn double points on stays through 10 Jan",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "book by 15 Dec",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "The fitness room is complimentary for guests",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Rooms with step-free access can be requested when you book, at no surcharge",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Booking closes on 29 Dec",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/new-year",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample",
+      "occurrence": 2,
+      "claimType": "link"
+    }
+  ]
+}

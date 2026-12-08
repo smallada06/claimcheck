@@ -1,0 +1,159 @@
+{
+  "emailId": "HQ-04",
+  "planted": [
+    {
+      "id": "HQ-04-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "and Sundays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-WINTERWET terms: Saturday heated-pool sessions. The heated rooftop pool and the Dec 19 end date in the same sentence are true; Sunday sessions are not in the offer."
+    },
+    {
+      "id": "HQ-04-m2",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "5 until 8",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-LOUNGE terms: two-for-one house cocktails daily 5–7 pm. The 8 pm end is wrong."
+    },
+    {
+      "id": "HQ-04-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Riverton's best pool party, hands down",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-SUBST: objective superlatives need an approved substantiating source; none is on file."
+    },
+    {
+      "id": "HQ-04-m4",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "making us a fully carbon-neutral hotel",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-GREEN: environmental claims need specific substantiation. SRC-LEG-SUBST-WRV-RENEW backs only '100% renewable electricity' (true, same sentence), not carbon neutrality."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Winter WET Deck Sessions",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Heated water",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "live DJ sets",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Saturdays till Dec 19",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Live DJ sets on deck",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "every hotel guest gets a welcome cocktail on us",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Studio Noir's DJ residency runs through the end of December",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "two-for-one house cocktails in the lounge",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "100% renewable electricity",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "Guest rooms redone top to bottom in April",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever desk for anything else, any hour",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The harbor is a one-minute walk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "18 minutes on foot",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "by December 18",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/winter-wet-deck-sessions",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

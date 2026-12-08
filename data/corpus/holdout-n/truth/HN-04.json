@@ -1,0 +1,85 @@
+{
+  "emailId": "HN-04",
+  "planted": [
+    {
+      "id": "HN-04-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every night you stay, weekends included",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-BIZ (Work Week Ready) applies only to Sunday–Thursday nights (conditions.stayNights sun–thu)."
+    },
+    {
+      "id": "HN-04-m2",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a two-minute stroll from the convention center",
+          "occurrence": 1
+        }
+      ],
+      "note": "Overstated real proximity: SRC-FACT-CYR location lists Riverton Convention Center at a 7-minute walk (3-minute drive)."
+    },
+    {
+      "id": "HN-04-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "unwind on our rooftop terrace by the fire pits",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR lists no rooftop terrace or fire pits; no approved source backs this facility."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Save 15% on Sunday–Thursday nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The business center is open 24 hours",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Our three meeting rooms seat up to 60",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free throughout the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Marriott Bonvoy members earn 1,000 bonus points per stay",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

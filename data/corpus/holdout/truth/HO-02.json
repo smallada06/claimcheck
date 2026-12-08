@@ -1,0 +1,82 @@
+{
+  "emailId": "HO-02",
+  "planted": [
+    {
+      "id": "HO-02-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "subject",
+          "text": "Thirty percent off",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "thirty percent off",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved discount is 20%."
+    },
+    {
+      "id": "HO-02-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "won't find a better rate anywhere else",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unsubstantiated best-rate claim."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "December 18",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "between December 18 and January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "signature cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "WET Deck",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "2x the points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

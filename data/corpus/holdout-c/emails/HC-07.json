@@ -1,0 +1,26 @@
+{
+  "id": "HC-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Project and extended-stay travelers",
+    "offerIntent": "Extended Stay Saver",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-15",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Stay three, pay for two.",
+    "preheader": "Extended Stay Saver: third night free.",
+    "body": "Staying a while? The Extended Stay Saver makes your third night free on stays through December 20.\n\nThere are no hidden fees, ever.\n\nA hot breakfast is on us every morning.\n\nEach room comes with a dedicated concierge on call 24/7.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

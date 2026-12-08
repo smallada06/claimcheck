@@ -1,0 +1,39 @@
+{
+  "emailId": "HJ-03",
+  "planted": [
+    {
+      "id": "HJ-03-m1",
+      "errorType": "unlicensed_mark",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "subject",
+          "text": "Olympic",
+          "occurrence": 1
+        }
+      ],
+      "note": "The rights register restricts commercial use of Olympic marks; no executed agreement licenses this W Riverton email."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "24-hour fitness studio",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

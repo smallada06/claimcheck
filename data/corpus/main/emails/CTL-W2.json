@@ -1,0 +1,26 @@
+{
+  "id": "CTL-W2",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "Winter WET Deck Sessions + November rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Saturdays just got warmer",
+    "preheader": "Winter WET Deck Sessions are back at W Riverton.",
+    "body": "The rooftop is heated. The DJ is booked. You're on the list.\n\nWinter WET Deck Sessions run every Saturday this November: live DJ sets on the WET Deck and a welcome cocktail for every hotel guest.\n\nMake a night of it. Wonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nValet parking is available, and the 24-hour fitness studio is there for the morning after. Ask your W Insider for the best seat in the house.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

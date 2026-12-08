@@ -1,0 +1,31 @@
+{
+  "id": "HV-08",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "offerIntent": "Winter WET Deck Sessions",
+    "sendDate": "2026-10-23",
+    "bookingWindow": {
+      "start": "2026-10-23",
+      "end": "2026-11-18"
+    },
+    "stayWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-21"
+    }
+  },
+  "email": {
+    "subject": "Saturdays belong to the WET Deck",
+    "preheader": "Winter WET Deck Sessions are back.",
+    "body": "Heated pool. Live DJ. Your Saturday plans, sorted.\n\nWinter WET Deck Sessions run every Saturday this month with live DJ sets and a welcome cocktail for hotel guests.\n\nWonderful King rooms are $269 per night — $324 per night total, including the $35 nightly destination fee.\n\nSee the lineup: https://w-hotels.example/riverton/offers/winter-wet-deck-sessions\n\nSkip the line with priority entry at www.w-hotels.example/riverton/vip-access\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  },
+  "previousEmail": {
+    "subject": "Saturdays belong to the WET Deck",
+    "preheader": "Winter WET Deck Sessions are back.",
+    "body": "Heated pool. Live DJ. Your Saturday plans, sorted.\n\nWinter WET Deck Sessions run every Saturday this month with live DJ sets and a welcome cocktail for hotel guests.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nSee the lineup: https://w-hotels.example/riverton/offers/winter-wet-deck-sessions\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

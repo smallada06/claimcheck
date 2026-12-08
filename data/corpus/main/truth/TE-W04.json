@@ -1,0 +1,90 @@
+{
+  "emailId": "TE-W04",
+  "planted": [
+    {
+      "id": "TE-W04-m1",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "The Bistro",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "The Bistro",
+          "occurrence": 1
+        }
+      ],
+      "note": "'The Bistro' is Courtyard vocabulary."
+    },
+    {
+      "id": "TE-W04-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "free airport shuttle",
+          "occurrence": 1
+        }
+      ],
+      "note": "W Riverton has no airport shuttle."
+    },
+    {
+      "id": "TE-W04-m3",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "save 15%",
+          "occurrence": 1
+        }
+      ],
+      "note": "Member Rate saving is 10%."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Breakfast",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "W Lounge",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "live DJ sets",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HN-11",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton nightlife and weekend guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter WET Deck Sessions",
+    "sendDate": "2026-11-14",
+    "bookingWindow": {
+      "start": "2026-11-14",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-14",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Saturdays just got louder",
+    "preheader": "Winter WET Deck Sessions are on. Your cocktail is waiting.",
+    "body": "Winter WET Deck Sessions are here: every Saturday, the heated rooftop pool comes alive with live DJ sets, and every hotel guest gets a welcome cocktail.\n\nStill thirsty? Social Hour pours two-for-one house cocktails in the lounge daily from 5 to 7 pm.\n\nStay the night in a Wonderful King: $324 a night including the $35 destination fee, plus taxes.\n\nBy day, grab a city bike between 8 am and 8 pm and roll along the waterfront, a minute's walk from the lobby. Back in your room, the bath amenities by Maison Verde are waiting, and the Wi-Fi is free.\n\nThe details: https://w-hotels.example/riverton/offers/winter-wet-deck-sessions\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

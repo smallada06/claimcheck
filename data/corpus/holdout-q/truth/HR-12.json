@@ -1,0 +1,147 @@
+{
+  "emailId": "HR-12",
+  "planted": [
+    {
+      "id": "HR-12-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Book at least seven days ahead",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-ADVANCE requires booking 14 or more days ahead (advancePurchaseDays 14)."
+    },
+    {
+      "id": "HR-12-m2",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "February Kings are already loaded at $129",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-CYA-KING-2702 ($129, February 2027) is a draft: February rates have not been set yet. It is also outside this campaign's January stay window."
+    },
+    {
+      "id": "HR-12-m3",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every member gets a complimentary breakfast at The Bistro",
+          "occurrence": 1
+        }
+      ],
+      "note": "Complimentary breakfast is a Platinum Elite and above benefit (SRC-LOY-PLAT-BREAKFAST); the campaign goes to all members. Fact sheet: breakfast is for purchase."
+    },
+    {
+      "id": "HR-12-m4",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "which makes your stay carbon-neutral",
+          "occurrence": 1
+        }
+      ],
+      "note": "US environmental claim (SRC-LEG-US-GREEN). SRC-LEG-SUBST-CYA-LEED backs 'LEED Silver' wording only, not carbon-neutral claims."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "2X points with Winter Double Up, once you register",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Kings run $119 a night in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "there's no resort fee to add",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "it's prepaid and can't be refunded",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Register for Winter Double Up and your January nights earn twice the base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Signed-in members also get complimentary Wi-Fi",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "We're LEED Silver certified",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "the free shuttle runs every 30 minutes from 4:30 am to midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Park, Sleep & Fly bundles a King, a week of parking and the shuttle for $199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the indoor pool stays heated",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "six EV charging stations",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Market keeps snacks going 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "V2-06",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Work Week Ready — early December business stays",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-17"
+    }
+  },
+  "email": {
+    "subject": "December business travel at Courtyard Riverton Downtown",
+    "preheader": "Save 15% on weeknights with Work Week Ready.",
+    "body": "Wrapping up the year with meetings in Riverton? We've made it simple.\n\nSave 15% on weeknight stays with Work Week Ready. King rooms are [NEEDS SOURCE: December King rate] per night.\n\nEvery room comes with free Wi-Fi, and the 24-hour fitness center is open whenever you need it.\n\nSee the offer: https://courtyard.example/riverton-downtown/offers/work-week-ready\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

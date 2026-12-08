@@ -1,0 +1,109 @@
+{
+  "emailId": "HP-01",
+  "planted": [
+    {
+      "id": "HP-01-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Even a single night qualifies",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY has minNights 2 ('2-night minimum'). A one-night stay does not qualify; the preheader of the same email even says two nights or more."
+    },
+    {
+      "id": "HP-01-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "seven nights a week",
+          "occurrence": 1
+        }
+      ],
+      "note": "Overstatement of a real fact. SRC-FACT-WRV live_dj: DJ sets in the W Lounge Thursday–Saturday from 9 pm, not nightly. The span covers only the overstated frequency; 'DJs spin' in the W Lounge is true."
+    },
+    {
+      "id": "HP-01-m3",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Bistro",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-BR-CY-TERMS: 'The Bistro' is Courtyard-exclusive vocabulary; W Riverton's outlet is its signature restaurant (SRC-FACT-WRV restaurant). Another brand's term in a W email. Reason is a judgment call (no exact decision-table row); verdict may also reasonably be ESCALATE."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Twenty percent off two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Dec 18 – Jan 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stays from December 18 to January 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Twenty percent comes off the Best Available Rate",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a cocktail for each of you the moment you walk in",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the heated pool on the roof, which stays open all winter",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is on us everywhere in the building",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "your rooms got a full refresh this year",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "by December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

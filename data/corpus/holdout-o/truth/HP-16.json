@@ -1,0 +1,127 @@
+{
+  "emailId": "HP-16",
+  "planted": [
+    {
+      "id": "HP-16-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Best Rate Guarantee",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-SUBST-BRG substantiates 'Best Rate Guarantee' in the US only; SRC-LEG-EU-UCPD requires Legal review of price guarantees in EU markets."
+    },
+    {
+      "id": "HP-16-m2",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Guests rate us 4.8 out of 5",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-EU-UCPD: review and rating claims in EU markets require Legal review; no ratings source exists."
+    },
+    {
+      "id": "HP-16-m3",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Weekend Recharge adds breakfast for two and a 1 pm checkout",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-WEEKEND is scoped to Courtyard Riverton Downtown (US), not Courtyard Lisbon Sample (EU)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Kings at €119 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "preheader",
+      "text": "VAT included",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Kings are €119 a night from January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "VAT included, with the city tourist tax paid at the hotel",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "the Member Rate takes off another 10%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "the Winter City Break saves 15% when you stay two nights or longer",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "through February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Two meeting rooms",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "complimentary Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobility-accessible rooms are available at no extra charge",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Underground parking is €15 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/join",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

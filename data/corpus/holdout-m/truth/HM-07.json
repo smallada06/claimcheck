@@ -1,0 +1,104 @@
+{
+  "emailId": "HM-07",
+  "planted": [
+    {
+      "id": "HM-07-m1",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "handful of rooms remain",
+          "occurrence": 1
+        }
+      ],
+      "note": "Scarcity claim without inventory substantiation."
+    },
+    {
+      "id": "HM-07-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "handful of Wonderful King rooms remain",
+          "occurrence": 1
+        }
+      ],
+      "note": "Scarcity claim without inventory substantiation."
+    },
+    {
+      "id": "HM-07-m3",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "live jazz every Sunday",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: DJ sets Thursday to Saturday; no jazz, no Sunday."
+    },
+    {
+      "id": "HM-07-m4",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "32nd-floor terrace",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for a 32nd-floor terrace."
+    },
+    {
+      "id": "HM-07-m5",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "brunch runs until 3 pm",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for brunch hours."
+    },
+    {
+      "id": "HM-07-m6",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "All 412 rooms were redone last spring",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for room count or renovation."
+    },
+    {
+      "id": "HM-07-m7",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every one looks out over the river",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for river views."
+    }
+  ],
+  "correct": []
+}

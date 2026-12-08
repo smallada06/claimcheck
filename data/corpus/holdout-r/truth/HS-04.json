@@ -1,0 +1,151 @@
+{
+  "emailId": "HS-04",
+  "planted": [
+    {
+      "id": "HS-04-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Ring in New Year's Eve on the rooftop at 30% off, too",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-BLACKFRI blackout: 2026-12-30 to 2027-01-01. New Year's Eve is blacked out."
+    },
+    {
+      "id": "HS-04-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "only 12 rooms left at this price",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-URGENCY: scarcity claims need live inventory substantiation; none is in the registry."
+    },
+    {
+      "id": "HS-04-m3",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/black-friday?code=BF30",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-WRV-BLACKFRI registers the page without parameters; only utm_* parameters are allowed (ALLOWED_QUERY_PARAMS). 'code' is not."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "30% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "subject",
+      "text": "Five days",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Prepaid, non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "stays from December 1 to March 31",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "They close Tuesday, December 1",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "takes 30% off our Best Available Rate",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "on stays between December 1 and March 31",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Rates are prepaid and non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The $35 nightly destination fee still applies",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "and so do taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "a heated rooftop pool that stays open all winter",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a full-service spa",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "DJ sets Thursday to Saturday",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "city bikes on the house from 8 am to 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a one-time $150 pet fee covers the stay",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "two-for-one house cocktails from 5 to 7",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "(312) 555-0141",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

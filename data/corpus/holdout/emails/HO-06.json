@@ -1,0 +1,26 @@
+{
+  "id": "HO-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Early December business",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-17"
+    }
+  },
+  "email": {
+    "subject": "Early December, sorted",
+    "preheader": "Weeknights from USD 149 nightly.",
+    "body": "Lock in early-December business travel: weeknights from USD 149 nightly, plus 15 percent off with Work Week Ready.\n\nStaying three nights? With the Extended Stay Saver your third night costs nothing.\n\nPull into our garage — self-parking is complimentary for every guest.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

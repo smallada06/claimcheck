@@ -1,0 +1,151 @@
+{
+  "emailId": "HR-11",
+  "planted": [
+    {
+      "id": "HR-11-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the car can stay up to ten days",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-PSF includes self-parking for up to 7 days."
+    },
+    {
+      "id": "HR-11-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "one every 15 minutes",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYA: the complimentary shuttle runs every 30 minutes, 4:30 am - midnight."
+    },
+    {
+      "id": "HR-11-m3",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "That's down from the $169 Kings were going for this fall",
+          "occurrence": 1
+        }
+      ],
+      "note": "US former-price comparison (SRC-LEG-US-REFPRICE). The only substantiated regular King rate is $154 (SRC-LEG-SUBST-CYA-REFPRICE); $169 has no basis."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$199 for the night before your flight",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Pull in at the hotel, five minutes from the terminal",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Park in the outdoor lot",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Swim in the indoor heated pool (open until 10)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "then the whirlpool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Cocktails at The Bistro bar, pouring from 5 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "4:30 am: The first complimentary shuttle leaves",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "print your boarding pass at the 24-hour business center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Free Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Kings are $124 a night in December",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens $134",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book 14 days out with Advance Purchase Saver for 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "prepaid and non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/park-sleep-fly",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/shuttle",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

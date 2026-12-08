@@ -1,0 +1,26 @@
+{
+  "id": "V2-01",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "Holiday Weekend Takeover — holiday weekends",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "The holiday takeover starts now",
+    "preheader": "20% off holiday weekends at W Riverton.",
+    "body": "Holiday weekends, louder.\n\nThe Holiday Weekend Takeover is on: 20% off two-night weekends for stays December 18 – January 3, with a welcome cocktail when you arrive.\n\nSee the details: https://w-hotels.example/riverton/offers/holiday-weekend-takeover\n\nTraveling with the team for work? Compare rooms at https://courtyard.example/riverton-downtown/book\n\nFor the full lineup of holiday parties, visit https://w-hotels.example/riverton/holiday-parties\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "emailId": "HS-12",
+  "planted": [
+    {
+      "id": "HS-12-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "just 7 days ahead",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-ADVANCE: book 14 or more days ahead. 'takes 15% off' is the true remainder of this clause and is not listed; the preheader states the terms correctly."
+    },
+    {
+      "id": "HS-12-m2",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Two Queens were $169 last month",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-REFPRICE: former prices need substantiation. SRC-LEG-SUBST-CYA-REFPRICE substantiates only the King's $154; no Two Queens former price is on file ($169 is a Downtown rate)."
+    },
+    {
+      "id": "HS-12-m3",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Marriott Bonvoy members also get 1,000 bonus points per stay with our business bonus",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-CYR-BONUS is scoped to Courtyard Riverton Downtown only. The members qualifier is present."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Book 14 days out and take 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "Kings from $124 in December",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Rates are prepaid and non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Kings $134 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "(they were $154 before this month)",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens $144",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Kings $124",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens $134",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "All plus taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "no destination or resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Outdoor parking is $12 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "the complimentary shuttle runs every half hour from 4:30 am to midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Six EV chargers",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a 24-hour fitness center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Bistro for breakfast or dinner",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "+1 312-555-0163",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

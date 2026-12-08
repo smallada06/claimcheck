@@ -1,0 +1,29 @@
+{
+  "id": "HM-14",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekday stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "Your November work week, sorted",
+    "preheader": "A comfortable room and a quick breakfast.",
+    "body": "King rooms are $159 per night this November, and Two Queens rooms are $169 per night.\n\nGrab breakfast at The Bistro before your first meeting, and stay connected with free Wi-Fi.\n\nSelf-parking is $18 per night. Our 24-hour fitness center is ready when you are.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

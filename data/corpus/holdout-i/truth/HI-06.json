@@ -1,0 +1,65 @@
+{
+  "emailId": "HI-06",
+  "planted": [
+    {
+      "id": "HI-06-m1",
+      "errorType": "partner_not_yet_valid",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "holiday pop-up by Atelier Sol",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-WRV-ATELIER-SOL has status: 'draft' and publishWindow starting 2026-12-01. Promoting this agreement on send date 2026-11-15 while still in draft status clarifies with reason NOT_YET_VALID under IP_POLICY §3 to Brand Partnerships & IP (own-ip)."
+    },
+    {
+      "id": "HI-06-m2",
+      "errorType": "partner_out_of_scope",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "coffee by Riverton Roasters",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYR-RIVERTON-ROASTERS is scoped exclusively to Courtyard Riverton Downtown (CY_SCOPE). Promoting Riverton Roasters coffee at W Riverton clarifies with reason OUT_OF_SCOPE under IP_POLICY §3 to Brand Partnerships & IP (own-ip)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "WET Deck",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "bath amenities by Maison Verde",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

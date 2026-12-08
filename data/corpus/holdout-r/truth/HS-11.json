@@ -1,0 +1,139 @@
+{
+  "emailId": "HS-11",
+  "planted": [
+    {
+      "id": "HS-11-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "self-parking for up to 14 days",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-PSF: self-parking for up to 7 days. Nothing else in this sentence is listed as correct; the preheader states the package correctly."
+    },
+    {
+      "id": "HS-11-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "It also runs around the clock",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYA airport_shuttle: every 30 minutes, 4:30 am to midnight. Not 24 hours. No figure in the wording."
+    },
+    {
+      "id": "HS-11-m3",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "We're an eco-friendly hotel, through and through",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-GREEN: general environmental claims need specific substantiation. SRC-LEG-SUBST-CYA-LEED backs 'LEED Silver' wording only, not 'eco-friendly'. Environmental claim filed under the superlative error type (no environmental type exists)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "One night, a week of parking and the shuttle, all for $199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "five minutes from the terminal",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The indoor heated pool is open until 10",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the whirlpool is right next to it",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Market, open 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the free airport shuttle",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "it leaves every 30 minutes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "It runs through March 31",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "you can book through March 30",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "No destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "A $75 cleaning fee per stay applies",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Need to print a boarding pass? The business center never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The building is LEED Silver certified",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/shuttle",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/park-sleep-fly",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

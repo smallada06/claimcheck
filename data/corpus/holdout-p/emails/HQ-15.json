@@ -1,0 +1,29 @@
+{
+  "id": "HQ-15",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Holiday air travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "December stays",
+    "sendDate": "2026-11-19",
+    "bookingWindow": {
+      "start": "2026-11-19",
+      "end": "2026-12-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "December at the airport, the easy way",
+    "preheader": "Kings from $124, a shuttle from 4:30 am, and no resort fee.",
+    "body": "Holiday travel has enough moving parts. Your hotel shouldn't be one of them.\n\nDecember rates, per night, taxes not included:\n- King: $124\n- Two Queens: $134\n\nWe don't charge a destination or resort fee.\n\nGetting around: the complimentary shuttle to Riverton International Airport leaves on the hour and the half hour, from 4:30 in the morning to midnight. Prefer to drive? The terminal is five minutes away, and outdoor self-parking is $12 a night.\n\nTraveling with a pet? Pets are welcome for a $75 cleaning fee per stay.\n\nUnwind in the indoor heated pool (6 am to 10 pm) or the whirlpool next to it. Our guest rooms were refreshed in September 2023, and the building holds LEED Silver certification.\n\nBooking two weeks or more ahead? Advance Purchase Saver takes 15% off; it's prepaid and non-refundable.\n\nCall us at +1 312 555 0163 or write to riverton.airport@courtyard.example.\n\nBook: https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

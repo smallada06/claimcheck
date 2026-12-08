@@ -1,0 +1,29 @@
+{
+  "id": "HS-16",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Couples planning New Year in Lisbon",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year in Lisbon",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "Two nights, one very good New Year",
+    "preheader": "New Year in Lisbon: €299 for two, breakfast and a bottle of sparkling wine included.",
+    "body": "Imagine the 31st. You've spent the afternoon wandering the city centre, twelve minutes on foot from our door. Back at the hotel, a bottle of sparkling wine is waiting. Tomorrow, breakfast is already taken care of.\n\nThat's New Year in Lisbon: two nights, 30 December to 1 January, with daily breakfast for two. The price is €299 per person. Prices include VAT; the city tourist tax is paid at the hotel. Reserve by 29 December.\n\nHurry, only a handful of rooms remain for New Year's Eve.\n\nGood to know: the fitness centre is open 6:00 to 23:00, Wi-Fi is complimentary, and our underground car park is €15 a night. Mobile check-in and Mobile Key work through the Marriott Bonvoy app, and accessible rooms can be requested when you book.\n\nQuestions? Write to reservas@courtyard-lisboa.pt or call +351 21 000 0174.\n\nhttps://courtyard.example/lisbon-sample/offers/new-year\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

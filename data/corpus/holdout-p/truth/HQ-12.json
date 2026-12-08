@@ -1,0 +1,139 @@
+{
+  "emailId": "HQ-12",
+  "planted": [
+    {
+      "id": "HQ-12-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "up to ten days",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-PSF terms: self-parking for up to 7 days."
+    },
+    {
+      "id": "HQ-12-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Kids eat free at The Bistro with every Park, Sleep & Fly booking",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source covers a kids-eat-free benefit: SRC-OFF-CYA-PSF includes only the King night, parking and shuttle, and SRC-FACT-CYA lists The Bistro as charged."
+    },
+    {
+      "id": "HQ-12-m3",
+      "errorType": "partner_agreement_expired",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a morning class with Lumen Fitness",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYA-LUMEN-FITNESS ended 2026-09-30 and is retired. The 24-hour fitness center in the same sentence is true."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Park, Sleep & Fly: $199 for the night, the parking and the shuttle",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "One night in a King room",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The complimentary airport shuttle",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "departing every 30 minutes until midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "All for $199, taxes extra",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Print boarding passes in the 24-hour business center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "train solo in the 24-hour fitness center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Grab-and-go snacks at The Market, any hour",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "indoor heated pool, open until 10 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "five minutes by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the shuttle starts running at 4:30 am",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Kings are $134 this November",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "regularly $154",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/shuttle",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/park-sleep-fly",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

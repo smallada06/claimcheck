@@ -1,0 +1,29 @@
+{
+  "id": "HN-12",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members flying from Riverton",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Member savings and Holiday Double Points",
+    "sendDate": "2026-11-13",
+    "bookingWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Members save more at Courtyard Riverton Airport",
+    "preheader": "Book direct, take 10% off, and earn double points this month.",
+    "body": "Flying out of Riverton this month? King rooms are $134 a night and Two Queens rooms are $144, plus taxes, with no resort fee. Book direct while signed in to your Marriott Bonvoy account and you'll save another 10%.\n\nRegister for Holiday Double Points and earn 2X points on your stay.\n\nWe're a five-minute drive from the airport, and our free shuttle runs every 30 minutes from 4:30 am to midnight. Leaving the car? Outdoor parking is $12 a night. The indoor pool is open 6 am to 10 pm, and the business center prints boarding passes around the clock.\n\nBook your stay: https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HS-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton and regional leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "January at W Riverton",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2027-01-15"
+    },
+    "stayWindow": {
+      "start": "2027-01-04",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "January, uncancelled",
+    "preheader": "Wonderful King nights at $294 all in. Yes, really.",
+    "body": "Everyone else is doing dry January. We're doing loud January.\n\nThe deal is simple: a Wonderful King runs $294 a night all month, and that number already carries the $35 destination fee. Taxes come on top. Feeling grander? The Spectacular Suite is $634 a night all in.\n\nThursday through Saturday, DJs take the W Lounge from 9 pm, no cover for hotel guests. Earlier, Lounge Social Hour pours two house cocktails for the price of one, every day from 5 to 7.\n\nMornings, grab breakfast at The Bistro downstairs, then sweat it out in the 24-hour fitness studio or float in the heated rooftop pool, open all year. Best rooftop in Riverton, no contest.\n\nMarriott Bonvoy members who register for Winter Double Up earn double points on January stays.\n\nBath amenities by Maison Verde, Wi-Fi on us, and Whatever/Whenever for everything else.\n\nBook January: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

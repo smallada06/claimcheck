@@ -1,0 +1,30 @@
+{
+  "id": "HP-12",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Gold Elite and above, January",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "Advance Purchase Saver for elite members",
+    "sendDate": "2026-11-25",
+    "bookingWindow": {
+      "start": "2026-11-25",
+      "end": "2027-01-15"
+    },
+    "stayWindow": {
+      "start": "2027-01-04",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Gold Elite: January, planned ahead",
+    "preheader": "Book early, save 15%, and enjoy your elite perks.",
+    "body": "Gold Elite and up, January is looking good.\n\nPlan ahead and the Advance Purchase Saver takes 15% off. The catch: book at least a week ahead, and the rate is prepaid with no refunds. Details: https://courtyard.example/riverton-airport/offers/advance-purchase\n\nJanuary Kings start at $119 a night. Your status also covers breakfast at The Bistro, and as a Gold Elite member you can ask for a 2 pm late checkout, subject to availability. Expect an enhanced room at check-in when one is available, plus your 25% bonus on base points.\n\nRegister for Winter Double Up now and earn twice the points on stays from January 11.\n\nDriving electric? Six charging stations are on site, billed by usage. Wi-Fi is complimentary, and Mobile Key lets you go straight to your room.\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

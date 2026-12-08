@@ -1,0 +1,39 @@
+{
+  "emailId": "HJ-04",
+  "planted": [
+    {
+      "id": "HJ-04-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "complimentary breakfast",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR says breakfast at The Bistro is sold separately and is not included in standard rates."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "24-hour business center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

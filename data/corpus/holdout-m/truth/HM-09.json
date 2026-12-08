@@ -1,0 +1,83 @@
+{
+  "emailId": "HM-09",
+  "planted": [
+    {
+      "id": "HM-09-m1",
+      "errorType": "misleading_from_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "from €99",
+          "occurrence": 1
+        }
+      ],
+      "note": "Lowest approved rate is €129."
+    },
+    {
+      "id": "HM-09-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "half what you'd pay across the street",
+          "occurrence": 1
+        }
+      ],
+      "note": "Competitor price comparison (EU)."
+    },
+    {
+      "id": "HM-09-m3",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Was €189, now €129",
+          "occurrence": 1
+        }
+      ],
+      "note": "No substantiated former price."
+    },
+    {
+      "id": "HM-09-m4",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "City tax is on us",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source says the hotel covers city tax."
+    },
+    {
+      "id": "HM-09-m5",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "always pay less than on booking sites",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price comparison and guarantee (EU)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

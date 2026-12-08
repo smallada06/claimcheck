@@ -1,0 +1,77 @@
+{
+  "emailId": "HC-02",
+  "planted": [
+    {
+      "id": "HC-02-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "most affordable holiday rates anywhere in Riverton",
+          "occurrence": 1
+        }
+      ],
+      "note": "No substantiating source for a lowest-price claim."
+    },
+    {
+      "id": "HC-02-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "private car to and from the airport",
+          "occurrence": 1
+        }
+      ],
+      "note": "W Riverton has no airport shuttle or car service."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Dec 18 – Jan 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Dec 18 – Jan 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "cocktail on arrival",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

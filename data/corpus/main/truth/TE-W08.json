@@ -1,0 +1,71 @@
+{
+  "emailId": "TE-W08",
+  "planted": [
+    {
+      "id": "TE-W08-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$799 for two nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "Package price shown without total incl. 2 × $35 destination fee."
+    },
+    {
+      "id": "TE-W08-m2",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "December 29 – January 2",
+          "occurrence": 1
+        }
+      ],
+      "note": "Package stay window is Dec 30 – Jan 1."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "champagne",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "New Year's Eve Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "champagne",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "late checkout",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Book by December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "double points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

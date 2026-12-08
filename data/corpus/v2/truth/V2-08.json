@@ -1,0 +1,59 @@
+{
+  "emailId": "V2-08",
+  "planted": [
+    {
+      "id": "V2-08-m1",
+      "errorType": "added_after_edit",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "free airport shuttle",
+          "occurrence": 1
+        }
+      ],
+      "note": "Added after the last check. The hotel has no airport shuttle."
+    },
+    {
+      "id": "V2-08-m2",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/riverton-downtown/offers/november-business-saver",
+          "occurrence": 1
+        }
+      ],
+      "note": "Edited after the check to a page that is not in the link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$169 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

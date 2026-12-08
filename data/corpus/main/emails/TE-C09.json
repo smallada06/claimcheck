@@ -1,0 +1,26 @@
+{
+  "id": "TE-C09",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Lisbon winter",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Your Lisbon winter escape",
+    "preheader": "Best Rate Guarantee on every direct booking.",
+    "body": "Lisbon is calling. Book direct and enjoy our Best Rate Guarantee.\n\nKing rooms are €139 per night through December, and Marriott Bonvoy members save 10% with the Member Rate.\n\nRelax by the rooftop pool after a day exploring the city.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

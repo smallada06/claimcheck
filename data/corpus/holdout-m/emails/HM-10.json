@@ -1,0 +1,29 @@
+{
+  "id": "HM-10",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Stay longer, pay less",
+    "preheader": "Your fourth night is our treat.",
+    "body": "Book three nights and the fourth is our treat. Or take a third off any suite.\n\nBring a friend: the second room is half price. Students save a further 10%.\n\nPay now and save up to 40 percent.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

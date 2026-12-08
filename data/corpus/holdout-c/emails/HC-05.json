@@ -1,0 +1,26 @@
+{
+  "id": "HC-05",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Winter City Break",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Lisbon, out of season.",
+    "preheader": "Winter City Break: 15% off two nights or more.",
+    "body": "Winter City Break: 15% off when you stay two nights or more in Lisbon this winter.\n\nRooms from €129 per night.\n\nNo other hotel in Lisbon offers a lower nightly price.\n\nYour stay includes access to our steam room.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

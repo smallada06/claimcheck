@@ -1,0 +1,59 @@
+{
+  "emailId": "HE-02",
+  "planted": [
+    {
+      "id": "HE-02-m1",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "save 10%",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-MEMBER-RATE limits this perk to Marriott Bonvoy members; the all_guests audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    },
+    {
+      "id": "HE-02-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "1,000 bonus points",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-CYR-BONUS limits this perk to Marriott Bonvoy members; the all_guests audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "The Bistro",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro serves breakfast and evening dining",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "24-hour business center has printing",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

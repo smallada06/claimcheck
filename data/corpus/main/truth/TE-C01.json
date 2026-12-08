@@ -1,0 +1,61 @@
+{
+  "emailId": "TE-C01",
+  "planted": [
+    {
+      "id": "TE-C01-m1",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$149 a night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$149 per night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "December stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "December rates are still draft."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Save 15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "1,000 bonus points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

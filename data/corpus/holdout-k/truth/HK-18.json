@@ -1,0 +1,33 @@
+{
+  "emailId": "HK-18",
+  "planted": [
+    {
+      "id": "HK-18-m1",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Riverton Art Museum is a 5-minute walk away",
+          "occurrence": 1
+        }
+      ],
+      "note": "The W Riverton fact sheet (SRC-FACT-WRV) records no walking time to the Riverton Art Museum."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "newly renovated",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "steps from the Riverton Harbor waterfront",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

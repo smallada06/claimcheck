@@ -1,0 +1,65 @@
+{
+  "emailId": "HC-07",
+  "planted": [
+    {
+      "id": "HC-07-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "hot breakfast is on us",
+          "occurrence": 1
+        }
+      ],
+      "note": "Breakfast is for purchase; not included."
+    },
+    {
+      "id": "HC-07-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "dedicated concierge",
+          "occurrence": 1
+        }
+      ],
+      "note": "No concierge service in any source."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Extended Stay Saver",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "third night free",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Extended Stay Saver",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "third night free",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no hidden fees",
+      "claimType": "fee",
+      "occurrence": 1
+    }
+  ]
+}

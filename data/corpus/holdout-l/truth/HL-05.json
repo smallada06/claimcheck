@@ -1,0 +1,53 @@
+{
+  "emailId": "HL-05",
+  "planted": [
+    {
+      "id": "HL-05-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "December 31 stays are eligible",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-BLACKFRI blackouts run 2026-12-30 through 2027-01-01, including December 31."
+    },
+    {
+      "id": "HL-05-m2",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/black-friday?promo=early",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-WRV-BLACKFRI registers the base HTTPS offer URL. data/links.ts allows only utm_source, utm_medium, utm_campaign, utm_term, utm_content, and utm_id; promo is not allowed."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "30% off your stay",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "offer ends soon",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

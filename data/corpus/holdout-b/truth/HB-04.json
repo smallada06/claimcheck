@@ -1,0 +1,58 @@
+{
+  "emailId": "HB-04",
+  "planted": [
+    {
+      "id": "HB-04-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$309 per night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$344 with the nightly destination fee",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved rate is $289 ($324 all-in)."
+    },
+    {
+      "id": "HB-04-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "kids' club",
+          "occurrence": 1
+        }
+      ],
+      "note": "No kids club."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Lounge Social Hour",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "buy-one-get-one",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "spa",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

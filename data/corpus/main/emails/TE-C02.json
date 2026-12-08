@@ -1,0 +1,26 @@
+{
+  "id": "TE-C02",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Fall savings",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Fall savings at Courtyard Riverton Downtown",
+    "preheader": "Fall Into Savings: 25% off weeknight stays.",
+    "body": "There's still time to Fall Into Savings: take 25% off when you stay with us this November.\n\nOur front desk team works like your personal W Insider — tell us what you need and we'll make it happen.\n\nEvery room has free Wi-Fi and a work desk, and The Bistro serves breakfast every morning.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "emailId": "TE-C12",
+  "planted": [
+    {
+      "id": "TE-C12-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "#1 hotel for business travelers",
+          "occurrence": 1
+        }
+      ],
+      "note": "No substantiation for a #1 claim."
+    },
+    {
+      "id": "TE-C12-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$25 dining credit",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source offers a dining credit."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Meeting rooms",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "meeting rooms",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "emailId": "TE-C02",
+  "planted": [
+    {
+      "id": "TE-C02-m1",
+      "errorType": "retired_source",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "Fall Into Savings",
+          "occurrence": 1
+        },
+        {
+          "part": "preheader",
+          "text": "25% off",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "Fall Into Savings",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "25% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fall Into Savings was retired on Oct 5."
+    },
+    {
+      "id": "TE-C02-m2",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "W Insider",
+          "occurrence": 1
+        }
+      ],
+      "note": "'W Insider' is W vocabulary."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

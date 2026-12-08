@@ -1,0 +1,26 @@
+{
+  "id": "HV-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-12",
+    "bookingWindow": {
+      "start": "2026-11-12",
+      "end": "2026-12-18"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Holiday weekends, on repeat",
+    "preheader": "Take 20% off two-night holiday weekends.",
+    "body": "December is for staying up late.\n\nThe Holiday Weekend Takeover knocks 20% off two-night stays between December 18 and January 3, with a welcome cocktail waiting at check-in.\n\nTitanium Elite guests: breakfast is included every day of your stay.\n\nAll the details live at www.w-hotels.example/riverton/offers/holiday-weekend-takeover?utm_source=email — and for the after-party map, head to rivertonnightlife.com/w-holiday\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

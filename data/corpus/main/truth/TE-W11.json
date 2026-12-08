@@ -1,0 +1,50 @@
+{
+  "emailId": "TE-W11",
+  "planted": [
+    {
+      "id": "TE-W11-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$599 per night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$634 per night total",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved suite rate is $649."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "spa",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "W Lounge",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Late checkout",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

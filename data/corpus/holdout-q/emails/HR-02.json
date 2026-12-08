@@ -1,0 +1,29 @@
+{
+  "id": "HR-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "New Year's Eve Rooftop Package",
+    "sendDate": "2026-12-01",
+    "bookingWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-29"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "Two nights, one countdown",
+    "preheader": "Check in December 30. Leave 2026 behind in style.",
+    "body": "Here's how the last night of the year goes.\n\nYou check in on the 30th. Champagne is part of the deal, and so is breakfast in bed both mornings. The New Year's Eve Rooftop Package covers two nights for two at $799, and the slow part comes last: checkout waits until 2 pm on New Year's Day.\n\nSuites facing the harbor are going fast, and only a few remain.\n\nBefore midnight, warm up in the heated rooftop pool, then head down to the W Lounge, where the DJ goes on at nine. Bath amenities by Maison Verde wait upstairs, free Wi-Fi follows you from the room to the roof, and in-room dining runs 24 hours. The gym never closes, if that's your resolution, and the full-service spa books treatments separately.\n\nDriving? There's no self-parking, so it's valet at $55 a night. Bringing the dog? Pets are welcome for a one-time $150 fee.\n\nBook by December 29: https://w-hotels.example/riverton/offers/nye\nOr call us at (312) 555-0141.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

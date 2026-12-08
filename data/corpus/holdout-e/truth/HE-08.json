@@ -1,0 +1,42 @@
+{
+  "emailId": "HE-08",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool is open year-round",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "24-hour fitness studio",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "room upgrade",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "save 10%",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

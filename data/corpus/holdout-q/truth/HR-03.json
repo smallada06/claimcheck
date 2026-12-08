@@ -1,0 +1,153 @@
+{
+  "emailId": "HR-03",
+  "planted": [
+    {
+      "id": "HR-03-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Saturdays and Sundays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-WINTERWET terms: Saturday heated-pool sessions only; there are no Sunday sessions."
+    },
+    {
+      "id": "HR-03-m2",
+      "errorType": "partner_not_yet_valid",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Pop-up shopping by Atelier Sol takes over the lobby all December",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-WRV-ATELIER-SOL is a draft agreement (pending execution) with a publish window starting 2026-12-01, after the 2026-11-16 send date."
+    },
+    {
+      "id": "HR-03-m3",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Summer WET Deck Series rate is still bookable at 15% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-SUMMER: booking window ended 2026-09-15 and stay window 2026-09-30; all windows have ended."
+    },
+    {
+      "id": "HR-03-m4",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "making us the greenest hotel on the harbor",
+          "occurrence": 1
+        }
+      ],
+      "note": "US environmental superlative/comparison. SRC-LEG-SUBST-WRV-RENEW backs the 100% renewable electricity wording only; SRC-LEG-US-GREEN and SRC-LEG-US-SUBST require substantiation for 'greenest'."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter WET Deck Sessions run through December 19",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "live DJ sets",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the DJ residency by Studio Noir",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "a welcome cocktail, one per hotel guest",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "two-for-one house cocktails, 5 to 7 pm daily, at Lounge Social Hour",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The hotel runs on 100% renewable electricity",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "The waterfront is a one-minute walk from the lobby",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Thursday to Saturday, the W Lounge DJ starts at 9 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "no cover for guests",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the 24-hour fitness studio",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a full-service spa with treatments booked separately",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book the sessions by December 18",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/winter-wet-deck-sessions",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

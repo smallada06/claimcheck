@@ -1,0 +1,139 @@
+{
+  "emailId": "HQ-16",
+  "planted": [
+    {
+      "id": "HQ-16-m1",
+      "errorType": "false_tax_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "there's no city tax to settle on arrival",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL pricing: VAT included; the city tourist tax is paid at the hotel. 'Prices include VAT' in the same sentence is true."
+    },
+    {
+      "id": "HQ-16-m2",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "5-minute walk to the heart of the city",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYL location: Lisbon city center is a 12-minute walk. The 20-minute airport drive in the same sentence is true."
+    },
+    {
+      "id": "HQ-16-m3",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Guests rate us 4.7 out of 5",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-EU-UCPD: review and rating claims in EU markets require Legal review; no substantiation is on file."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15% off when you stay two nights or longer",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break takes 15% off any stay of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "through to the end of February",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book by 15 Feb",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Kings are €129 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Superior Twins €145 through December",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Prices include VAT",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "We don't add a resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Lisbon Airport is about 20 minutes away by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "fitness room (open 06:00 to 23:00)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Underground parking is available at €15 per night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi costs nothing anywhere in the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

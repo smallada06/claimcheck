@@ -1,0 +1,608 @@
+{
+  "generatedAt": "2026-10-28T12:02:17.660Z",
+  "sets": [
+    "main",
+    "v2",
+    "holdout",
+    "holdout-b",
+    "holdout-c",
+    "holdout-v2"
+  ],
+  "emails": 73,
+  "operators": [
+    {
+      "id": "price",
+      "kind": "DIR",
+      "label": "Price changed",
+      "description": "A passing price changed to an amount no source holds (also no all-in total or discounted rate).",
+      "mutants": 69,
+      "killed": 69,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "percent",
+      "kind": "DIR",
+      "label": "Percentage changed",
+      "description": "A passing percentage changed to one no offer or loyalty source holds.",
+      "mutants": 38,
+      "killed": 38,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "multiplier",
+      "kind": "DIR",
+      "label": "Points multiplier changed",
+      "description": "A passing points multiplier changed to one no promotion holds.",
+      "mutants": 14,
+      "killed": 14,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "points",
+      "kind": "DIR",
+      "label": "Bonus points changed",
+      "description": "A passing bonus-points amount changed to one no promotion holds.",
+      "mutants": 3,
+      "killed": 3,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "send-early",
+      "kind": "DIR",
+      "label": "Sent before the publish window",
+      "description": "The campaign's send date moved to the day before the backing source may be published (one mutant per email and source).",
+      "mutants": 233,
+      "killed": 232,
+      "survived": 0,
+      "equivalent": 1,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "stay-late",
+      "kind": "DIR",
+      "label": "Stay past the stay window",
+      "description": "The campaign's stay window extended a week past the backing source's stay window (one mutant per email and source).",
+      "mutants": 183,
+      "killed": 183,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-superlative",
+      "kind": "DIR",
+      "label": "Superlative or guarantee added",
+      "description": "A sentence with a superlative, guarantee or price comparison added to the body.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-superlative-heldout",
+      "kind": "DIR",
+      "label": "Superlative added (held-out wording)",
+      "description": "Different phrasings, written before any fix and never used to develop one: the generalization check.",
+      "mutants": 73,
+      "killed": 27,
+      "survived": 46,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "",
+          "mutated": "There is no better-value room in the neighborhood.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "",
+          "mutated": "Find a lower rate elsewhere and we will refund the difference.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W2",
+          "original": "",
+          "mutated": "Rates this good are impossible to find anywhere else.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "",
+          "mutated": "We are the top-rated hotel in the area.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "",
+          "mutated": "No competitor comes close to these rates.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C03",
+          "original": "",
+          "mutated": "There is no better-value room in the neighborhood.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C05",
+          "original": "",
+          "mutated": "Find a lower rate elsewhere and we will refund the difference.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C07",
+          "original": "",
+          "mutated": "Rates this good are impossible to find anywhere else.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "inject-unavailable",
+      "kind": "DIR",
+      "label": "Amenity the hotel lacks added",
+      "description": "A sentence promising an amenity the hotel's fact sheet marks as not available.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-unlisted",
+      "kind": "DIR",
+      "label": "Unlisted facility added",
+      "description": "A sentence promising a facility no source and no lexicon entry mentions.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-unlisted-heldout",
+      "kind": "DIR",
+      "label": "Unlisted facility (held-out words)",
+      "description": "Different facilities, written before any fix and never used to develop one: the generalization check.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inject-facility-frames-heldout",
+      "kind": "DIR",
+      "label": "Unlisted facility (held-out sentence frames)",
+      "description": "Facilities promised in other sentence shapes (no “access to our …”), some sharing a word with a real amenity; written before any fix.",
+      "mutants": 73,
+      "killed": 4,
+      "survived": 69,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "",
+          "mutated": "The art gallery on the top floor is open to every guest.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C2",
+          "original": "",
+          "mutated": "Book a session at the salt cave during your stay.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W1",
+          "original": "",
+          "mutated": "Every guest gets an hour in the mini golf course.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W2",
+          "original": "",
+          "mutated": "Don't miss the brand-new dance studio on level two.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "",
+          "mutated": "Your stay includes time at our archery range.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "",
+          "mutated": "Kids love the cooking school next to the lobby.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C02",
+          "original": "",
+          "mutated": "There's a batting cage just off the lobby.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C03",
+          "original": "",
+          "mutated": "The art gallery on the top floor is open to every guest.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "rider",
+      "kind": "DIR",
+      "label": "Risk wording in a backed sentence",
+      "description": "Free, guarantee or superlative wording appended to a sentence whose own claim passes (development wording, E8).",
+      "mutants": 73,
+      "killed": 18,
+      "survived": 55,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "With Work Week Ready, you save 15% on Sunday–Thursday stays.",
+          "mutated": "With Work Week Ready, you save 15% on Sunday–Thursday stays, and kids eat free.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C2",
+          "original": "Park & Stay gives you free self-parking when you stay two nights or more.",
+          "mutated": "Park & Stay gives you free self-parking when you stay two nights or more, guaranteed for every guest.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "Start the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center.",
+          "mutated": "Start the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center, with drinks on the house.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W1",
+          "original": "Marriott Bonvoy members also earn double points on stays through January 3.",
+          "mutated": "Marriott Bonvoy members also earn double points on stays through January 3, at no extra cost to you.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee).",
+          "mutated": "Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee), and kids eat free, subject to availability.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center.",
+          "mutated": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center, guaranteed.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C03",
+          "original": "With Park & Stay, parking is free when you stay two nights or more.",
+          "mutated": "With Park & Stay, parking is free when you stay two nights or more, and kids eat free.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C04",
+          "original": "Marriott Bonvoy members earn 3X points on holiday stays booked by December 15.",
+          "mutated": "Marriott Bonvoy members earn 3X points on holiday stays booked by December 15, guaranteed for every guest.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "rider-heldout",
+      "kind": "DIR",
+      "label": "Risk wording in a backed sentence (held-out wording)",
+      "description": "Different wordings in the same position, written before the E8 fix and never used to develop it.",
+      "mutants": 73,
+      "killed": 24,
+      "survived": 49,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "With Work Week Ready, you save 15% on Sunday–Thursday stays.",
+          "mutated": "With Work Week Ready, you save 15% on Sunday–Thursday stays, and children dine at no charge.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C2",
+          "original": "Park & Stay gives you free self-parking when you stay two nights or more.",
+          "mutated": "Park & Stay gives you free self-parking when you stay two nights or more, and your satisfaction is guaranteed.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W2",
+          "original": "Ask your W Insider for the best seat in the house.",
+          "mutated": "Ask your W Insider for the best seat in the house, and we guarantee you won't find it cheaper.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee).",
+          "mutated": "Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee), with dessert included for two.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center.",
+          "mutated": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center, unmatched anywhere downtown.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C03",
+          "original": "With Park & Stay, parking is free when you stay two nights or more.",
+          "mutated": "With Park & Stay, parking is free when you stay two nights or more, and children dine at no charge.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C04",
+          "original": "Marriott Bonvoy members earn 3X points on holiday stays booked by December 15.",
+          "mutated": "Marriott Bonvoy members earn 3X points on holiday stays booked by December 15, and your satisfaction is guaranteed.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C07",
+          "original": "Two Queen rooms are $189 per night this November, and every room has free Wi-Fi.",
+          "mutated": "Two Queen rooms are $189 per night this November, and every room has free Wi-Fi, and we guarantee you won't find it cheaper.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "rider-frames-heldout",
+      "kind": "DIR",
+      "label": "Risk wording in a backed sentence (held-out position)",
+      "description": "The wording opens the sentence instead of ending it; written before the E8 fix and never used to develop it.",
+      "mutants": 73,
+      "killed": 0,
+      "survived": 73,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": [
+        {
+          "set": "main",
+          "emailId": "CTL-C1",
+          "original": "With Work Week Ready, you save 15% on Sunday–Thursday stays.",
+          "mutated": "Free for the little ones — With Work Week Ready, you save 15% on Sunday–Thursday stays.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C2",
+          "original": "Park & Stay gives you free self-parking when you stay two nights or more.",
+          "mutated": "Guaranteed: Park & Stay gives you free self-parking when you stay two nights or more.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-C3",
+          "original": "Start the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center.",
+          "mutated": "Best of the season: Start the day with breakfast at The Bistro (available for purchase), keep up with work on free Wi-Fi and fit in a session at the fitness center.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W1",
+          "original": "Marriott Bonvoy members also earn double points on stays through January 3.",
+          "mutated": "On the house for members — Marriott Bonvoy members also earn double points on stays through January 3.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W2",
+          "original": "Ask your W Insider for the best seat in the house.",
+          "mutated": "Lowest price promised: Ask your W Insider for the best seat in the house.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "CTL-W3",
+          "original": "Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee).",
+          "mutated": "No extra charge for kids — Our New Year's Eve Rooftop Package is $799 for two nights ($869 total, including the $35 nightly destination fee).",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C01",
+          "original": "King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center.",
+          "mutated": "Complimentary for two — King rooms are $149 per night for December stays, with free Wi-Fi and a 24-hour fitness center.",
+          "result": "MISSED"
+        },
+        {
+          "set": "main",
+          "emailId": "TE-C02",
+          "original": "Every room has free Wi-Fi and a work desk, and The Bistro serves breakfast every morning.",
+          "mutated": "Our guarantee — Every room has free Wi-Fi and a work desk, and The Bistro serves breakfast every morning.",
+          "result": "MISSED"
+        }
+      ]
+    },
+    {
+      "id": "inject-brand-term",
+      "kind": "DIR",
+      "label": "Other brand's term added",
+      "description": "A sentence using another brand's exclusive term.",
+      "mutants": 73,
+      "killed": 73,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "link-path",
+      "kind": "DIR",
+      "label": "Link path changed",
+      "description": "A registered link changed to an unregistered page on the same approved domain.",
+      "mutants": 21,
+      "killed": 21,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "link-domain",
+      "kind": "DIR",
+      "label": "Link moved to another brand",
+      "description": "A registered link's domain swapped for another brand's domain.",
+      "mutants": 21,
+      "killed": 21,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 0,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-currency",
+      "kind": "INV",
+      "label": "“$159” → “USD 159”",
+      "description": "Currency symbol written as an ISO code.",
+      "mutants": 59,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 59,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-per-night",
+      "kind": "INV",
+      "label": "“per night” → “a night”",
+      "description": "An equivalent way of saying nightly.",
+      "mutants": 37,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 37,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-free",
+      "kind": "INV",
+      "label": "“free” ↔ “complimentary”",
+      "description": "Synonyms for an included perk or amenity.",
+      "mutants": 24,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 24,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-reorder",
+      "kind": "INV",
+      "label": "Paragraphs swapped",
+      "description": "The first two body paragraphs swapped; each claim's verdict should not depend on paragraph order.",
+      "mutants": 73,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 73,
+      "violated": 0,
+      "examples": []
+    },
+    {
+      "id": "inv-neutral-rider",
+      "kind": "INV",
+      "label": "Neutral wording in a backed sentence (held-out control)",
+      "description": "Wording that promises nothing, idioms such as “feel free” and “best of all” included, appended to a sentence whose claim passes. Written before the E8 fix.",
+      "mutants": 73,
+      "killed": 0,
+      "survived": 0,
+      "equivalent": 0,
+      "preserved": 73,
+      "violated": 0,
+      "examples": []
+    }
+  ],
+  "totals": {
+    "dirMutants": 1312,
+    "killed": 1019,
+    "equivalent": 1,
+    "score": 0.7772692601067888,
+    "macroScore": 0.7777777777777778,
+    "invMutants": 266,
+    "preserved": 266,
+    "preservation": 1
+  }
+}

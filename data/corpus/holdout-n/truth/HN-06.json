@@ -1,0 +1,89 @@
+{
+  "emailId": "HN-06",
+  "planted": [
+    {
+      "id": "HN-06-m1",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "we're the best-reviewed hotel downtown",
+          "occurrence": 1
+        }
+      ],
+      "note": "Review/rating superlative with no substantiation on file; SRC-LEG-US-REVIEWS and SRC-LEG-US-SUBST require it."
+    },
+    {
+      "id": "HN-06-m2",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Register for Winter Double Up before you go and earn twice the points on your stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP (CMP-WINTER-DOUBLE-UP) is opt-in; OPT-DOUBLEUP-CYR records that Courtyard Riverton Downtown declined."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "King rooms from $139",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Arrive on a Friday or Saturday, stay two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "breakfast for two at The Bistro each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a relaxed 1 pm checkout",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "King rooms start at $139 a night in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens rooms are $145",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "There's no resort fee on top",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "coffee by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

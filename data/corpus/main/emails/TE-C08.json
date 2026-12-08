@@ -1,0 +1,26 @@
+{
+  "id": "TE-C08",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Leisure travelers, EU",
+    "offerIntent": "Winter City Break (EU)",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Lisbon this winter — at the best price",
+    "preheader": "Book direct: lowest price guaranteed.",
+    "body": "Discover Lisbon this December with a Winter City Break: save 15% on stays of two nights or more.\n\nKing rooms are €129 per night, and when you book with us, it's the lowest price guaranteed — cheaper than any booking site.\n\nFree Wi-Fi, a fitness center and breakfast at The Bistro make every stay easy.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

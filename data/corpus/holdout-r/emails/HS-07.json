@@ -1,0 +1,29 @@
+{
+  "id": "HS-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Work Week Ready",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-22",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Your Riverton work week, sorted",
+    "preheader": "15% off Sunday through Thursday nights, through December 20.",
+    "body": "Heading to Riverton for work? Here's the short version.\n\nWork Week Ready takes 15% off any night of the week. Book by December 15 for stays through December 20.\n\nMarriott Bonvoy members also collect 1,000 bonus points per qualifying stay. Not a member yet? Join here: https://bonvoy.example/join\n\nThe convention center is a two-minute walk. Driving instead? Three minutes. Riverton International is about 20 minutes by car.\n\nNeed a room to present in? We have three meeting rooms for groups of up to 60. The business center is open 24 hours with printing, Wi-Fi is complimentary everywhere, and the fitness center never closes. Our Whatever/Whenever team can line up anything else.\n\nBreakfast at The Bistro is available for purchase each morning, with coffee by Riverton Roasters. Parking in our garage is $18 a night, and four EV chargers are on site.\n\nBook: https://courtyard.example/riverton-downtown/offers/work-week-ready\nPlan a meeting: https://www.riverton-meetings.com/courtyard\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

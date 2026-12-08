@@ -1,0 +1,29 @@
+{
+  "id": "HM-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Nobody does November like we do",
+    "preheader": "The only rooftop pool in Riverton.",
+    "body": "You won't find a better weekend rate anywhere in the city. If you do, we'll match it and take another tenth off.\n\nRiverton's favorite hotel is also its most photographed. Our bartenders pour the top-ranked cocktails in the state.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

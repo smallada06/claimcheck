@@ -1,0 +1,74 @@
+{
+  "emailId": "TE-W12",
+  "planted": [
+    {
+      "id": "TE-W12-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "no resort fees",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "no resort fees",
+          "occurrence": 1
+        }
+      ],
+      "note": "W Riverton charges a mandatory $35/night destination fee."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 to January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Lounge Social Hour",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "two-for-one",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "double points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Book by December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

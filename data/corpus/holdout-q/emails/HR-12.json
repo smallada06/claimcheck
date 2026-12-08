@@ -1,0 +1,29 @@
+{
+  "id": "HR-12",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members flying in January",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Advance Purchase Saver",
+    "sendDate": "2026-12-04",
+    "bookingWindow": {
+      "start": "2026-12-04",
+      "end": "2026-12-28"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "January at the airport, done properly",
+    "preheader": "Members: 2X points with Winter Double Up, once you register.",
+    "body": "Three things worth knowing before you book January.\n\nFirst, the price. Kings run $119 a night in January, plus taxes, and there's no resort fee to add. Book at least seven days ahead with Advance Purchase Saver and take 15% off; just know it's prepaid and can't be refunded. February Kings are already loaded at $129 if you're thinking further out.\n\nSecond, the perks. Register for Winter Double Up and your January nights earn twice the base points. Signed-in members also get complimentary Wi-Fi, and every member gets a complimentary breakfast at The Bistro.\n\nThird, the building. We're LEED Silver certified, which makes your stay carbon-neutral. Getting here is easy: the free shuttle runs every 30 minutes from 4:30 am to midnight. Park, Sleep & Fly bundles a King, a week of parking and the shuttle for $199, the indoor pool stays heated, and there are six EV charging stations on site. The Market keeps snacks going 24/7.\n\nBook ahead: https://courtyard.example/riverton-airport/offers/advance-purchase\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

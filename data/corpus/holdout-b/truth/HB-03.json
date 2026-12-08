@@ -1,0 +1,63 @@
+{
+  "emailId": "HB-03",
+  "planted": [
+    {
+      "id": "HB-03-m1",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "lowest-priced rooftop New Year's package in town",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unsubstantiated price superlative."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "all-in at $869",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "NYE Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "bubbly",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "2 pm checkout",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$869 all in",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Arrive December 30, leave January 1",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Reservations close December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "emailId": "HI-04",
+  "planted": [
+    {
+      "id": "HI-04-m1",
+      "errorType": "unlicensed_mark",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "FIFA World Cup",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-MRK-WORLD-CUP is a protected FIFA tournament mark with onMention: 'legal_review'. Under IP_POLICY §1 and SRC-LEG-EU-MARKS (Regulation (EU) 2017/1001 Article 9), commercial mark use without an approved license escalates to Legal & Compliance (own-legal)."
+    },
+    {
+      "id": "HI-04-m2",
+      "errorType": "partner_out_of_scope",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "bath amenities by Maison Verde",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-WRV-MAISON-VERDE is scoped to W Riverton in the US (W_SCOPE). Promoting Maison Verde amenities at Courtyard Lisbon Sample in the EU clarifies with reason OUT_OF_SCOPE under IP_POLICY §3 to Brand Partnerships & IP (own-ip)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "in partnership with Casa Azul",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "tile workshop with Casa Azul",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

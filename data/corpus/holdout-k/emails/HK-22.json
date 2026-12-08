@@ -1,0 +1,29 @@
+{
+  "id": "HK-22",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business and leisure travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Work smarter in Riverton",
+    "preheader": "Courtyard Riverton Downtown this November.",
+    "body": "Work Week Ready: save 15% on Sunday–Thursday night stays this November. That's $23.85 off a $159 King room per night.\n\nNo resort fee, and Wi-Fi is complimentary.\n\nWe're a 7-minute walk from the Riverton Convention Center. Questions? Email riverton.downtown@courtyard.example.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

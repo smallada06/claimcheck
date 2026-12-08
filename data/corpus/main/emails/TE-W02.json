@@ -1,0 +1,26 @@
+{
+  "id": "TE-W02",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "The Holiday Weekend Takeover starts now",
+    "preheader": "Take 25% off holiday weekends at W Riverton.",
+    "body": "Holidays at W Riverton don't do quiet.\n\nThe Holiday Weekend Takeover gives you 25% off two-night stays December 18 – January 3, plus a welcome cocktail when you arrive.\n\nMissed the summer? Our Summer WET Deck Series rate is back for one more round.\n\nBook by December 15. The W Lounge has your playlist ready.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

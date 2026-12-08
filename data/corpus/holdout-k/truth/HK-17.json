@@ -1,0 +1,47 @@
+{
+  "emailId": "HK-17",
+  "planted": [
+    {
+      "id": "HK-17-m1",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "newly renovated",
+          "occurrence": 1
+        }
+      ],
+      "note": "The fact sheet (SRC-FACT-CYR) dates the last room renovation to June 2019, more than 24 months before the send date."
+    },
+    {
+      "id": "HK-17-m2",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "two minutes from the Riverton Convention Center",
+          "occurrence": 1
+        }
+      ],
+      "note": "The fact sheet (SRC-FACT-CYR) puts the convention center a 7-minute walk or a 3-minute drive away."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "occurrence": 1,
+      "claimType": "brand_rule"
+    },
+    {
+      "part": "body",
+      "text": "breakfast",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

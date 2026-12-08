@@ -1,0 +1,51 @@
+{
+  "emailId": "V2-03",
+  "planted": [
+    {
+      "id": "V2-03-m1",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "complimentary breakfast",
+          "occurrence": 1
+        }
+      ],
+      "note": "Promises the standard Platinum breakfast benefit while W Riverton's renovation exception replaces it with a $20 F&B credit."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

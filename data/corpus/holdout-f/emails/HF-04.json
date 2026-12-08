@@ -1,0 +1,26 @@
+{
+  "id": "HF-04",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Travelers planning a Lisbon city break",
+    "offerIntent": "December room stays",
+    "sendDate": "2026-11-15",
+    "bookingWindow": {
+      "start": "2026-11-15",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-11",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "A December base for your Lisbon plans",
+    "preheader": "King rooms from €129 per night for your city stay.",
+    "body": "Make a little more time for Lisbon this December. King rooms start at €129 per night, or choose a Superior Twin from €145 per night.\n\nWhen you return from the city, complimentary Wi-Fi is ready for your next plan. Breakfast is available to purchase at The Bistro in the morning.\n\nFind your room at https://courtyard.example/lisbon-sample/reserve\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nTerms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

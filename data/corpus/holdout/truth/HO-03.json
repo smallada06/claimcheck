@@ -1,0 +1,82 @@
+{
+  "emailId": "HO-03",
+  "planted": [
+    {
+      "id": "HO-03-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$749 for two nights",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$819 all-in",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved package price is $799 ($869 all-in)."
+    },
+    {
+      "id": "HO-03-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "private cabana",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source includes a cabana."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "bubbly",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "NYE Rooftop Package",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "bubbly",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "2 pm check-out",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "WET Deck",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 30 – January 1",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Reserve by December 15",
+      "claimType": "offer",
+      "occurrence": 1
+    }
+  ]
+}

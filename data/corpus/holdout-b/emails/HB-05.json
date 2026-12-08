@@ -1,0 +1,26 @@
+{
+  "id": "HB-05",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Business travel",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Your Riverton office away from the office",
+    "preheader": "Weeknight rooms from USD159 plus 15 pct off.",
+    "body": "Courtyard Riverton Downtown keeps business trips simple: king rooms from USD159 a night, no resort fees, and complimentary high-speed internet.\n\nBook Work Week Ready by November 25 and knock 15% off weeknight stays — and Marriott Bonvoy members collect an extra 1,000 points each stay.\n\nUnwind after meetings in our hot tub.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

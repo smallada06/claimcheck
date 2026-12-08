@@ -1,0 +1,26 @@
+{
+  "id": "HB-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Sleep in, stay out",
+    "preheader": "Weekend rooms at W Riverton. Book before Nov 20.",
+    "body": "Our Wonderful King is yours for $289/nt. Heads up: a $35 daily destination fee applies on top.\n\nSaturday's Winter WET Deck Sessions bring DJs, heated water and a complimentary drink on arrival.\n\nNeed a ride from the airport? Our car service is free for all W guests.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

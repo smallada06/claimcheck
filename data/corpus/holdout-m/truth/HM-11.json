@@ -1,0 +1,69 @@
+{
+  "emailId": "HM-11",
+  "planted": [
+    {
+      "id": "HM-11-m1",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "PARTIAL_COVERAGE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "any night through the end of February",
+          "occurrence": 1
+        }
+      ],
+      "note": "$159 is valid for November stays only."
+    },
+    {
+      "id": "HM-11-m2",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "PARTIAL_COVERAGE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "good until Valentine's Day",
+          "occurrence": 1
+        }
+      ],
+      "note": "$159 is valid for November stays only."
+    },
+    {
+      "id": "HM-11-m3",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "there's no deadline",
+          "occurrence": 1
+        }
+      ],
+      "note": "The rate's booking window ends November 29."
+    },
+    {
+      "id": "HM-11-m4",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "weekends included",
+          "occurrence": 1
+        }
+      ],
+      "note": "Work Week Ready applies to weekday stays."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

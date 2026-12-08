@@ -1,0 +1,91 @@
+{
+  "emailId": "HN-03",
+  "planted": [
+    {
+      "id": "HN-03-m1",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Weekend stays earn triple points on top of that",
+          "occurrence": 1
+        }
+      ],
+      "note": "Only backing is SRC-LOY-W-3X-DRAFT (W Weekend Triple Points), status draft, publish window from 2027-01-05; it is neither approved nor publishable on the 2026-12-02 send date."
+    },
+    {
+      "id": "HN-03-m2",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Breakfast is on us every morning",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-PLAT-BREAKFAST is replaced at W Riverton by SRC-EXC-WRV-PLAT-BREAKFAST (a $20 F&B credit per night) for stays 2026-11-01 to 2027-01-31, which covers this January stay window."
+    },
+    {
+      "id": "HN-03-m3",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "fresh off a 2025 makeover",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV renovation: all guest rooms and suites completed 2026-04-15, not in 2025."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "A Wonderful King runs $294 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "the $259 room plus the $35 destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Book direct and take another 10% off",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Register for Winter Double Up and every night earns double points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "The rooftop pool stays heated all winter",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a one-time $150 pet fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/pets",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

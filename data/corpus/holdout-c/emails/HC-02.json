@@ -1,0 +1,26 @@
+{
+  "id": "HC-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Holiday mode: on.",
+    "preheader": "Holiday Weekend Takeover — 20% off, Dec 18 – Jan 3.",
+    "body": "The Holiday Weekend Takeover is back: 20% off two-night stays from Dec 18 – Jan 3.\n\nEvery booking also comes with a cocktail on arrival.\n\nExpect the most affordable holiday rates anywhere in Riverton.\n\nA private car to and from the airport is included for all guests.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

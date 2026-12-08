@@ -1,0 +1,53 @@
+{
+  "emailId": "HK-06",
+  "planted": [
+    {
+      "id": "HK-06-m1",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Was $399",
+          "occurrence": 1
+        }
+      ],
+      "note": "Nothing shows W Riverton charged $399 for this room; a former price must be a genuine recent price (16 CFR § 233.1) and needs a substantiation record."
+    },
+    {
+      "id": "HK-06-m2",
+      "errorType": "unsupported_savings",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$110 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved deal saves $110 a night; the Member Rate saves 10% ($28.90 on a $289 Wonderful King)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$289 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$324 per night total",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    }
+  ]
+}

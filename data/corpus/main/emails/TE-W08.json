@@ -1,0 +1,26 @@
+{
+  "id": "TE-W08",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "New Year's Eve package",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  },
+  "email": {
+    "subject": "New Year's Eve, from the roof",
+    "preheader": "Two nights, champagne and the best view of midnight.",
+    "body": "Count down from the roof. The New Year's Eve Rooftop Package is $799 for two nights and includes champagne and late checkout.\n\nValid for stays December 29 – January 2. Book by December 15.\n\nMembers earn double points on the stay, too.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

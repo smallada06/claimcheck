@@ -1,0 +1,29 @@
+{
+  "id": "HK-23",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "City-break travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Lisbon this winter",
+    "preheader": "A city break at Courtyard Lisbon Sample.",
+    "body": "Winter City Break: save 15% on stays of two nights or more. King rooms from €129 per night.\n\nPrices exclude the Lisbon city tourist tax.\n\nQuestions? Call +351 21 000 0174.\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

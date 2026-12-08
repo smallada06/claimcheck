@@ -1,0 +1,83 @@
+{
+  "emailId": "HM-02",
+  "planted": [
+    {
+      "id": "HM-02-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a few laps",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no pool on property."
+    },
+    {
+      "id": "HM-02-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "park your car at the door",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no valet service."
+    },
+    {
+      "id": "HM-02-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "order dinner straight to your room",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no room service."
+    },
+    {
+      "id": "HM-02-m4",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "book a massage downstairs",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: no spa on property."
+    },
+    {
+      "id": "HM-02-m5",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Four-legged guests are always welcome",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fact sheet: pets are not permitted."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

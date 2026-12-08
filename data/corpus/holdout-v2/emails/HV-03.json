@@ -1,0 +1,31 @@
+{
+  "id": "HV-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-23",
+    "bookingWindow": {
+      "start": "2026-10-23",
+      "end": "2026-11-18"
+    },
+    "stayWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-21"
+    }
+  },
+  "email": {
+    "subject": "This weekend, upgraded",
+    "preheader": "Spa, rooftop, repeat.",
+    "body": "Make the weekend count.\n\nWonderful King rooms are $289 per night — $324 per night total with the $35 nightly destination fee.\n\nUnwind at the spa — your stay includes a complimentary spa treatment — then catch the sunset from the rooftop pool.\n\nPlan your stay: https://w-hotels.example/riverton/spa\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  },
+  "previousEmail": {
+    "subject": "This weekend, upgraded",
+    "preheader": "Spa, rooftop, repeat.",
+    "body": "Make the weekend count.\n\nWonderful King rooms are $289 per night — $324 per night total with the $35 nightly destination fee.\n\nUnwind at the spa, then catch the sunset from the rooftop pool.\n\nPlan your stay: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HR-09",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton-area leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Weekend Recharge",
+    "sendDate": "2026-12-03",
+    "bookingWindow": {
+      "start": "2026-12-03",
+      "end": "2026-12-31"
+    },
+    "stayWindow": {
+      "start": "2027-01-15",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "A slower kind of January weekend",
+    "preheader": "Weekend Recharge: arrive Friday or Saturday, stay two nights.",
+    "body": "Five reasons to give January a weekend off:\n\n1. Breakfast for two at The Bistro, every day of your stay, included with Weekend Recharge.\n2. Checkout slides to 3 pm.\n3. Kings from $139 a night in January, Two Queens at $145, plus taxes, with no destination fee on top.\n4. Park & Stay makes self-parking free on stays of two nights or more; otherwise it's $18 a night.\n5. Register for Winter Double Up and earn double points on your January weekend.\n\nAnd if a midweek trip suits you better, Fall Into Savings still takes 25% off.\n\nBetween meals there's the 24-hour fitness center, free Wi-Fi in every corner, and Mobile Key in the Marriott Bonvoy app so you can skip the desk. The convention center is a seven-minute walk, and The Bistro serves dinner with beer and wine.\n\nPlanning a night out? See what's on at our sister hotel: https://w-hotels.example/riverton\n\nBook Weekend Recharge: https://courtyard.example/riverton-downtown/offers/weekend-recharge\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HL-02",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Work Week Ready",
+    "sendDate": "2026-11-04",
+    "bookingWindow": {
+      "start": "2026-11-04",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-09",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Put a work trip on the calendar",
+    "preheader": "A simple base near the convention center.",
+    "body": "With Work Week Ready, Friday night stays get 15% off. Between meetings, our 24-hour fitness center is ready when you are.\n\nThe convention center is a three-minute walk away. If you need a hand planning the trip, call (312) 555-0152. Details: https://courtyard.example/riverton-downtown/offers/work-week-ready\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

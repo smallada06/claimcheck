@@ -1,0 +1,26 @@
+{
+  "id": "TE-W04",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November weekend",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Your November weekend, sorted",
+    "preheader": "Breakfast at The Bistro, nights on the roof.",
+    "body": "Start slow with breakfast at The Bistro, then spend the afternoon by the heated rooftop pool.\n\nEvery guest gets a free airport shuttle from Riverton International.\n\nWhen the sun goes down, the W Lounge turns it up with live DJ sets every Saturday. Members save 15% with the Member Rate.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "emailId": "HF-03",
+  "planted": [
+    {
+      "id": "HF-03-m1",
+      "errorType": "misleading_from_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$129",
+          "occurrence": 1
+        }
+      ],
+      "note": "The lowest valid King nightly rate is $134 (SRC-RATE-CYA-KING-2611)."
+    },
+    {
+      "id": "HF-03-m2",
+      "errorType": "misleading_from_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$189",
+          "occurrence": 1
+        }
+      ],
+      "note": "The lowest valid Park, Sleep & Fly one-night package is $199 (SRC-OFF-CYA-PSF)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$144 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "self-parking for up to seven days and the airport shuttle",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary airport shuttle runs every 30 minutes from 4:30 am to midnight",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

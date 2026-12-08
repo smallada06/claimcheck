@@ -1,0 +1,90 @@
+{
+  "emailId": "HM-10",
+  "planted": [
+    {
+      "id": "HM-10-m1",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "fourth night is our treat",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved fourth-night-free offer at this hotel."
+    },
+    {
+      "id": "HM-10-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the fourth is our treat",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved fourth-night-free offer at this hotel."
+    },
+    {
+      "id": "HM-10-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a third off any suite",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved suite discount."
+    },
+    {
+      "id": "HM-10-m4",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "second room is half price",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved second-room offer."
+    },
+    {
+      "id": "HM-10-m5",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Students save a further 10%",
+          "occurrence": 1
+        }
+      ],
+      "note": "No student discount in the registry."
+    },
+    {
+      "id": "HM-10-m6",
+      "errorType": "unsupported_savings",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "save up to 40 percent",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved deal supports 40%."
+    }
+  ],
+  "correct": []
+}

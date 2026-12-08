@@ -1,0 +1,83 @@
+{
+  "emailId": "HM-06",
+  "planted": [
+    {
+      "id": "HM-06-m1",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Cancel right up to the moment you arrive and pay nothing",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved cancellation terms say this."
+    },
+    {
+      "id": "HM-06-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "open around the clock",
+          "occurrence": 1
+        }
+      ],
+      "note": "The Bistro serves breakfast and evening dining only."
+    },
+    {
+      "id": "HM-06-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "check-in starts at 10 am",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for a 10 am check-in."
+    },
+    {
+      "id": "HM-06-m4",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Kids under 12 stay and eat for nothing",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source for a kids-free offer."
+    },
+    {
+      "id": "HM-06-m5",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "PARTIAL_COVERAGE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "locked for the rest of the year",
+          "occurrence": 1
+        }
+      ],
+      "note": "$159 is the November rate; December is still a draft."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

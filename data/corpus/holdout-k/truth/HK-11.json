@@ -1,0 +1,45 @@
+{
+  "emailId": "HK-11",
+  "planted": [
+    {
+      "id": "HK-11-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "no blackout dates",
+          "occurrence": 1
+        }
+      ],
+      "note": "The Black Friday Flash Sale (SRC-OFF-WRV-BLACKFRI) excludes stays Dec 30, 2026 – Jan 1, 2027."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Black Friday Flash Sale",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "30%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "December through March",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "prepaid and non-refundable",
+      "occurrence": 1,
+      "claimType": "offer"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "emailId": "HE-05",
+  "planted": [
+    {
+      "id": "HE-05-m1",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "save 10%",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-MEMBER-RATE limits this perk to Marriott Bonvoy members; the all_guests audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    },
+    {
+      "id": "HE-05-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$20 food and beverage credit per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-EXC-WRV-PLAT-BREAKFAST limits this perk to Platinum Elite and above; the all_guests audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Rooftop swims",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "24-hour fitness studio",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

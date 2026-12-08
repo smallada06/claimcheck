@@ -1,0 +1,45 @@
+{
+  "emailId": "HK-01",
+  "planted": [
+    {
+      "id": "HK-01-m1",
+      "errorType": "past_deadline",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "by October 18",
+          "occurrence": 1
+        }
+      ],
+      "note": "Sent Oct 20; Work Week Ready (SRC-OFF-CYR-BIZ) is bookable Oct 15 – Dec 15, so an Oct 18 deadline has already passed when the email arrives."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Sunday–Thursday night stays",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

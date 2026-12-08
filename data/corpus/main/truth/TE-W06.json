@@ -1,0 +1,68 @@
+{
+  "emailId": "TE-W06",
+  "planted": [
+    {
+      "id": "TE-W06-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$259 a night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$259 per night",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$294 per night total",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved November rate is $289 ($324 total)."
+    },
+    {
+      "id": "TE-W06-m2",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Park & Stay",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "free self-parking",
+          "occurrence": 1
+        }
+      ],
+      "note": "Park & Stay is a Courtyard offer; W has valet only."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness studio",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

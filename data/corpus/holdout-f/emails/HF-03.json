@@ -1,0 +1,26 @@
+{
+  "id": "HF-03",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Travelers flying through Riverton",
+    "offerIntent": "November airport stays",
+    "sendDate": "2026-11-01",
+    "bookingWindow": {
+      "start": "2026-11-01",
+      "end": "2026-11-12"
+    },
+    "stayWindow": {
+      "start": "2026-11-15",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "An easier start to your Riverton flight",
+    "preheader": "Settle in near the airport before you go.",
+    "body": "Take the rush out of travel day. King rooms start at $129 per night, and Two Queens rooms start at $144 per night for your November stay.\n\nIf you're leaving a car behind, our Park, Sleep & Fly package starts at $189 for one night in a King room, with self-parking for up to seven days and the airport shuttle. The complimentary airport shuttle runs every 30 minutes from 4:30 am to midnight.\n\nPlan your stop at https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nTerms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

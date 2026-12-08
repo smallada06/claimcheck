@@ -1,0 +1,29 @@
+{
+  "id": "HJ-02",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November hotel stays",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Stay downtown after the meeting",
+    "preheader": "Space to work, then a late swim.",
+    "body": "Workday done? Our indoor pool is open for a swim before you call it a night. You can also use the 24-hour business center and complimentary Wi-Fi. Reserve at https://courtyard.example/riverton-downtown/book.\n\nCourtyard Riverton Downtown · 200 Market Street, Riverton, IN 46000\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

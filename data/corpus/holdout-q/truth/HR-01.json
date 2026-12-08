@@ -1,0 +1,145 @@
+{
+  "emailId": "HR-01",
+  "planted": [
+    {
+      "id": "HR-01-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "a quarter off",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY is 20% off the Best Available Rate; 'a quarter off' states 25%."
+    },
+    {
+      "id": "HR-01-m2",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "even a single night counts",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY has a 2-night minimum (minNights 2); a one-night stay does not qualify."
+    },
+    {
+      "id": "HR-01-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the rooftop fire pits keep the deck glowing after dark",
+          "occurrence": 1
+        }
+      ],
+      "note": "The W Riverton fact sheet (SRC-FACT-WRV) lists no fire pits or any such rooftop feature; no source mentions them."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "a cocktail on arrival",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stay any time from December 18 to January 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "accept the cocktail we hand you when you walk in",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "one per guest, on us",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the heated rooftop pool stays open all winter",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Thursday through Saturday, DJ sets in the W Lounge start at nine",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "no cover for hotel guests",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Every evening from five to seven, Lounge Social Hour pours two house cocktails for the price of one",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Rooms were redone top to bottom in April",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi rides along",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "borrow a city bike between 8 am and 8 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "free while they last",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Whatever/Whenever desk picks up around the clock",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Book by December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

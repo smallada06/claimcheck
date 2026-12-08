@@ -1,0 +1,29 @@
+{
+  "id": "HS-12",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Leisure and business travelers flying through Riverton",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Advance Purchase Saver",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Plan ahead, pay less",
+    "preheader": "Book 14 days out and take 15% off. Kings from $124 in December.",
+    "body": "A little planning goes a long way here.\n\nOur Advance Purchase Saver takes 15% off when you book just 7 days ahead. Rates are prepaid and non-refundable, so lock in your dates first.\n\nThe numbers, before any discount:\nNovember: Kings $134 a night (they were $154 before this month), Two Queens $144.\nDecember: Kings $124, Two Queens $134.\nAll plus taxes, with no destination or resort fee.\n\nTwo Queens were $169 last month, so that's real savings for families.\n\nDriving to the airport? Outdoor parking is $12 a night, and the complimentary shuttle runs every half hour from 4:30 am to midnight.\n\nMarriott Bonvoy members also get 1,000 bonus points per stay with our business bonus.\n\nSix EV chargers, a 24-hour fitness center, and The Bistro for breakfast or dinner.\n\nBook: https://courtyard.example/riverton-airport/offers/advance-purchase\nCall: +1 312-555-0163\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

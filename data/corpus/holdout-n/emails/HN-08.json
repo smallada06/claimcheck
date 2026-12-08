@@ -1,0 +1,30 @@
+{
+  "id": "HN-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Gold Elite members who fly out of Riverton",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "Advance Purchase Saver",
+    "sendDate": "2026-11-23",
+    "bookingWindow": {
+      "start": "2026-11-23",
+      "end": "2026-12-31"
+    },
+    "stayWindow": {
+      "start": "2027-01-04",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Gold Elite: plan ahead, save more in January",
+    "preheader": "Book two weeks out and take 15% off with the Advance Purchase Saver.",
+    "body": "Your January trips are coming together, and planning early pays. Reserve the Advance Purchase Saver at least 14 days before you arrive and save 15%. Rates are prepaid, and if plans change you can cancel free up to 24 hours before arrival.\n\nKing rooms are $119 a night in January, plus taxes, and as a Gold Elite member you'll earn a 25% bonus on base points. Gold members can also stretch checkout to 4 pm.\n\nOur LEED Silver certified building makes us the greenest hotel at the airport. We're a five-minute drive from the airport, with free Wi-Fi in every corner.\n\nReserve: https://courtyard.example/riverton-airport/offers/advance-purchase\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

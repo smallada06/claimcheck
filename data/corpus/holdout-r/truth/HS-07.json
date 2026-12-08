@@ -1,0 +1,165 @@
+{
+  "emailId": "HS-07",
+  "planted": [
+    {
+      "id": "HS-07-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "any night of the week",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-BIZ: 15% off Sunday–Thursday nights only. 'Work Week Ready takes 15% off' is the true remainder of this clause and is not listed; the preheader states the terms correctly."
+    },
+    {
+      "id": "HS-07-m2",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a two-minute walk",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR location: Riverton Convention Center is a 7-minute walk (3-minute drive)."
+    },
+    {
+      "id": "HS-07-m3",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Whatever/Whenever",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-BR-W-TERMS: Whatever/Whenever is W-exclusive vocabulary, used here in a Courtyard email. Recorded as CLARIFY OUT_OF_SCOPE (judgment item)."
+    },
+    {
+      "id": "HS-07-m4",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://www.riverton-meetings.com/courtyard",
+          "occurrence": 1
+        }
+      ],
+      "note": "Unknown domain; not courtyard.example or an enterprise domain. The registered meetings page is https://courtyard.example/riverton-downtown/meetings."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15% off Sunday through Thursday nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "through December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book by December 15",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "for stays through December 20",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Marriott Bonvoy members also collect 1,000 bonus points per qualifying stay",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/join",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "Driving instead? Three minutes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Riverton International is about 20 minutes by car",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "three meeting rooms for groups of up to 60",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The business center is open 24 hours with printing",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is complimentary everywhere",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness center never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast at The Bistro is available for purchase each morning",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "coffee by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "Parking in our garage is $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "four EV chargers are on site",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

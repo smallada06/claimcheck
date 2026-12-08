@@ -1,0 +1,26 @@
+{
+  "id": "HB-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Families and leisure travelers",
+    "offerIntent": "Holiday Family Getaway",
+    "sendDate": "2026-11-12",
+    "bookingWindow": {
+      "start": "2026-11-12",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Home for the holidays (almost)",
+    "preheader": "Holiday Family Getaway: breakfast daily for two.",
+    "body": "Our Holiday Family Getaway bundles two nights with breakfast for two each morning, for stays December 18 through January 3.\n\nPark & Stay guests park free on stays of 2+ nights.\n\nThis year the Getaway is just $379 for both nights.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

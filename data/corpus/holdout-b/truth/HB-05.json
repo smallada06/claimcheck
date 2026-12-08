@@ -1,0 +1,75 @@
+{
+  "emailId": "HB-05",
+  "planted": [
+    {
+      "id": "HB-05-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "hot tub",
+          "occurrence": 1
+        }
+      ],
+      "note": "No hot tub (no pool or spa) on property."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "USD159",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "15 pct off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "USD159 a night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no resort fees",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary high-speed internet",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "by November 25",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "1,000 points",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    }
+  ]
+}

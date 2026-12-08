@@ -1,0 +1,65 @@
+{
+  "emailId": "HL-01",
+  "planted": [
+    {
+      "id": "HL-01-m1",
+      "errorType": "past_deadline",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "by November 18, 2025",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY booking window is 2026-11-01 through 2026-12-20. The stated 2025 deadline predates both the 2026-11-20 send date and the offer opening."
+    },
+    {
+      "id": "HL-01-m2",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "http://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-WRV-HOLIDAY registers the HTTPS offer URL only. Release 6 link policy requires HTTPS and treats an HTTP version as unregistered."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "20% off a two-night stay",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "welcomes each guest with a cocktail",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "recently refreshed guest rooms",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

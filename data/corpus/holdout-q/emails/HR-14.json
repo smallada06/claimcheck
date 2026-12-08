@@ -1,0 +1,29 @@
+{
+  "id": "HR-14",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Riverton Airport guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November front-desk notes",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Notes from the front desk, November edition",
+    "preheader": "Kings at $134 this month, down from a regular $154.",
+    "body": "A few things guests keep asking us about.\n\nThe shuttle. It's free, it leaves every half hour, and the first one goes at 4:30 in the morning; the last runs at midnight.\nThe pool. Indoors, heated, open 6 am to 10 pm, with a whirlpool beside it.\nThe rooms. Refreshed in 2023. Two Queens are $144 a night this month, plus taxes, and no resort fee is added at checkout.\nThe parking deal. Park, Sleep & Fly is $199 plus taxes for a night in a King, up to seven days of parking and the shuttle both ways.\nThe building. LEED Silver certified, for those who ask.\nThe late snack. The Market is open 24/7.\nThe dog. Welcome, with a $75 cleaning fee per stay.\nThe points. Marriott Bonvoy members who register for Holiday Double Points earn 2X, and members booking signed in save 10%.\n\nShuttle schedule: https://courtyard.example/riverton-airport/shuttle\nBook: https://courtyard.example/riverton-airport/book\nFront desk: (312) 555-0163\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

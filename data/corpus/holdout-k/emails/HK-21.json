@@ -1,0 +1,29 @@
+{
+  "id": "HK-21",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Your November weekend at W Riverton",
+    "preheader": "A weekend plan for members.",
+    "body": "Wonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee, plus taxes.\n\nMarriott Bonvoy members save 10% with the Member Rate. That's $28.90 off per night on a Wonderful King.\n\nOur newly renovated rooms sit steps from the Riverton Harbor waterfront. Questions? Call +1 (312) 555-0141.\n\nBook: https://w-hotels.example/riverton/book?utm_source=email\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "TE-W10",
+  "kind": "planted",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "Holiday packages",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Make it a holiday tradition",
+    "preheader": "Family holiday packages and Valentine's plans, sorted early.",
+    "body": "Bring the whole crew. Our Holiday Family Getaway package is $399 for two nights with breakfast for two each morning.\n\nAlready thinking ahead? Lock in the Valentine's Weekend Escape now — champagne and a room upgrade included.\n\nHoliday weekends December 18 – January 3 also come with 20% off through the Holiday Weekend Takeover.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

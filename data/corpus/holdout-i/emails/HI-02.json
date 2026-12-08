@@ -1,0 +1,29 @@
+{
+  "id": "HI-02",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers, Riverton metro",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Work Week Ready weekday business stays",
+    "sendDate": "2026-11-04",
+    "bookingWindow": {
+      "start": "2026-11-04",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-08",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "Work Week Ready at Courtyard Riverton Downtown",
+    "preheader": "Save 15% on weekday stays and enjoy coffee by Riverton Roasters.",
+    "body": "Plan your next business trip to downtown Riverton. With Work Week Ready, save 15% on Sunday–Thursday night stays from November 8 through November 20.\n\nCourtyard Riverton Downtown is proud to be the official hotel partner of Riverton Roasters, serving fresh coffee by Riverton Roasters every morning at The Bistro. When your meetings wrap up, take part in our local tile workshop with Casa Azul in the lounge. King rooms are $159 per night, and every room includes free Wi-Fi.\n\nBook now: https://courtyard.example/riverton-downtown/offers/work-week-ready\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

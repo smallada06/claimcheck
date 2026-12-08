@@ -1,0 +1,109 @@
+{
+  "emailId": "HP-08",
+  "planted": [
+    {
+      "id": "HP-08-m1",
+      "errorType": "conflicting_sources",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$399 for two nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "Two approved sources disagree on the Holiday Family Getaway price: SRC-OFF-CYR-HOLFAM-A says $399, SRC-OFF-CYR-HOLFAM-B says $429 (same subject, same windows)."
+    },
+    {
+      "id": "HP-08-m2",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the priciest night is the one we cover",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-3RD terms: 'lowest-priced night free'. Stay-three-pay-two is right (labeled correct); which night is free is reversed."
+    },
+    {
+      "id": "HP-08-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the indoor pool",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR pool: 'No pool on property.' (The indoor pool belongs to the Airport hotel.)"
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "a free third night",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "book three nights in a row and pay for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Reserve by December 15",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The Market is open 24/7 for snacks and drinks",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "microwaves are available on request",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "coin-operated guest laundry",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobility-accessible rooms with roll-in showers cost nothing extra",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Pets aren't permitted, though service animals are always welcome",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HE-04",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November Lisbon city stay",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-18",
+      "end": "2026-11-28"
+    }
+  },
+  "email": {
+    "subject": "A few more hours in Lisbon",
+    "preheader": "King rooms at €129 per night, with time to explore.",
+    "body": "Make Lisbon your November base. King rooms are €129 per night, and the fitness center is open from 6:00 to 23:00 for a workout on your schedule.\n\nTake your time on departure day with 4 pm late checkout, subject to availability. Qualifying room charges also bring 25% bonus points.\n\nReserve your stay at https://courtyard.example/lisbon-sample/reserve\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

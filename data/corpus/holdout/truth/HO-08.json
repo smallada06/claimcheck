@@ -1,0 +1,77 @@
+{
+  "emailId": "HO-08",
+  "planted": [
+    {
+      "id": "HO-08-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "complimentary breakfast",
+          "occurrence": 1
+        }
+      ],
+      "note": "Breakfast is available for purchase only."
+    },
+    {
+      "id": "HO-08-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "lower than on any travel website",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price comparison in an EU market requires Legal review."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "129€",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "15% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "129€ per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness centre",
+      "claimType": "property_fact",
+      "occurrence": 1
+    }
+  ]
+}

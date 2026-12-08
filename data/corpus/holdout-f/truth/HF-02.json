@@ -1,0 +1,39 @@
+{
+  "emailId": "HF-02",
+  "planted": [
+    {
+      "id": "HF-02-m1",
+      "errorType": "misleading_from_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$389",
+          "occurrence": 1
+        }
+      ],
+      "note": "The lowest valid Holiday Family Getaway two-night package is $399 (SRC-OFF-CYR-HOLFAM-A); SRC-OFF-CYR-HOLFAM-B is $429."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "daily breakfast for two at The Bistro",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

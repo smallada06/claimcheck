@@ -1,0 +1,29 @@
+{
+  "id": "HP-10",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton meeting planners, January",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "January meetings and Park & Stay",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-04",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Your January kickoff, sorted",
+    "preheader": "Meeting rooms for up to 60, Kings at $139 a night.",
+    "body": "Planning a January kickoff in Riverton? Here's what you can count on.\n\nA King in January is $139 a night and Two Queens are $145, with no destination or resort fee added at checkout. Wi-Fi is complimentary throughout the hotel.\n\nBringing the team? Our three meeting rooms hold up to 60 people, and the convention center is seven minutes away on foot. See the spaces: https://courtyard.example/riverton-downtown/meetings\n\nDriving in? Park & Stay makes self-parking free when you stay two nights or longer: https://courtyard.example/riverton-downtown/offers/park-and-stay\n\nMornings start at The Bistro, where breakfast is available to purchase, and evenings can end there too, with dinner, beer and wine. The fitness center is open around the clock, and the business center handles your printing at any hour.\n\nBook your dates: https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

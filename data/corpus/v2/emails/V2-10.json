@@ -1,0 +1,26 @@
+{
+  "id": "V2-10",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Park & Stay — November",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Park free in November",
+    "preheader": "Free self-parking with Park & Stay at Courtyard Riverton Downtown.",
+    "body": "Driving into Riverton this month? Leave the parking math to us.\n\nWith Park & Stay, self-parking is free for stays of two nights or more. King rooms are $159 per night, with no resort fees.\n\nRead the details at https://courtyard.example/riverton-downtown/offers/park-and-stay or book directly at https://courtyard.example/riverton-downtown/book\n\nManage your email preferences: https://bonvoy.example/email-preferences\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

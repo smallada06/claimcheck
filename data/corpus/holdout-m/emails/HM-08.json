@@ -1,0 +1,29 @@
+{
+  "id": "HM-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Fly-out travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Airport stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "Sleep well before you fly",
+    "preheader": "Five minutes from your gate.",
+    "body": "King rooms are $134 per night. Our shuttle leaves every 10 minutes, all night long.\n\nLeave your car with us for up to 14 days at no cost while you travel.\n\nEvery room is allergen-free and our hotel runs on 100% solar power. Swim in the rooftop pool before your flight.\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

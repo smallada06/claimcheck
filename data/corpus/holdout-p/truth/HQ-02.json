@@ -1,0 +1,127 @@
+{
+  "emailId": "HQ-02",
+  "planted": [
+    {
+      "id": "HQ-02-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$649 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STE-2611 is $649, but SRC-FEE-WRV-DEST adds a mandatory $35 per night; SRC-LEG-US-FTC-FEES requires the total ($684). The other two prices in the paragraph are shown all-in; the suite is not."
+    },
+    {
+      "id": "HQ-02-m2",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "leave the car in our self-park garage",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV (self_parking): no self-parking on site, valet only. The $55 valet price in the same sentence is true."
+    },
+    {
+      "id": "HQ-02-m3",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "8 am to 10 pm",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV (bike_rental): city bikes are available 8 am–8 pm. Free for guests is true; the closing hour is wrong."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$324 a night, destination fee and all",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "A Wonderful King runs $289 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "our $35 destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "$324 before taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "The Fabulous King comes to $374 a night all in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Valet is $55 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Pets are welcome for a one-time $150 fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "The Wi-Fi is on us everywhere in the building",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "roll-in shower",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "there's no extra charge",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

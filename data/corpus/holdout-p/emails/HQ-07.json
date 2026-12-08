@@ -1,0 +1,30 @@
+{
+  "id": "HQ-07",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Gold Elite members and above",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "Elite recognition, November",
+    "sendDate": "2026-11-19",
+    "bookingWindow": {
+      "start": "2026-11-19",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-19",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Gold and up: here's what's yours at W Riverton",
+    "preheader": "Later checkout, a better room when we can, and points on arrival.",
+    "body": "You've earned the good stuff. Here's how it plays out with us this November.\n\nSleep in. Gold Elite members and above can check out as late as 2 pm, subject to availability. Platinum and above? Make that 4 pm, availability permitting.\n\nMove up. Gold Elite gets an enhanced room at check-in when one's open; Platinum Elite and above may land in a select suite.\n\nWalk in to a welcome. Gold members collect bonus points on arrival. Platinum and above get to choose their welcome gift.\n\nEarn faster. Gold Elite earns a 25% bonus on base points; Platinum Elite, 50%.\n\nThe room: a Wonderful King at $324 a night, the $35 destination fee included, plus taxes.\n\nThe scene: Lounge Social Hour pours two-for-one house cocktails from 5 to 7 pm daily. The heated rooftop pool is open all year, and the fitness studio never closes.\n\nQuestions? Write to riverton.reservations@w-hotels.example\n\nFull benefits: https://bonvoy.example/elite-benefits\nBook: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

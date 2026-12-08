@@ -1,0 +1,30 @@
+{
+  "id": "HS-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Gold Elite members and above",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "Elite November at W Riverton",
+    "sendDate": "2026-11-19",
+    "bookingWindow": {
+      "start": "2026-11-19",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Gold looks good on you",
+    "preheader": "Your elite perks, spelled out, plus a suite at $684 a night all in.",
+    "body": "Dear Gold, Platinum and beyond,\n\nYou've earned the good stuff, so here's exactly what's waiting at W Riverton this November.\n\nGold Elite: an enhanced room at check-in, a 2 pm late checkout when we can swing it, bonus points as your welcome gift, and a 50% bonus on base points. Gold members can stretch checkout to 4 pm, too.\n\nPlatinum Elite and above: a 4 pm late checkout, subject to availability, and upgrades that may reach select suites.\n\nWant to book the suite outright? A Spectacular Suite is $684 a night with the destination fee in, plus taxes. A Fabulous King is $374, fee included.\n\nUnwind in the spa's eucalyptus steam room, swim laps in the heated rooftop pool, or let Whatever/Whenever book you a table. Anything they book is charged at cost.\n\nText or call your host at (312) 555-0114.\n\nReserve: https://w-hotels.example/riverton/book\nBenefits fine print: https://bonvoy.example/elite-benefits\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

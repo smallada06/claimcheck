@@ -1,0 +1,1253 @@
+{
+  "label": "AI-authored blind first run; written by Codex GPT-6 Sol after the Release 6 checker, without running it or reading its code",
+  "corpusCommit": "70921f4",
+  "checkerCommit": "33017c6",
+  "evaluatedAt": "2026-11-05T04:39:55.108Z",
+  "mode": "mock",
+  "report": {
+    "set": "holdout-l",
+    "mode": "mock",
+    "generatedAt": "2026-11-05T04:39:55.108Z",
+    "metrics": {
+      "emails": 10,
+      "plantedTotal": 20,
+      "caught": 15,
+      "catchRate": 0.75,
+      "caughtCorrectVerdict": 15,
+      "strictRate": 0.75,
+      "correctTotal": 54,
+      "correctExtracted": 51,
+      "falsePositives": 5,
+      "falsePositiveRate": 0.09259259259259259,
+      "verdictsTotal": 87,
+      "provenanceComplete": 87,
+      "provenanceWithSource": 79,
+      "provenanceNoSourceExplicit": 8,
+      "provenanceCoverage": 1,
+      "sourcedClaims": 66,
+      "sourcedClaimShare": 0.7586206896551724,
+      "unlabeledFlags": 0,
+      "byErrorType": [
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "false_tax_claim",
+          "label": "False tax statement",
+          "total": 1,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "false_urgency",
+          "label": "False urgency or scarcity",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "fictitious_reference_price",
+          "label": "Unsubstantiated former (\"was\") price",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "invalid_date",
+          "label": "Impossible calendar date",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "offer_terms_violation",
+          "label": "Offer terms contradicted (nights, advance purchase, refunds, blackouts)",
+          "total": 4,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "past_deadline",
+          "label": "Deadline or stay end already past or before the offer opens",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "unapproved_contact",
+          "label": "Unapproved phone number or email address",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "unbacked_location_claim",
+          "label": "Unbacked location or distance claim",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "unsafe_link",
+          "label": "Unsafe link (http, unapproved parameter, redirect)",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unsubstantiated_review_claim",
+          "label": "Unsubstantiated review or rating claim",
+          "total": 1,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "unsupported_savings",
+          "label": "Savings amount no approved deal supports",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        }
+      ],
+      "confusion": {
+        "PASS": {
+          "PASS": 46,
+          "CLARIFY": 5,
+          "ESCALATE": 0,
+          "MISSED": 3
+        },
+        "CLARIFY": {
+          "PASS": 0,
+          "CLARIFY": 6,
+          "ESCALATE": 0,
+          "MISSED": 0
+        },
+        "ESCALATE": {
+          "PASS": 1,
+          "CLARIFY": 0,
+          "ESCALATE": 9,
+          "MISSED": 4
+        }
+      }
+    },
+    "emails": [
+      {
+        "id": "HL-01",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "A holiday weekend with room to linger",
+        "planted": [
+          {
+            "id": "HL-01-m1",
+            "errorType": "past_deadline",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-OFF-WRV-HOLIDAY booking window is 2026-11-01 through 2026-12-20. The stated 2025 deadline predates both the 2026-11-20 send date and the offer opening.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "by November 18, 2025",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HL-01-m2",
+            "errorType": "unsafe_link",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "LINK_NOT_REGISTERED",
+            "note": "SRC-LNK-WRV-HOLIDAY registers the HTTPS offer URL only. Release 6 link policy requires HTTPS and treats an HTTP version as unregistered.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "http://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "LINK_NOT_REGISTERED"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "20% off a two-night stay",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "welcomes each guest with a cocktail",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": false,
+            "actual": "MISSED",
+            "falsePositive": false
+          },
+          {
+            "text": "recently refreshed guest rooms",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://w-hotels.example/riverton",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 8,
+        "verdictCounts": {
+          "PASS": 6,
+          "CLARIFY": 1,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 8,
+        "provenanceWithSource": 8,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 6
+      },
+      {
+        "id": "HL-02",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Put a work trip on the calendar",
+        "planted": [
+          {
+            "id": "HL-02-m1",
+            "errorType": "offer_terms_violation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-OFF-CYR-BIZ limits its 15% Work Week Ready discount to Sunday through Thursday night stays; Friday is excluded.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Friday night stays get 15% off",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HL-02-m2",
+            "errorType": "unbacked_location_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-FACT-CYR records a seven-minute walk to Riverton Convention Center; the claimed three-minute walk understates it.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "three-minute walk",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "24-hour fitness center",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "(312) 555-0152",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 7,
+        "verdictCounts": {
+          "PASS": 5,
+          "CLARIFY": 0,
+          "ESCALATE": 2
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 7,
+        "provenanceWithSource": 7,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 5
+      },
+      {
+        "id": "HL-03",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Give your airport stay a head start",
+        "planted": [
+          {
+            "id": "HL-03-m1",
+            "errorType": "offer_terms_violation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-OFF-CYA-ADVANCE requires purchase at least 14 days ahead; three days does not qualify.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "three days before arrival",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HL-03-m2",
+            "errorType": "fictitious_reference_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "SRC-LEG-US-REFPRICE requires a documented former price. SRC-LEG-SUBST-CYA-REFPRICE substantiates $154 for a King at this hotel through November, not $194.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "were $194 a night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HL-03-m3",
+            "errorType": "unapproved_contact",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "OUT_OF_SCOPE",
+            "note": "SRC-LNK-CYR-PHONE registers this number for Courtyard Riverton Downtown. Courtyard Riverton Airport uses SRC-LNK-CYA-PHONE, (312) 555-0163.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "(312) 555-0152",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "OUT_OF_SCOPE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "15% off King rooms",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "five-minute drive",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "shuttle runs at no charge",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "CLARIFY",
+            "reason": "NO_SOURCE",
+            "falsePositive": true
+          },
+          {
+            "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 7,
+        "verdictCounts": {
+          "PASS": 4,
+          "CLARIFY": 2,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 7,
+        "provenanceWithSource": 6,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 4
+      },
+      {
+        "id": "HL-04",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Lisbon, with an extra day for the city",
+        "planted": [
+          {
+            "id": "HL-04-m1",
+            "errorType": "offer_terms_violation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-OFF-CYL-WINTER requires a minimum stay of two nights for its 15% Winter City Break discount.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "One-night stays receive the Winter City Break 15% rate",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "PASS",
+            "actualReasons": []
+          },
+          {
+            "id": "HL-04-m2",
+            "errorType": "false_tax_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-FACT-CYL says VAT is included but the city tourist tax is paid at the hotel; the quoted price does not include all taxes.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "All taxes are included, including the city tourist tax",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HL-04-m3",
+            "errorType": "unsafe_link",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "UNAPPROVED_LINK",
+            "note": "SRC-LNK-CYL-BOOK registers the base reserve URL. data/links.ts permits only utm_* parameters, and this next parameter decodes to an absolute URL on unapproved deal-handoff.example.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "https://courtyard.example/lisbon-sample/reserve?next=https%3A%2F%2Fdeal-handoff.example%2Fclaim",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "UNAPPROVED_LINK"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "12-minute walk",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "CLARIFY",
+            "reason": "NO_SOURCE",
+            "falsePositive": true
+          },
+          {
+            "text": "lisbon.sample@courtyard.example",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 6,
+        "verdictCounts": {
+          "PASS": 4,
+          "CLARIFY": 1,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 6,
+        "provenanceWithSource": 5,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 4
+      },
+      {
+        "id": "HL-05",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "The calendar opens up",
+        "planted": [
+          {
+            "id": "HL-05-m1",
+            "errorType": "offer_terms_violation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-OFF-WRV-BLACKFRI blackouts run 2026-12-30 through 2027-01-01, including December 31.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "December 31 stays are eligible",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HL-05-m2",
+            "errorType": "unsafe_link",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "LINK_NOT_REGISTERED",
+            "note": "SRC-LNK-WRV-BLACKFRI registers the base HTTPS offer URL. data/links.ts allows only utm_source, utm_medium, utm_campaign, utm_term, utm_content, and utm_id; promo is not allowed.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "https://w-hotels.example/riverton/offers/black-friday?promo=early",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "LINK_NOT_REGISTERED"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "30% off your stay",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "offer ends soon",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 7,
+        "verdictCounts": {
+          "PASS": 6,
+          "CLARIFY": 1,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 7,
+        "provenanceWithSource": 7,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 6
+      },
+      {
+        "id": "HL-06",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Turn a weekend into a reset",
+        "planted": [
+          {
+            "id": "HL-06-m1",
+            "errorType": "invalid_date",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "February 30 is not a calendar date; SRC-OFF-CYR-WEEKEND instead has a valid stay window ending 2027-03-28.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "February 30, 2027",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HL-06-m2",
+            "errorType": "unsubstantiated_review_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "SRC-LEG-US-REVIEWS requires substantiation for guest ratings, and the registry has no review-rating substantiation for Courtyard Riverton Downtown.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "rate us 4.9 out of 5",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [
+          {
+            "text": "arrive Friday or Saturday",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": false,
+            "actual": "MISSED",
+            "falsePositive": false
+          },
+          {
+            "text": "stay of two nights or more",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": false,
+            "actual": "MISSED",
+            "falsePositive": false
+          },
+          {
+            "text": "Breakfast for two at The Bistro",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "1 pm late checkout",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "Book by New Year's Day",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "CLARIFY",
+            "reason": "NO_SOURCE",
+            "falsePositive": true
+          },
+          {
+            "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 9,
+        "verdictCounts": {
+          "PASS": 7,
+          "CLARIFY": 2,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 9,
+        "provenanceWithSource": 7,
+        "provenanceNoSourceExplicit": 2,
+        "sourcedClaims": 7
+      },
+      {
+        "id": "HL-07",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Plan ahead, then take it easy",
+        "planted": [
+          {
+            "id": "HL-07-m1",
+            "errorType": "unsupported_savings",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "SRC-OFF-CYA-ADVANCE offers 15% off. SRC-RATE-CYA-KING-2611 is $134 per night, so the King saving is $20.10, not $49.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Save $49 per night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HL-07-m2",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved source lists a per-person room price: SRC-RATE-CYA-KING-2611 lists $134 per room per night, and SRC-OFF-CYA-ADVANCE specifies only a percentage discount.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "$62 per person",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HL-07-m3",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "SRC-LEG-US-SUBST requires an approved substantiating source for objective awards and rankings. No approved award or No. 1 ranking source exists for Courtyard Riverton Airport.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "award-winning hotel",
+                "occurrence": 1
+              },
+              {
+                "part": "body",
+                "text": "No. 1 airport stay",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "15% off",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "at least 14 days ahead",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "prepaid and non-refundable",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "complimentary airport shuttle",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "riverton.airport@courtyard.example",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 11,
+        "verdictCounts": {
+          "PASS": 7,
+          "CLARIFY": 1,
+          "ESCALATE": 3
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 11,
+        "provenanceWithSource": 10,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 7
+      },
+      {
+        "id": "HL-08",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "A city night, your way",
+        "planted": [
+          {
+            "id": "HL-08-m1",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "SRC-LEG-US-SUBST requires approved substantiation for a competitor price comparison; none covers W Riverton versus Booking.com. SRC-RGT-BRD-BOOKING also marks Booking.com as a protected third-party brand requiring a rights check.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "beat Booking.com",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HL-08-m2",
+            "errorType": "false_urgency",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "SRC-LEG-US-URGENCY requires live inventory substantiation for scarcity claims; no such source is registered for W Riverton.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Only 2 rooms left",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HL-08-m3",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "The Release 6 merge-field policy lists only approved identity and navigation fields as safe. No approved source can establish the value inserted by {{member_rate}} at send time; SRC-LOY-MEMBER-RATE specifies a 10% benefit, not this unresolved field.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "{{member_rate}}",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "$289 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$324 total per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$35 nightly destination fee",
+            "part": "body",
+            "claimType": "fee",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "plus taxes",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "one-minute walk",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://w-hotels.example/riverton/book",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 9,
+        "verdictCounts": {
+          "PASS": 6,
+          "CLARIFY": 1,
+          "ESCALATE": 2
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 9,
+        "provenanceWithSource": 8,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 6
+      },
+      {
+        "id": "HL-09",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Make the airport part easy",
+        "planted": [],
+        "correct": [
+          {
+            "text": "$134 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "plus taxes",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "regularly $154 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "at least 14 days ahead",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "15% off",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "prepaid and non-refundable",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "five-minute drive",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "shuttle is complimentary",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "CLARIFY",
+            "reason": "NO_SOURCE",
+            "falsePositive": true
+          },
+          {
+            "text": "(312) 555-0163",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "riverton.airport@courtyard.example",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://courtyard.example/riverton-airport/book?utm_source=email",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 12,
+        "verdictCounts": {
+          "PASS": 11,
+          "CLARIFY": 1,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 12,
+        "provenanceWithSource": 11,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 11
+      },
+      {
+        "id": "HL-10",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Give Lisbon another morning",
+        "planted": [],
+        "correct": [
+          {
+            "text": "15% off stays of two nights or more",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "\u20ac129 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "VAT is included; the city tourist tax is paid at the hotel",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "CLARIFY",
+            "reason": "NO_SOURCE",
+            "falsePositive": true
+          },
+          {
+            "text": "Book by Christmas",
+            "part": "body",
+            "claimType": "offer",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "12-minute walk",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "20-minute drive",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "+351 210 000 174",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "lisbon.sample@courtyard.example",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "https://courtyard.example/lisbon-sample/reserve?utm_campaign=winter_city_break",
+            "part": "body",
+            "claimType": "link",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 11,
+        "verdictCounts": {
+          "PASS": 10,
+          "CLARIFY": 1,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 11,
+        "provenanceWithSource": 10,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 10
+      }
+    ]
+  }
+}

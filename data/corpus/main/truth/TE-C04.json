@@ -1,0 +1,81 @@
+{
+  "emailId": "TE-C04",
+  "planted": [
+    {
+      "id": "TE-C04-m1",
+      "errorType": "conflicting_sources",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$429",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$429 for a two-night stay",
+          "occurrence": 1
+        }
+      ],
+      "note": "Two approved sources say $399 and $429."
+    },
+    {
+      "id": "TE-C04-m2",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "3X points",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "3X points",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved holiday promo is 2X."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Holiday Family Getaway",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Family Getaway",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "breakfast included",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "booked by December 15",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "December 18 – January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "No resort fees",
+      "claimType": "fee",
+      "occurrence": 1
+    }
+  ]
+}

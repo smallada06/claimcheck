@@ -1,0 +1,26 @@
+{
+  "id": "TE-C11",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "December planning",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-17"
+    }
+  },
+  "email": {
+    "subject": "December in Riverton: plan ahead",
+    "preheader": "Book your December stay early.",
+    "body": "Rates for early December start at 149 dollars a night, and the Extended Stay Saver gives you the third night free on stays through December 20.\n\nEarn double points on stays booked by December 15 and enjoy our EV charging stations, free Wi-Fi and 24-hour fitness center.\n\nWant to unwind? Our rooftop bar is open nightly.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

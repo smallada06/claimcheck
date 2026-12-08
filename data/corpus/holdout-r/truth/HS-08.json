@@ -1,0 +1,147 @@
+{
+  "emailId": "HS-08",
+  "planted": [
+    {
+      "id": "HS-08-m1",
+      "errorType": "conflicting_sources",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$399 for the package",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-HOLFAM-A ($399) and SRC-OFF-CYR-HOLFAM-B ($429) are both approved for the same offer and dates. Either price is a source conflict."
+    },
+    {
+      "id": "HS-08-m2",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "right through New Year's Day",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-3RD stay window ends 2026-12-20 (booking 2026-12-15). New Year's Day is outside it. 'three nights for the price of two' is the true remainder of this clause and is not listed. Recorded as CONTRADICTS_SOURCE; PARTIAL_COVERAGE (CLARIFY) is arguable (judgment item)."
+    },
+    {
+      "id": "HS-08-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "and the dog: pets stay free",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR pet_friendly: pets are not permitted (service animals welcome)."
+    },
+    {
+      "id": "HS-08-m4",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Our rooms were renovated just this year",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR renovation completed 2019-06-30 (guest rooms and The Bistro), not in 2026. No figure in the wording."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "breakfast for two each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "parking on us",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the car is parked for free",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "For stays between December 18 and January 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "you get two nights and a daily breakfast for two at The Bistro",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book by December 27",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "self-parking in our garage is free when you stay two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Every room has complimentary Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "microwaves are available on request",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Market is open 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness center never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "No destination or resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/park-and-stay",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

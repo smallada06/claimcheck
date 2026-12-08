@@ -1,0 +1,71 @@
+{
+  "emailId": "HV-01",
+  "planted": [
+    {
+      "id": "HV-01-m1",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "breakfast is included",
+          "occurrence": 1
+        }
+      ],
+      "note": "Elite breakfast promised while W Riverton's renovation exception replaces it (Titanium is above Platinum)."
+    },
+    {
+      "id": "HV-01-m2",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "rivertonnightlife.com/w-holiday",
+          "occurrence": 1
+        }
+      ],
+      "note": "Bare third-party domain, not approved."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Holiday Weekend Takeover",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "20% off",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "between December 18 and January 3",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "welcome cocktail",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "www.w-hotels.example/riverton/offers/holiday-weekend-takeover?utm_source=email",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

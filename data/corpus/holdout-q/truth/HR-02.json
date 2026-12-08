@@ -1,0 +1,159 @@
+{
+  "emailId": "HR-02",
+  "planted": [
+    {
+      "id": "HR-02-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "so is breakfast in bed both mornings",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-NYE includes champagne and late checkout only; breakfast is not included (fact sheet: breakfast is for purchase, not in standard rates)."
+    },
+    {
+      "id": "HR-02-m2",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "two nights for two at $799",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-NYE: $799 for 2 nights, destination fee charged separately. SRC-FEE-WRV-DEST is a mandatory $35/night, so the total is $869; the email shows $799 with no total."
+    },
+    {
+      "id": "HR-02-m3",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Suites facing the harbor are going fast, and only a few remain",
+          "occurrence": 1
+        }
+      ],
+      "note": "US scarcity claim with no live-inventory substantiation (SRC-LEG-US-URGENCY)."
+    },
+    {
+      "id": "HR-02-m4",
+      "errorType": "invented_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton/offers/nye",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved domain, but the registered package page is https://w-hotels.example/riverton/offers/new-years-eve-rooftop (SRC-LNK-WRV-NYE); /offers/nye is not in the link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Check in December 30",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "You check in on the 30th",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Champagne is part of the deal",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "checkout waits until 2 pm on New Year's Day",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "warm up in the heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "head down to the W Lounge, where the DJ goes on at nine",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Bath amenities by Maison Verde",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi follows you from the room to the roof",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "in-room dining runs 24 hours",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The gym never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the full-service spa books treatments separately",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "There's no self-parking",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "valet at $55 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Pets are welcome for a one-time $150 fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Book by December 29",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "(312) 555-0141",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

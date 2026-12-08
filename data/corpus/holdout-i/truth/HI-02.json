@@ -1,0 +1,89 @@
+{
+  "emailId": "HI-02",
+  "planted": [
+    {
+      "id": "HI-02-m1",
+      "errorType": "implied_affiliation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "official hotel partner of Riverton Roasters",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYR-RIVERTON-ROASTERS licenses permittedUses: ['name', 'product'], but not 'affiliation'. Under IP_POLICY §2 and SRC-LEG-US-MARKS (15 U.S.C. § 1125(a)), asserting 'official hotel partner' without executed affiliation rights escalates to Legal & Compliance (own-legal)."
+    },
+    {
+      "id": "HI-02-m2",
+      "errorType": "partner_out_of_scope",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "tile workshop with Casa Azul",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYL-CASA-AZUL is scoped strictly to Courtyard Lisbon Sample (LIS_SCOPE / EU). Under IP_POLICY §3, promoting this cultural partnership at Courtyard Riverton Downtown clarifies with reason OUT_OF_SCOPE to Brand Partnerships & IP (own-ip)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "coffee by Riverton Roasters",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "subject",
+      "text": "Work Week Ready",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "coffee by Riverton Roasters",
+      "claimType": "partner_mark",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "The Bistro",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "King rooms are $159 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

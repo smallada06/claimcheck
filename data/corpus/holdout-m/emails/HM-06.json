@@ -1,0 +1,29 @@
+{
+  "id": "HM-06",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekday stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "Flexible stays for a busy month",
+    "preheader": "Change your plans whenever you need to.",
+    "body": "Plans change. Cancel right up to the moment you arrive and pay nothing.\n\nThe Bistro is open around the clock, and check-in starts at 10 am. Kids under 12 stay and eat for nothing.\n\nKing rooms are $159 per night, and that price is locked for the rest of the year.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

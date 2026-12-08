@@ -1,0 +1,29 @@
+{
+  "id": "HJ-07",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November hotel stays",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "A November room at W Riverton",
+    "preheader": "A rooftop pool and a clear nightly price.",
+    "body": "Wonderful King rooms are $289 per night, $324 total per night including the $35 destination fee. Hotel guests can use the heated rooftop pool and complimentary Wi-Fi. Reserve at https://w-hotels.example/riverton/book.\n\nW Riverton · 100 Harbor Street, Riverton, IN 46000\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

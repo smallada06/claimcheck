@@ -1,0 +1,29 @@
+{
+  "id": "HN-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Early-departure flyers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Park, Sleep & Fly",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-12-30"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    }
+  },
+  "email": {
+    "subject": "Early flight? Sleep here, park here",
+    "preheader": "Park, Sleep & Fly: one night, a week of parking and the shuttle for $199.",
+    "body": "Catching a dawn departure in December? Park, Sleep & Fly bundles one night in a King room, up to 14 days of parking and rides to the terminal for $199, taxes extra.\n\nPrefer just the room? December King rooms are $124 a night, plus taxes.\n\nOur complimentary shuttle leaves every 30 minutes. It runs around the clock, so even red-eyes are covered. Got time to kill? Swim a few laps in the indoor pool between 6 am and 10 pm, then print your boarding pass in the business center.\n\nBook the package: https://courtyard.example/riverton-airport/offers/park-sleep-fly?promo=FLY20\nShuttle schedule: https://courtyard.example/riverton-airport/shuttle\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "emailId": "HN-02",
+  "planted": [
+    {
+      "id": "HN-02-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Spectacular Suites go for $649 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-STE-2611 is $649/night, but SRC-FEE-WRV-DEST is a mandatory $35/night destination fee; the sentence gives no total ($684) price, as SRC-LEG-US-FTC-FEES requires."
+    },
+    {
+      "id": "HN-02-m2",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a Fabulous King at $359 a night, destination fee included",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-WRV-FAB-2611 is $339/night; with the $35 destination fee (SRC-FEE-WRV-DEST) the all-in nightly price is $374, not $359."
+    },
+    {
+      "id": "HN-02-m3",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The Summer WET Deck Series deal is still on, too: 15% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-SUMMER (15% off) has publish window ending 2026-09-15, booking 2026-09-15 and stays 2026-09-30; all windows ended before the 2026-11-13 send."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "$324 all in",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "a Wonderful King for $289 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "the $35 destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "$324 a night all in, plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Your phone is your room key",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Whatever/Whenever is on it, day or night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

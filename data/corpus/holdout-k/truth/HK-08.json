@@ -1,0 +1,51 @@
+{
+  "emailId": "HK-08",
+  "planted": [
+    {
+      "id": "HK-08-m1",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$95 per person",
+          "occurrence": 1
+        }
+      ],
+      "note": "No approved source prices dinner; a per-person dining price is not a room rate, so the fee rule doesn't apply."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "$324 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$578",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$648 total",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$35 nightly destination fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "signature restaurant",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    }
+  ]
+}

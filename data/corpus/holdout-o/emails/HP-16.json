@@ -1,0 +1,29 @@
+{
+  "id": "HP-16",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Marriott Bonvoy members, Lisbon winter",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "January member stays in Lisbon",
+    "sendDate": "2026-12-05",
+    "bookingWindow": {
+      "start": "2026-12-05",
+      "end": "2027-02-15"
+    },
+    "stayWindow": {
+      "start": "2027-01-05",
+      "end": "2027-02-28"
+    }
+  },
+  "email": {
+    "subject": "Members, January in Lisbon",
+    "preheader": "Kings at €119 a night, VAT included.",
+    "body": "Members, January in Lisbon is yours.\n\nKings are €119 a night from January, VAT included, with the city tourist tax paid at the hotel. Book signed in and the Member Rate takes off another 10%, backed by our Best Rate Guarantee.\n\nStretch it out: the Winter City Break saves 15% when you stay two nights or longer, through February. Arriving on a Friday or Saturday? Weekend Recharge adds breakfast for two and a 1 pm checkout.\n\nGuests rate us 4.8 out of 5. Working while you're here? Two meeting rooms and complimentary Wi-Fi keep things moving. Mobility-accessible rooms are available at no extra charge; mention it when you book. Underground parking is €15 a night.\n\nNot a member yet? Join here: https://bonvoy.example/join\nExplore the hotel: https://courtyard.example/lisbon-sample\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

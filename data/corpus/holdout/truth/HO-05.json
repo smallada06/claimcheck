@@ -1,0 +1,83 @@
+{
+  "emailId": "HO-05",
+  "planted": [
+    {
+      "id": "HO-05-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "1,500 bonus points",
+          "occurrence": 1
+        }
+      ],
+      "note": "Approved bonus is 1,000 points."
+    },
+    {
+      "id": "HO-05-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "free shuttle to the convention center",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source offers a shuttle."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "No daily resort charge",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "no daily resort charge",
+      "claimType": "fee",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$159 a night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "10% off",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Member Rate",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Book by November 25",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "through November 30",
+      "claimType": "rate",
+      "occurrence": 1
+    }
+  ]
+}

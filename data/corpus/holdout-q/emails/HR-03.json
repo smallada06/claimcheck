@@ -1,0 +1,29 @@
+{
+  "id": "HR-03",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter WET Deck Sessions",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-12-18"
+    },
+    "stayWindow": {
+      "start": "2026-11-21",
+      "end": "2026-12-19"
+    }
+  },
+  "email": {
+    "subject": "Saturdays, heated",
+    "preheader": "Winter WET Deck Sessions run through December 19.",
+    "body": "Winter WET Deck Sessions, the short version.\n\nWhen: Saturdays and Sundays, now through December 19.\nWhere: the heated rooftop pool, steam rising off the water.\nWho's on: live DJ sets, with the DJ residency by Studio Noir carrying the night shift.\nFirst round: a welcome cocktail, one per hotel guest.\nAlso pouring: two-for-one house cocktails, 5 to 7 pm daily, at Lounge Social Hour.\n\nPop-up shopping by Atelier Sol takes over the lobby all December. Miss summer? The Summer WET Deck Series rate is still bookable at 15% off.\n\nThe hotel runs on 100% renewable electricity, making us the greenest hotel on the harbor. The waterfront is a one-minute walk from the lobby. Thursday to Saturday, the W Lounge DJ starts at 9 pm, no cover for guests. Recovery is covered too: the 24-hour fitness studio, a full-service spa with treatments booked separately, and free Wi-Fi to post the proof.\n\nBook the sessions by December 18: https://w-hotels.example/riverton/offers/winter-wet-deck-sessions\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

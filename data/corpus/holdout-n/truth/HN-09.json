@@ -1,0 +1,91 @@
+{
+  "emailId": "HN-09",
+  "planted": [
+    {
+      "id": "HN-09-m1",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "King rooms are from €119 a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-CYL-KING-2701 (€119, Jan–Mar 2027) has publish and booking windows starting 2026-12-01, after the 2026-11-16 send date."
+    },
+    {
+      "id": "HN-09-m2",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "We'll match it, guaranteed",
+          "occurrence": 1
+        }
+      ],
+      "note": "Price-match guarantee in an EU market: SRC-LEG-EU-UCPD requires Legal review; SRC-LEG-SUBST-BRG is US-only."
+    },
+    {
+      "id": "HN-09-m3",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://visitlisbon.example/winter",
+          "occurrence": 1
+        }
+      ],
+      "note": "visitlisbon.example is neither a brand domain nor an enterprise domain in data/links.ts."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15% off two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "VAT included; the city tourist tax is paid at the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a 12-minute walk from the city center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "the fitness center is open from 6:00 to 23:00",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "underground parking is €15 a night",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/winter-city-break",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

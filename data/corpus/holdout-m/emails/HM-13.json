@@ -1,0 +1,29 @@
+{
+  "id": "HM-13",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "November weekends at W Riverton",
+    "preheader": "Rooftop pool, late nights, zero plans.",
+    "body": "Weekends were made for this.\n\nWonderful King rooms are $289 per night — $324 per night total, including the $35 nightly destination fee.\n\nHead up to the heated rooftop pool, then down to the W Lounge for DJ sets from 9 pm.\n\nValet parking is $55 per night.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

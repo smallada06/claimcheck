@@ -1,0 +1,153 @@
+{
+  "emailId": "HS-13",
+  "planted": [
+    {
+      "id": "HS-13-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "No registration needed: points land in your account automatically",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP conditions: registration required. No figure in the wording; the preheader itself says to register."
+    },
+    {
+      "id": "HS-13-m2",
+      "errorType": "invalid_date",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Book by February 30",
+          "occurrence": 1
+        }
+      ],
+      "note": "February 30 does not exist; SRC-LOY-ENT-DOUBLEUP booking ends 2027-02-20. Recorded as CONTRADICTS_SOURCE (judgment item)."
+    },
+    {
+      "id": "HS-13-m3",
+      "errorType": "partner_agreement_expired",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Lumen Fitness classes",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYA-LUMEN-FITNESS ended 2026-09-30 and is retired."
+    },
+    {
+      "id": "HS-13-m4",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "As a member, you also get a 4 pm late checkout",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-LATE-4PM is for Platinum Elite and above; this email goes to all members."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Register for Winter Double Up",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "preheader",
+      "text": "earn 2X base points through February 28",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Winter Double Up is live at Courtyard Riverton Airport",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Stay with us between January 11 and February 28",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Earn double base points on every qualifying stay",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "January Kings are $119 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "there's no resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "the 10% Member Rate when you book direct",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Park, Sleep & Fly bundles a King room, up to a week of parking and the shuttle for $199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The free shuttle leaves every 30 minutes, 4:30 am to midnight",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the indoor pool and whirlpool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key is in the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "riverton.airport@courtyard.example",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "emailId": "HK-05",
+  "planted": [
+    {
+      "id": "HK-05-m1",
+      "errorType": "unsupported_savings",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$20 off per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Work Week Ready (SRC-OFF-CYR-BIZ) saves 15%: $23.85 on a $159 King, $25.35 on a $169 Two Queens, $32.85 on a $219 King Suite — never $20."
+    },
+    {
+      "id": "HK-05-m2",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$129 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "15% off the $159 King rate (SRC-RATE-CYR-KING-2611) is $135.15, not $129."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 2,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$159",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

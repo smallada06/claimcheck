@@ -1,0 +1,29 @@
+{
+  "id": "HS-18",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "European weekend travellers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter City Break (January–February)",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-02-15"
+    },
+    "stayWindow": {
+      "start": "2027-01-04",
+      "end": "2027-02-28"
+    }
+  },
+  "email": {
+    "subject": "A winter weekend in Lisbon, sorted",
+    "preheader": "Kings at €119 a night in January and February, VAT included.",
+    "body": "Planning a short escape? Here's a two-night plan that qualifies for our Winter City Break, which takes 15% off any stay of two nights or more booked by 15 February.\n\nDay one. Check in with Mobile Key from the Marriott Bonvoy app and skip the desk. Walk twelve minutes into the city centre for lunch. Back at the hotel, fit in an hour at the fitness centre before it closes at 23:00.\n\nDay two. Breakfast at The Bistro (the buffet is charged separately). Then join a tile workshop with Casa Azul and take home a piece of Lisbon.\n\nDay three. Check out and reach the airport in about twenty minutes by car.\n\nThe essentials: a King room is €119 a night for January and February stays, VAT included, with the city tourist tax paid at the hotel. Underground parking is €15 a night, Wi-Fi costs nothing, and accessible rooms are available on request at no extra charge.\n\nWinter City Break stays run until 28 February.\n\nhttps://courtyard.example/lisbon-sample/offers/winter-city-break\nlisbon.sample@courtyard.example\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

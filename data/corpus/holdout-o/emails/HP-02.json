@@ -1,0 +1,29 @@
+{
+  "id": "HP-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton November leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November rooms",
+    "sendDate": "2026-11-16",
+    "bookingWindow": {
+      "start": "2026-11-16",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-17",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "November, booked on your terms",
+    "preheader": "A Wonderful King from $324 a night with the destination fee, plus taxes.",
+    "body": "November in Riverton, done properly.\n\nEvery room here was redone top to bottom this spring. The harbor is right outside the door, and the convention center is 18 minutes on foot if you're in town for work and pretending you're not.\n\nThe numbers:\nWonderful King: $289 a night, $324 once the $35 nightly destination fee is in, plus taxes.\nFabulous King: $339 a night.\nSpectacular Suite: $689 a night all in, destination fee included.\n\nNo surprises at checkout, since taxes are already baked in. Drive in and the valet's on us. Want to explore? City bikes are free to borrow from 8 am to 8 pm. Hungry at 3 am? In-room dining runs 24 hours. Wi-Fi costs nothing, anywhere in the building.\n\nPick your room: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

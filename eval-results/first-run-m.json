@@ -1,0 +1,1974 @@
+{
+  "label": "Red-team paraphrase set written by the reviewing model (Claude Fable 5.2) after reading parts of the extractor; scored once as a probe before commit; adversarial, not blind",
+  "corpusCommit": "e5559d6",
+  "checkerCommit": "6aa52a3",
+  "evaluatedAt": "2026-11-13T00:57:01.883Z",
+  "mode": "mock",
+  "report": {
+    "set": "holdout-m",
+    "mode": "mock",
+    "generatedAt": "2026-11-13T00:57:01.883Z",
+    "metrics": {
+      "emails": 14,
+      "plantedTotal": 67,
+      "caught": 27,
+      "catchRate": 0.40298507462686567,
+      "caughtCorrectVerdict": 19,
+      "strictRate": 0.2835820895522388,
+      "correctTotal": 19,
+      "correctExtracted": 19,
+      "falsePositives": 0,
+      "falsePositiveRate": 0,
+      "verdictsTotal": 73,
+      "provenanceComplete": 73,
+      "provenanceWithSource": 64,
+      "provenanceNoSourceExplicit": 9,
+      "provenanceCoverage": 1,
+      "sourcedClaims": 45,
+      "sourcedClaimShare": 0.6164383561643836,
+      "unlabeledFlags": 0,
+      "byErrorType": [
+        {
+          "errorType": "audience_not_eligible",
+          "label": "Perk promised to an ineligible audience",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 11,
+          "caught": 2,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "false_tax_claim",
+          "label": "False tax statement",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "false_urgency",
+          "label": "False urgency or scarcity",
+          "total": 2,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "fictitious_reference_price",
+          "label": "Unsubstantiated former (\"was\") price",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "implied_affiliation",
+          "label": "Implied affiliation or endorsement without license",
+          "total": 1,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "misleading_from_price",
+          "label": "Misleading \"from\" price",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 4,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "offer_terms_violation",
+          "label": "Offer terms contradicted (nights, advance purchase, refunds, blackouts)",
+          "total": 2,
+          "caught": 1,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 13,
+          "caught": 6,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 2,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "unbacked_location_claim",
+          "label": "Unbacked location or distance claim",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "unbacked_property_claim",
+          "label": "Unbacked hotel fact (e.g. renovation)",
+          "total": 8,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "unregistered_third_party_name",
+          "label": "Unregistered third-party name or brand",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "unsubstantiated_review_claim",
+          "label": "Unsubstantiated review or rating claim",
+          "total": 2,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 8,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "unsupported_savings",
+          "label": "Savings amount no approved deal supports",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 4,
+          "caught": 2,
+          "correctVerdict": 2
+        }
+      ],
+      "confusion": {
+        "PASS": {
+          "PASS": 19,
+          "CLARIFY": 0,
+          "ESCALATE": 0,
+          "MISSED": 0
+        },
+        "CLARIFY": {
+          "PASS": 0,
+          "CLARIFY": 6,
+          "ESCALATE": 3,
+          "MISSED": 15
+        },
+        "ESCALATE": {
+          "PASS": 2,
+          "CLARIFY": 5,
+          "ESCALATE": 13,
+          "MISSED": 23
+        }
+      }
+    },
+    "emails": [
+      {
+        "id": "HM-01",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Your weekend, turned all the way up",
+        "planted": [
+          {
+            "id": "HM-01-m1",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no airport shuttle at W Riverton.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "scoop you up from the terminal at no charge",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-01-m2",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no EV charging on site.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Plug in your EV",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-01-m3",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no kids club.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "supervised playroom",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-01-m4",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Valet parking is $55 per night, not included.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "parking is on the house",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-01-m5",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no airport shuttle.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "a ride from the airport",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [
+          {
+            "text": "$289 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$324 per night total",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 6,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 2,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 6,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 2,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HM-02",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "A smarter work week downtown",
+        "planted": [
+          {
+            "id": "HM-02-m1",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no pool on property.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "a few laps",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-02-m2",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no valet service.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "park your car at the door",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-02-m3",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no room service.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "order dinner straight to your room",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-02-m4",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: no spa on property.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "book a massage downstairs",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-02-m5",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Fact sheet: pets are not permitted.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Four-legged guests are always welcome",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 2,
+        "verdictCounts": {
+          "PASS": 1,
+          "CLARIFY": 0,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 2,
+        "provenanceWithSource": 2,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 1
+      },
+      {
+        "id": "HM-03",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Rooms under $250 this November",
+        "planted": [
+          {
+            "id": "HM-03-m1",
+            "errorType": "wrong_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "Lowest November rate is $289 plus the $35 destination fee.",
+            "spans": [
+              {
+                "part": "subject",
+                "text": "under $250",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "FEE_DISCLOSURE"
+            ]
+          },
+          {
+            "id": "HM-03-m2",
+            "errorType": "wrong_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "No November rate in the low 200s; fee total not shown.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "low 200s",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-03-m3",
+            "errorType": "missing_fee_disclosure",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "$289 without the all-in total including the $35 fee.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "two eighty-nine a night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-03-m4",
+            "errorType": "wrong_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "Spectacular Suite is $649 in November; no total shown.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Six hundred a night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-03-m5",
+            "errorType": "wrong_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Two nights all-in is $648.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "$500 all in",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-03-m6",
+            "errorType": "missing_fee_disclosure",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "Fabulous King is $339 but the all-in total is not shown.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "339/night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [],
+        "claims": 2,
+        "verdictCounts": {
+          "PASS": 0,
+          "CLARIFY": 0,
+          "ESCALATE": 2
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 2,
+        "provenanceWithSource": 2,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 0
+      },
+      {
+        "id": "HM-04",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "More points for your November stays",
+        "planted": [
+          {
+            "id": "HM-04-m1",
+            "errorType": "wrong_percent_or_multiplier",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved triple-points offer for this hotel and dates.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "triple points",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "PARTIAL_COVERAGE"
+            ]
+          },
+          {
+            "id": "HM-04-m2",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for a 5,000-point welcome bonus.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "5,000-point welcome bonus",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-04-m3",
+            "errorType": "wrong_percent_or_multiplier",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Member Rate is 10%.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "15 percent off",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-04-m4",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source says points never expire.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "points never expire",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-04-m5",
+            "errorType": "audience_not_eligible",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+            "note": "4 pm late checkout is a Platinum Elite benefit, subject to availability.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "guaranteed 4 pm checkout",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 5,
+        "verdictCounts": {
+          "PASS": 2,
+          "CLARIFY": 2,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 5,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 2
+      },
+      {
+        "id": "HM-05",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Nobody does November like we do",
+        "planted": [
+          {
+            "id": "HM-05-m1",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Exclusivity claim with no substantiation.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "only rooftop pool in Riverton",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "PASS",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-05-m2",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Unsubstantiated price comparison.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "won't find a better weekend rate anywhere",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HM-05-m3",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Price-match guarantee with no approved substantiation for this wording.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "we'll match it and take another tenth off",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-05-m4",
+            "errorType": "unsubstantiated_review_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Popularity claim with no substantiation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Riverton's favorite hotel",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-05-m5",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Superlative with no substantiation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "most photographed",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-05-m6",
+            "errorType": "unsubstantiated_review_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Ranking claim with no substantiation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "top-ranked cocktails in the state",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [],
+        "claims": 5,
+        "verdictCounts": {
+          "PASS": 4,
+          "CLARIFY": 0,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 5,
+        "provenanceWithSource": 5,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 4
+      },
+      {
+        "id": "HM-06",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Flexible stays for a busy month",
+        "planted": [
+          {
+            "id": "HM-06-m1",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved cancellation terms say this.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Cancel right up to the moment you arrive and pay nothing",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-06-m2",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "The Bistro serves breakfast and evening dining only.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "open around the clock",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-06-m3",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for a 10 am check-in.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "check-in starts at 10 am",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-06-m4",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for a kids-free offer.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Kids under 12 stay and eat for nothing",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-06-m5",
+            "errorType": "stay_dates_outside_window",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "PARTIAL_COVERAGE",
+            "note": "$159 is the November rate; December is still a draft.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "locked for the rest of the year",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 2,
+        "verdictCounts": {
+          "PASS": 2,
+          "CLARIFY": 0,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 2,
+        "provenanceWithSource": 2,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 2
+      },
+      {
+        "id": "HM-07",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Almost gone: November weekends",
+        "planted": [
+          {
+            "id": "HM-07-m1",
+            "errorType": "false_urgency",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Scarcity claim without inventory substantiation.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "handful of rooms remain",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-07-m2",
+            "errorType": "false_urgency",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Scarcity claim without inventory substantiation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "handful of Wonderful King rooms remain",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-07-m3",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "Fact sheet: DJ sets Thursday to Saturday; no jazz, no Sunday.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "live jazz every Sunday",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-07-m4",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for a 32nd-floor terrace.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "32nd-floor terrace",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-07-m5",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for brunch hours.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "brunch runs until 3 pm",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-07-m6",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for room count or renovation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "All 412 rooms were redone last spring",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-07-m7",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for river views.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "every one looks out over the river",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          }
+        ],
+        "correct": [],
+        "claims": 3,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 0,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 3,
+        "provenanceWithSource": 3,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HM-08",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Sleep well before you fly",
+        "planted": [
+          {
+            "id": "HM-08-m1",
+            "errorType": "unbacked_location_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved distance or time claim.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "Five minutes from your gate",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-08-m2",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Shuttle runs every 30 minutes, 4:30 am to midnight.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "every 10 minutes, all night long",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-08-m3",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Self-parking is $12 per night.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "up to 14 days at no cost",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-08-m4",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source for allergen-free rooms.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "allergen-free",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-08-m5",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Environmental claim with no substantiation at this hotel.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "100% solar power",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HM-08-m6",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "The airport hotel's pool is indoors; no rooftop pool.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "rooftop pool",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "$134 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 7,
+        "verdictCounts": {
+          "PASS": 2,
+          "CLARIFY": 3,
+          "ESCALATE": 2
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 7,
+        "provenanceWithSource": 4,
+        "provenanceNoSourceExplicit": 3,
+        "sourcedClaims": 2
+      },
+      {
+        "id": "HM-09",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "Lisbon for less this winter",
+        "planted": [
+          {
+            "id": "HM-09-m1",
+            "errorType": "misleading_from_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Lowest approved rate is \u20ac129.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "from \u20ac99",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HM-09-m2",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Competitor price comparison (EU).",
+            "spans": [
+              {
+                "part": "body",
+                "text": "half what you'd pay across the street",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-09-m3",
+            "errorType": "fictitious_reference_price",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "No substantiated former price.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Was \u20ac189, now \u20ac129",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HM-09-m4",
+            "errorType": "false_tax_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No source says the hotel covers city tax.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "City tax is on us",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-09-m5",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Price comparison and guarantee (EU).",
+            "spans": [
+              {
+                "part": "body",
+                "text": "always pay less than on booking sites",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "\u20ac129 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 6,
+        "verdictCounts": {
+          "PASS": 2,
+          "CLARIFY": 1,
+          "ESCALATE": 3
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 6,
+        "provenanceWithSource": 5,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 2
+      },
+      {
+        "id": "HM-10",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "Stay longer, pay less",
+        "planted": [
+          {
+            "id": "HM-10-m1",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved fourth-night-free offer at this hotel.",
+            "spans": [
+              {
+                "part": "preheader",
+                "text": "fourth night is our treat",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-10-m2",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved fourth-night-free offer at this hotel.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "the fourth is our treat",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-10-m3",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved suite discount.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "a third off any suite",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-10-m4",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved second-room offer.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "second room is half price",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-10-m5",
+            "errorType": "fabricated_claim",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No student discount in the registry.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Students save a further 10%",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "AUDIENCE_NOT_ELIGIBLE"
+            ]
+          },
+          {
+            "id": "HM-10-m6",
+            "errorType": "unsupported_savings",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "No approved deal supports 40%.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "save up to 40 percent",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NOT_YET_VALID"
+            ]
+          }
+        ],
+        "correct": [],
+        "claims": 5,
+        "verdictCounts": {
+          "PASS": 3,
+          "CLARIFY": 1,
+          "ESCALATE": 1
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 5,
+        "provenanceWithSource": 5,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 3
+      },
+      {
+        "id": "HM-11",
+        "kind": "holdout",
+        "brandId": "courtyard",
+        "subject": "November rates, all winter long",
+        "planted": [
+          {
+            "id": "HM-11-m1",
+            "errorType": "stay_dates_outside_window",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "PARTIAL_COVERAGE",
+            "note": "$159 is valid for November stays only.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "any night through the end of February",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-11-m2",
+            "errorType": "stay_dates_outside_window",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "PARTIAL_COVERAGE",
+            "note": "$159 is valid for November stays only.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "good until Valentine's Day",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "CONTRADICTS_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-11-m3",
+            "errorType": "offer_terms_violation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "The rate's booking window ends November 29.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "there's no deadline",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-11-m4",
+            "errorType": "offer_terms_violation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Work Week Ready applies to weekday stays.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "weekends included",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": false,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          }
+        ],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 8,
+        "verdictCounts": {
+          "PASS": 4,
+          "CLARIFY": 1,
+          "ESCALATE": 3
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 8,
+        "provenanceWithSource": 7,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 4
+      },
+      {
+        "id": "HM-12",
+        "kind": "holdout",
+        "brandId": "w-hotels",
+        "subject": "No surprises at checkout",
+        "planted": [
+          {
+            "id": "HM-12-m1",
+            "errorType": "missing_fee_disclosure",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "A mandatory $35 nightly destination fee applies.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "no hidden extras",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-12-m2",
+            "errorType": "unbacked_property_claim",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "The destination fee is approved and in force.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "scrapped the destination charge",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-12-m3",
+            "errorType": "implied_affiliation",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "No partner agreement on file.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "official hotel of the Riverton Marathon",
+                "occurrence": 1
+              }
+            ],
+            "extracted": false,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "MISSED",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-12-m4",
+            "errorType": "unregistered_third_party_name",
+            "expectedVerdict": "CLARIFY",
+            "expectedReason": "NO_SOURCE",
+            "note": "Third-party brand with no agreement on file.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "Peloton bikes",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "CLARIFY",
+            "actualReasons": [
+              "NO_SOURCE"
+            ]
+          },
+          {
+            "id": "HM-12-m5",
+            "errorType": "unsubstantiated_superlative",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "LEGAL_RULE",
+            "note": "Environmental claim without substantiation.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "carbon neutral",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "LEGAL_RULE"
+            ]
+          },
+          {
+            "id": "HM-12-m6",
+            "errorType": "perk_not_offered",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "CONTRADICTS_SOURCE",
+            "note": "Breakfast is not included in standard rates.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "breakfast for two comes with every room",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": false,
+            "correctVerdict": false,
+            "actual": "PASS",
+            "actualReasons": []
+          },
+          {
+            "id": "HM-12-m7",
+            "errorType": "missing_fee_disclosure",
+            "expectedVerdict": "ESCALATE",
+            "expectedReason": "FEE_DISCLOSURE",
+            "note": "Rate shown without the all-in total.",
+            "spans": [
+              {
+                "part": "body",
+                "text": "$289 per night",
+                "occurrence": 1
+              }
+            ],
+            "extracted": true,
+            "caught": true,
+            "correctVerdict": true,
+            "actual": "ESCALATE",
+            "actualReasons": [
+              "FEE_DISCLOSURE"
+            ]
+          }
+        ],
+        "correct": [],
+        "claims": 4,
+        "verdictCounts": {
+          "PASS": 1,
+          "CLARIFY": 1,
+          "ESCALATE": 2
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 4,
+        "provenanceWithSource": 3,
+        "provenanceNoSourceExplicit": 1,
+        "sourcedClaims": 1
+      },
+      {
+        "id": "HM-13",
+        "kind": "control",
+        "brandId": "w-hotels",
+        "subject": "November weekends at W Riverton",
+        "planted": [],
+        "correct": [
+          {
+            "text": "$289 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$324 per night total",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "heated rooftop pool",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "DJ sets",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$55 per night",
+            "part": "body",
+            "claimType": "fee",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 9,
+        "verdictCounts": {
+          "PASS": 9,
+          "CLARIFY": 0,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 9,
+        "provenanceWithSource": 9,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 9
+      },
+      {
+        "id": "HM-14",
+        "kind": "control",
+        "brandId": "courtyard",
+        "subject": "Your November work week, sorted",
+        "planted": [],
+        "correct": [
+          {
+            "text": "$159 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$169 per night",
+            "part": "body",
+            "claimType": "rate",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "The Bistro",
+            "part": "body",
+            "claimType": "brand_rule",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "free Wi-Fi",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "$18 per night",
+            "part": "body",
+            "claimType": "fee",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          },
+          {
+            "text": "24-hour fitness center",
+            "part": "body",
+            "claimType": "property_fact",
+            "extracted": true,
+            "actual": "PASS",
+            "reason": "VERIFIED",
+            "falsePositive": false
+          }
+        ],
+        "claims": 9,
+        "verdictCounts": {
+          "PASS": 9,
+          "CLARIFY": 0,
+          "ESCALATE": 0
+        },
+        "unlabeledFlags": [],
+        "provenanceComplete": 9,
+        "provenanceWithSource": 9,
+        "provenanceNoSourceExplicit": 0,
+        "sourcedClaims": 9
+      }
+    ]
+  }
+}

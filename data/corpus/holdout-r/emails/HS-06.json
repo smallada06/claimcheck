@@ -1,0 +1,29 @@
+{
+  "id": "HS-06",
+  "kind": "control",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter at W Riverton",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-11-29"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Three months of reasons to come back",
+    "preheader": "November from $324 a night, January from $294, both with the destination fee in.",
+    "body": "NOVEMBER. Wonderful Kings start at $324 a night, which is the $289 room rate plus the $35 destination fee, before taxes. The Spectacular Suite comes in at $684 all in.\n\nDECEMBER. Studio Noir holds the DJ residency in the W Lounge through New Year's Eve, Thursday to Saturday from 9 pm. On Saturdays until December 19, Winter WET Deck Sessions heat up the pool with live sets and a welcome cocktail for every hotel guest.\n\nJANUARY. Wonderful Kings drop to $294 a night all in. Spectacular Suites, $624.\n\nALWAYS. Two-for-one house cocktails, 5 to 7 daily. The heated rooftop pool, every month of the year. City bikes, free, 8 am to 8 pm. The waterfront is a one-minute walk; the convention center, eighteen. Every room and suite redone in April.\n\nBath amenities by Maison Verde. Dogs welcome for a one-time $150 fee.\n\nPlan it: https://w-hotels.example/riverton\nBook: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

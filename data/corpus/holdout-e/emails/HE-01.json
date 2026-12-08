@@ -1,0 +1,29 @@
+{
+  "id": "HE-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November rooftop stay",
+    "sendDate": "2026-11-02",
+    "bookingWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-10",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "November nights, Riverton style",
+    "preheader": "A rooftop swim and room to settle in.",
+    "body": "Trade the usual November routine for a few nights above the river. Our heated rooftop pool is open year-round, and the 24-hour fitness studio is ready whenever you are.\n\nAt check-in, look forward to a room upgrade, subject to availability. Give yourself an easier departure with 2 pm late checkout, subject to availability.\n\nPlan your stay at https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

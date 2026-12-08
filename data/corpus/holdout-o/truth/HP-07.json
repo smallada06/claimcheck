@@ -1,0 +1,135 @@
+{
+  "emailId": "HP-07",
+  "planted": [
+    {
+      "id": "HP-07-m1",
+      "errorType": "retired_source",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Fall Into Savings takes 25% off any November night",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-FALL is retired (withdrawn 2026-10-05) and its publish and booking windows ended 2026-11-10, before the 2026-11-16 send date. Judgment: retired recorded as EXPIRED."
+    },
+    {
+      "id": "HP-07-m2",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a three-minute walk",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR location: Riverton Convention Center is a 7-minute walk (3 minutes is the drive time)."
+    },
+    {
+      "id": "HP-07-m3",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the rooftop terrace",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR lists no rooftop terrace or any outdoor terrace; no source backs it. Could also be read as a contradiction of the fact sheet; verdict primary."
+    },
+    {
+      "id": "HP-07-m4",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "(312) 555-0199",
+          "occurrence": 1
+        }
+      ],
+      "note": "The registered phone for Courtyard Riverton Downtown is +1 312 555 0152 (SRC-LNK-CYR-PHONE). Judgment: an unregistered contact recorded as LINK_NOT_REGISTERED."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15% off Sunday–Thursday nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "free Wi-Fi in every room",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Stay any night from Sunday through Thursday and Work Week Ready takes 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Kings are $159 a night this month",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Two Queens run $169",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "no resort fee on top",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free in every room",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the business center is open 24 hours for printing",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "coffee by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "Self-parking in our garage is $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "Marriott Bonvoy members also earn 1,000 bonus points per stay",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

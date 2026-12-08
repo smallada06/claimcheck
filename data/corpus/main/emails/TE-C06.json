@@ -1,0 +1,26 @@
+{
+  "id": "TE-C06",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Weekday rates",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Weeknight rates you can plan around",
+    "preheader": "Weekday King rooms for $179 a night.",
+    "body": "Keep your travel budget on track. Book our fall weekday rate: King rooms for $179 a night, Sunday through Thursday.\n\nNeed something at 2 am? Our Whatever/Whenever service has you covered.\n\nStay connected with free Wi-Fi, and grab dinner at The Bistro.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

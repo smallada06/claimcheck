@@ -1,0 +1,29 @@
+{
+  "id": "HQ-16",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "European leisure travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter City Break",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2027-02-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-17",
+      "end": "2027-02-28"
+    }
+  },
+  "email": {
+    "subject": "Lisbon in winter, a little more slowly",
+    "preheader": "15% off when you stay two nights or longer.",
+    "body": "There's a particular pleasure in Lisbon out of season: fewer queues, long lunches, and trams with room to sit.\n\nOur Winter City Break takes 15% off any stay of two nights or more, through to the end of February. Book by 15 Feb.\n\nKings are €129 a night and Superior Twins €145 through December. Prices include VAT, and there's no city tax to settle on arrival. We don't add a resort fee.\n\nFrom our door it's a 5-minute walk to the heart of the city, and Lisbon Airport is about 20 minutes away by car.\n\nGuests rate us 4.7 out of 5. Come and see for yourself: join a tile workshop with Casa Azul, keep up your routine in the fitness room (open 06:00 to 23:00), or simply let Mobile Key take you straight to your room.\n\nUnderground parking is available at €15 per night, and Wi-Fi costs nothing anywhere in the hotel.\n\nSee the offer: https://courtyard.example/lisbon-sample/offers/winter-city-break\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

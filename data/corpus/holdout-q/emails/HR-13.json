@@ -1,0 +1,29 @@
+{
+  "id": "HR-13",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Holiday road-trippers and pet owners",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Pet-friendly December stays",
+    "sendDate": "2026-11-23",
+    "bookingWindow": {
+      "start": "2026-11-23",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-02",
+      "end": "2026-12-23"
+    }
+  },
+  "email": {
+    "subject": "Yes, the dog can come",
+    "preheader": "Pets stay with you here for a $75 cleaning fee.",
+    "body": "Road-tripping through Riverton for the holidays? Bring everyone, including the one with four legs. One $75 cleaning fee covers the whole stay, not each night.\n\nDecember rooms run $124 for a King and $134 for Two Queens, per night, plus taxes. Outdoor parking is $12 a night, and EV drivers get six charging stations, paid by use.\n\nWhile someone walks the dog, someone else can swim: the indoor heated pool is open until midnight. Morning classes by Lumen Fitness run in the gym on weekends, and the fitness center itself never closes.\n\nHungry at 2 am? The Market sells snacks around the clock. Breakfast at The Bistro is available to buy each morning, Wi-Fi is free, and Mobile Key lets you skip the desk. The 24-hour business center prints boarding passes.\n\nFlying out after? The free shuttle reaches the terminal in about five minutes.\n\nRoad-trip checklist: https://riverton-roadtrips.example/courtyard-airport\nQuestions: riverton.airport@courtyard.example\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

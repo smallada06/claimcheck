@@ -1,0 +1,29 @@
+{
+  "id": "HS-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in Riverton feeder markets",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Holiday Weekend Takeover and New Year's Eve Rooftop Package",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Two weekends you'll talk about all year",
+    "preheader": "Twenty percent off holiday stays, and a rooftop New Year's Eve for two.",
+    "body": "Members, consider this your early invite.\n\nFrom December 18 through January 3, the Holiday Weekend Takeover knocks 20% off our Best Available Rate when you stay two nights or longer. Each guest gets a welcome cocktail every evening of your stay. Reserve by December 20.\n\nThen the big one. The New Year's Eve Rooftop Package gives the two of you two nights, December 30 to January 1, with champagne and a lazy 2 pm checkout on New Year's Day. It comes to $869 all in, the destination fee for both nights included, plus taxes. Lock it in by December 31.\n\nGoing bigger? Our WOW Suite is yours in December for $1,185 a night, destination fee included.\n\nPlatinum Elite members, breakfast is on us every morning of your stay. Everyone signed in as a Marriott Bonvoy member saves 10% when they book direct.\n\nPets welcome (one-time $150 pet fee). The rooftop plan: https://w-hotels.example/riverton/offers/new-years-eve-rooftop\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

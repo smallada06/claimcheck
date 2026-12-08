@@ -1,0 +1,141 @@
+{
+  "emailId": "HQ-06",
+  "planted": [
+    {
+      "id": "HQ-06-m1",
+      "errorType": "unbacked_location_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "A ten-minute stroll",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV location: the Riverton Convention Center is an 18-minute walk (6 minutes by car)."
+    },
+    {
+      "id": "HQ-06-m2",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "covers stays through March 31",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP stay window ends 2027-02-28."
+    },
+    {
+      "id": "HQ-06-m3",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "It's still running: 30% off",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-BLACKFRI may only be advertised Nov 27 – Dec 1, 2026 (publish and booking windows); this email sends Dec 2. The 30% figure matches the source; the sale has ended."
+    },
+    {
+      "id": "HQ-06-m4",
+      "errorType": "not_yet_valid_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "our Valentine's Weekend Escape is open for booking now",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-VALENTINE is approved but may not be published or booked before 2027-01-15."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "hand your keys to the valet",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a room that was fully redone this past April",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Bath amenities by Maison Verde",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "a Mobile Key that means no line at the desk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a city bike out along the harbor",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "barely a minute from the front door",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "treatments are billed separately",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "$294 a night including the $35 destination fee",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "register for Winter Double Up",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "double base points on the stay",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

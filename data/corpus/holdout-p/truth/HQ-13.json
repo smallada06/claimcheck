@@ -1,0 +1,171 @@
+{
+  "emailId": "HQ-13",
+  "planted": [
+    {
+      "id": "HQ-13-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "fully refundable up to 48 hours before arrival",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-ADVANCE conditions: prepaid and non-refundable (refundable false). 'Prepaid' in the same sentence is true."
+    },
+    {
+      "id": "HQ-13-m2",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$114 per night in January",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-CYA-KING-2701: January 2027 King is $119. The December $124 in the same sentence is true."
+    },
+    {
+      "id": "HQ-13-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "and stay free of charge",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYA (pet_friendly) and SRC-FEE-CYA-PET: pets welcome with a $75 cleaning fee per stay. 'Pets are welcome' is true."
+    },
+    {
+      "id": "HQ-13-m4",
+      "errorType": "unsubstantiated_superlative",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "eco-friendly in every respect",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-GREEN: general environmental claims need specific substantiation. SRC-LEG-SUBST-CYA-LEED backs 'LEED Silver' only (true, same sentence), explicitly not general eco-friendly claims."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "save 15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "reserve 14 days out",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Reserve 14 or more days before arrival",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "receive 15% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Rates are prepaid",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book directly while signed in to your account",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "save 10%",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "$124 per night in December",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "before taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "There is no mandatory destination or resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "a five-minute drive from Riverton International Airport",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "an indoor heated pool open 6 am to 10 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a whirlpool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "four meeting rooms accommodating up to 120 guests",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "six EV charging stations, charged by usage",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Pets are welcome",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "LEED Silver certified",
+      "occurrence": 1,
+      "claimType": "legal_rule"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/offers/advance-purchase",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

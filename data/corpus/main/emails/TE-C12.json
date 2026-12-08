@@ -1,0 +1,26 @@
+{
+  "id": "TE-C12",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Business base",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Your home base for November business travel",
+    "preheader": "Meeting rooms, free Wi-Fi and a great rate.",
+    "body": "Make Courtyard Riverton Downtown your home base this November — the #1 hotel for business travelers in Riverton.\n\nBook three nights and get a $25 dining credit to use at The Bistro.\n\nKing rooms start at $159 per night, with free Wi-Fi in every room and meeting rooms for up to 60 guests.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

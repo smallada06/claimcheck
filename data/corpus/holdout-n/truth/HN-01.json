@@ -1,0 +1,91 @@
+{
+  "emailId": "HN-01",
+  "planted": [
+    {
+      "id": "HN-01-m1",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "by December 22",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-HOLIDAY booking window ends 2026-12-20 (campaign booking window also ends 2026-12-20); a December 22 booking deadline is outside the offer's booking window."
+    },
+    {
+      "id": "HN-01-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "every night of the week",
+          "occurrence": 1
+        }
+      ],
+      "note": "Overstatement of a real amenity: SRC-FACT-WRV live_dj says DJ sets in the W Lounge run Thursday–Saturday from 9 pm, not nightly."
+    },
+    {
+      "id": "HN-01-m3",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Valet's on the house all weekend",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-WRV valet is charged ($55 per night) and SRC-FEE-WRV-VALET lists valet parking as an optional $55/night fee; the Holiday Weekend Takeover includes only a welcome drink."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "20% off",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a fifth off your rate",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "when you stay two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a cocktail in your hand the moment you walk in",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The fitness studio never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/offers/holiday-weekend-takeover",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

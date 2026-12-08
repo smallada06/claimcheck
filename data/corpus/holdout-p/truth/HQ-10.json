@@ -1,0 +1,165 @@
+{
+  "emailId": "HQ-10",
+  "planted": [
+    {
+      "id": "HQ-10-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Thursday",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-WEEKEND conditions: Friday or Saturday arrivals only. The two-night minimum, breakfast and 1 pm checkout in the same sentence are true."
+    },
+    {
+      "id": "HQ-10-m2",
+      "errorType": "not_yet_valid_rate",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_YET_VALID",
+      "spans": [
+        {
+          "part": "body",
+          "text": "February Kings drop to $129",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RATE-CYR-KING-2702 ($129, February 2027) is approved but its publish and booking windows open 2026-12-15; the email sends 2026-12-03."
+    },
+    {
+      "id": "HQ-10-m3",
+      "errorType": "not_participating",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NOT_PARTICIPATING",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Members can register for Winter Double Up and earn double points on weekend stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "CMP-WINTER-DOUBLE-UP (SRC-LOY-ENT-DOUBLEUP): Courtyard Riverton Downtown declined (OPT-DOUBLEUP-CYR)."
+    },
+    {
+      "id": "HQ-10-m4",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "(312) 555-0199",
+          "occurrence": 1
+        }
+      ],
+      "note": "The registered Downtown phone is SRC-LNK-CYR-PHONE (+1 312 555 0152); 555-0199 is not in INV-LINKS."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Weekend Recharge",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "subject",
+      "text": "a 1 pm checkout",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "breakfast for two",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "starting January 8",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stay two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "breakfast for two at The Bistro each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "1 pm late checkout",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "January Kings are $139 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "free self-parking on stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "through January 31",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Four EV charging stations in the garage, billed by use",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "A 24-hour fitness center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Coffee by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "January 8 to March 28",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "book by March 12",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

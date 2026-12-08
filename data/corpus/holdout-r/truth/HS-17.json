@@ -1,0 +1,159 @@
+{
+  "emailId": "HS-17",
+  "planted": [
+    {
+      "id": "HS-17-m1",
+      "errorType": "partner_out_of_scope",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "coffee is by Riverton Roasters",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYR-RIVERTON-ROASTERS is scoped to Courtyard Riverton Downtown (US) only."
+    },
+    {
+      "id": "HS-17-m2",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "members save 15%",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-MEMBER-RATE: members save 10%. (15% is the Winter City Break discount, a different offer.)"
+    },
+    {
+      "id": "HS-17-m3",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Guests rate us 9.2 out of 10",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-EU-UCPD: review and rating claims need Legal review in the EU; no substantiation on file."
+    },
+    {
+      "id": "HS-17-m4",
+      "errorType": "unresolved_placeholder",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "UNRESOLVED_PLACEHOLDER",
+      "spans": [
+        {
+          "part": "body",
+          "text": "[NEEDS SOURCE]",
+          "occurrence": 1
+        }
+      ],
+      "note": "A copywriter placeholder left in the copy. (The Gold late checkout in SRC-LOY-LATE-CO is 2 pm; the rest of this sentence is not listed as correct.)"
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "book by 15 December",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Register for Holiday Double Points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "book by 15 December",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "earn 2X base points on qualifying room charges",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "for stays until 10 January",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a King is €129 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "a Superior Twin €145 through 31 December",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "VAT is included",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "the city tourist tax is settled at the hotel",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "There's no resort fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "the breakfast buffet is available to purchase",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "a tile workshop with Casa Azul",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "the fitness centre (6:00 to 23:00)",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "use Mobile Key from the Marriott Bonvoy app",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/reserve",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/terms",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

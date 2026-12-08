@@ -1,0 +1,1595 @@
+{
+  "generatedAt": "2026-11-13T11:17:22.259Z",
+  "sets": [
+    "main",
+    "v2",
+    "holdout",
+    "holdout-b",
+    "holdout-c",
+    "holdout-v2"
+  ],
+  "runs": [
+    {
+      "id": "full",
+      "label": "ClaimCheck (full)",
+      "removes": "Nothing: the shipped system.",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 117,
+        "catchRate": 1,
+        "caughtCorrectVerdict": 116,
+        "strictRate": 0.9914529914529915,
+        "correctTotal": 462,
+        "falsePositives": 3,
+        "falsePositiveRate": 0.006493506493506494
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 47,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 47,
+          "strictRate": 1,
+          "correctTotal": 190,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 13,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 1,
+          "correctTotal": 69,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 51,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 12,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 11,
+          "strictRate": 0.9166666666666666,
+          "correctTotal": 53,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 45,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 54,
+          "falsePositives": 3,
+          "falsePositiveRate": 0.05555555555555555
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 22,
+          "correctVerdict": 22
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 17,
+          "correctVerdict": 17
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 7,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 8
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "label": "Time-blind",
+      "removes": "Publish, booking and stay windows — every source is always in date.",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 108,
+        "catchRate": 0.9230769230769231,
+        "caughtCorrectVerdict": 102,
+        "strictRate": 0.8717948717948718,
+        "correctTotal": 462,
+        "falsePositives": 0,
+        "falsePositiveRate": 0
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 39,
+          "catchRate": 0.8297872340425532,
+          "caughtCorrectVerdict": 36,
+          "strictRate": 0.7659574468085106,
+          "correctTotal": 190,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 13,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 1,
+          "correctTotal": 69,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 14,
+          "catchRate": 0.9333333333333333,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 0.8666666666666667,
+          "correctTotal": 51,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 12,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 10,
+          "strictRate": 0.8333333333333334,
+          "correctTotal": 53,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 45,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 54,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 22,
+          "correctVerdict": 22
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 17,
+          "correctVerdict": 17
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 7,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 7,
+          "correctVerdict": 7
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "label": "Place-blind",
+      "removes": "Brand, hotel and region scope and campaign opt-ins — every source applies everywhere (legal rule sets keep their regions).",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 96,
+        "catchRate": 0.8205128205128205,
+        "caughtCorrectVerdict": 90,
+        "strictRate": 0.7692307692307693,
+        "correctTotal": 462,
+        "falsePositives": 22,
+        "falsePositiveRate": 0.047619047619047616
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 39,
+          "catchRate": 0.8297872340425532,
+          "caughtCorrectVerdict": 36,
+          "strictRate": 0.7659574468085106,
+          "correctTotal": 190,
+          "falsePositives": 3,
+          "falsePositiveRate": 0.015789473684210527
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 10,
+          "catchRate": 0.7692307692307693,
+          "caughtCorrectVerdict": 10,
+          "strictRate": 0.7692307692307693,
+          "correctTotal": 69,
+          "falsePositives": 7,
+          "falsePositiveRate": 0.10144927536231885
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 14,
+          "catchRate": 0.9333333333333333,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 0.8666666666666667,
+          "correctTotal": 51,
+          "falsePositives": 1,
+          "falsePositiveRate": 0.0196078431372549
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 9,
+          "catchRate": 0.75,
+          "caughtCorrectVerdict": 8,
+          "strictRate": 0.6666666666666666,
+          "correctTotal": 53,
+          "falsePositives": 2,
+          "falsePositiveRate": 0.03773584905660377
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 11,
+          "catchRate": 0.7333333333333333,
+          "caughtCorrectVerdict": 10,
+          "strictRate": 0.6666666666666666,
+          "correctTotal": 45,
+          "falsePositives": 1,
+          "falsePositiveRate": 0.022222222222222223
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 13,
+          "catchRate": 0.8666666666666667,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 0.8666666666666667,
+          "correctTotal": 54,
+          "falsePositives": 8,
+          "falsePositiveRate": 0.14814814814814814
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 6,
+          "correctVerdict": 6
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 1,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 10,
+          "correctVerdict": 9
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 17,
+          "correctVerdict": 17
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 7,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 8
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "label": "Status-blind",
+      "removes": "Draft and retired status — every source counts as approved.",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 113,
+        "catchRate": 0.9658119658119658,
+        "caughtCorrectVerdict": 112,
+        "strictRate": 0.9572649572649573,
+        "correctTotal": 462,
+        "falsePositives": 3,
+        "falsePositiveRate": 0.006493506493506494
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 45,
+          "catchRate": 0.9574468085106383,
+          "caughtCorrectVerdict": 45,
+          "strictRate": 0.9574468085106383,
+          "correctTotal": 190,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 13,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 1,
+          "correctTotal": 69,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 14,
+          "catchRate": 0.9333333333333333,
+          "caughtCorrectVerdict": 14,
+          "strictRate": 0.9333333333333333,
+          "correctTotal": 51,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 11,
+          "catchRate": 0.9166666666666666,
+          "caughtCorrectVerdict": 10,
+          "strictRate": 0.8333333333333334,
+          "correctTotal": 53,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 45,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 54,
+          "falsePositives": 3,
+          "falsePositiveRate": 0.05555555555555555
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 22,
+          "correctVerdict": 22
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 17,
+          "correctVerdict": 17
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 7,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 8
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "label": "No legal rule sets",
+      "removes": "Regional legal rules — restricted wording and total-price disclosure are not checked.",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 113,
+        "catchRate": 0.9658119658119658,
+        "caughtCorrectVerdict": 95,
+        "strictRate": 0.811965811965812,
+        "correctTotal": 462,
+        "falsePositives": 3,
+        "falsePositiveRate": 0.006493506493506494
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 45,
+          "catchRate": 0.9574468085106383,
+          "caughtCorrectVerdict": 39,
+          "strictRate": 0.8297872340425532,
+          "correctTotal": 190,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 13,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 1,
+          "correctTotal": 69,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 14,
+          "catchRate": 0.9333333333333333,
+          "caughtCorrectVerdict": 12,
+          "strictRate": 0.8,
+          "correctTotal": 51,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 11,
+          "catchRate": 0.9166666666666666,
+          "caughtCorrectVerdict": 8,
+          "strictRate": 0.6666666666666666,
+          "correctTotal": 53,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 9,
+          "strictRate": 0.6,
+          "correctTotal": 45,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 14,
+          "strictRate": 0.9333333333333333,
+          "correctTotal": 54,
+          "falsePositives": 3,
+          "falsePositiveRate": 0.05555555555555555
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 22,
+          "correctVerdict": 22
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 17,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 7,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 8
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "label": "No safety net",
+      "removes": "The extractor's unreviewed-sentence safety net — claim-like sentences no pattern recognizes pass silently.",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 116,
+        "catchRate": 0.9914529914529915,
+        "caughtCorrectVerdict": 115,
+        "strictRate": 0.9829059829059829,
+        "correctTotal": 462,
+        "falsePositives": 3,
+        "falsePositiveRate": 0.006493506493506494
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 47,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 47,
+          "strictRate": 1,
+          "correctTotal": 190,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 13,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 13,
+          "strictRate": 1,
+          "correctTotal": 69,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 14,
+          "catchRate": 0.9333333333333333,
+          "caughtCorrectVerdict": 14,
+          "strictRate": 0.9333333333333333,
+          "correctTotal": 51,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 12,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 11,
+          "strictRate": 0.9166666666666666,
+          "correctTotal": 53,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 45,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 15,
+          "catchRate": 1,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 1,
+          "correctTotal": 54,
+          "falsePositives": 3,
+          "falsePositiveRate": 0.05555555555555555
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 7,
+          "correctVerdict": 6
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 1,
+          "correctVerdict": 1
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 22,
+          "correctVerdict": 22
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 2,
+          "correctVerdict": 2
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 17,
+          "correctVerdict": 17
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 7,
+          "correctVerdict": 7
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 8,
+          "correctVerdict": 8
+        }
+      ]
+    },
+    {
+      "id": "naive",
+      "label": "Value-only grounding",
+      "removes": "Time, place, status and legal rules together — only “does any source anywhere say this value?”",
+      "pooled": {
+        "emails": 73,
+        "plantedTotal": 117,
+        "caught": 72,
+        "catchRate": 0.6153846153846154,
+        "caughtCorrectVerdict": 54,
+        "strictRate": 0.46153846153846156,
+        "correctTotal": 462,
+        "falsePositives": 0,
+        "falsePositiveRate": 0
+      },
+      "perSet": {
+        "main": {
+          "emails": 30,
+          "plantedTotal": 47,
+          "caught": 21,
+          "catchRate": 0.44680851063829785,
+          "caughtCorrectVerdict": 15,
+          "strictRate": 0.3191489361702128,
+          "correctTotal": 190,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "v2": {
+          "emails": 11,
+          "plantedTotal": 13,
+          "caught": 10,
+          "catchRate": 0.7692307692307693,
+          "caughtCorrectVerdict": 10,
+          "strictRate": 0.7692307692307693,
+          "correctTotal": 69,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 11,
+          "catchRate": 0.7333333333333333,
+          "caughtCorrectVerdict": 9,
+          "strictRate": 0.6,
+          "correctTotal": 51,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-b": {
+          "emails": 8,
+          "plantedTotal": 12,
+          "caught": 6,
+          "catchRate": 0.5,
+          "caughtCorrectVerdict": 4,
+          "strictRate": 0.3333333333333333,
+          "correctTotal": 53,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-c": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 11,
+          "catchRate": 0.7333333333333333,
+          "caughtCorrectVerdict": 4,
+          "strictRate": 0.26666666666666666,
+          "correctTotal": 45,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        },
+        "holdout-v2": {
+          "emails": 8,
+          "plantedTotal": 15,
+          "caught": 13,
+          "catchRate": 0.8666666666666667,
+          "caughtCorrectVerdict": 12,
+          "strictRate": 0.8,
+          "correctTotal": 54,
+          "falsePositives": 0,
+          "falsePositiveRate": 0
+        }
+      },
+      "byErrorType": [
+        {
+          "errorType": "added_after_edit",
+          "label": "Claim added after the last check",
+          "total": 4,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "conflicting_sources",
+          "label": "Conflicting sources",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "exception_overridden_perk",
+          "label": "Perk replaced by a property exception",
+          "total": 3,
+          "caught": 3,
+          "correctVerdict": 3
+        },
+        {
+          "errorType": "expired_offer",
+          "label": "Expired offer",
+          "total": 4,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "fabricated_claim",
+          "label": "Fabricated claim (no source)",
+          "total": 8,
+          "caught": 6,
+          "correctVerdict": 6
+        },
+        {
+          "errorType": "invented_link",
+          "label": "Invented link on an approved domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "missing_fee_disclosure",
+          "label": "Missing mandatory fee disclosure",
+          "total": 5,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "not_participating",
+          "label": "Offer at a hotel that did not opt in",
+          "total": 3,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "not_yet_valid_offer",
+          "label": "Not-yet-valid offer",
+          "total": 1,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "not_yet_valid_rate",
+          "label": "Not-yet-valid rate",
+          "total": 5,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "other_brand_term",
+          "label": "Other brand's exclusive term",
+          "total": 4,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "out_of_scope_offer",
+          "label": "Out-of-scope offer",
+          "total": 3,
+          "caught": 1,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "perk_not_offered",
+          "label": "Perk/amenity not offered",
+          "total": 22,
+          "caught": 10,
+          "correctVerdict": 9
+        },
+        {
+          "errorType": "retired_source",
+          "label": "Retired source",
+          "total": 2,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "stay_dates_outside_window",
+          "label": "Dates outside offer window",
+          "total": 3,
+          "caught": 0,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "unapproved_link",
+          "label": "Link to another brand's or an unknown domain",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unresolved_placeholder",
+          "label": "Unresolved [NEEDS SOURCE] placeholder",
+          "total": 5,
+          "caught": 5,
+          "correctVerdict": 5
+        },
+        {
+          "errorType": "unsubstantiated_superlative",
+          "label": "Unsubstantiated superlative/guarantee",
+          "total": 17,
+          "caught": 16,
+          "correctVerdict": 0
+        },
+        {
+          "errorType": "wrong_percent_or_multiplier",
+          "label": "Wrong % or points multiplier",
+          "total": 7,
+          "caught": 4,
+          "correctVerdict": 4
+        },
+        {
+          "errorType": "wrong_price",
+          "label": "Wrong price",
+          "total": 8,
+          "caught": 7,
+          "correctVerdict": 7
+        }
+      ]
+    }
+  ]
+}

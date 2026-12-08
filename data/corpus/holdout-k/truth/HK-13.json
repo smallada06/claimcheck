@@ -1,0 +1,65 @@
+{
+  "emailId": "HK-13",
+  "planted": [
+    {
+      "id": "HK-13-m1",
+      "errorType": "fictitious_reference_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Was €159",
+          "occurrence": 1
+        }
+      ],
+      "note": "In the EU an announced price reduction must show the prior 30-day lowest price, and former prices need Legal review (SRC-LEG-EU-REFPRICE)."
+    },
+    {
+      "id": "HK-13-m2",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Offer ends Sunday",
+          "occurrence": 1
+        }
+      ],
+      "note": "Sent Tuesday Oct 20; Winter City Break (SRC-OFF-CYL-WINTER) stays bookable until Feb 15, 2027, not only until Sunday Oct 25."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Winter City Break",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stays of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "€129 per night",
+      "occurrence": 2,
+      "claimType": "rate"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "HQ-06",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Winter Double Up",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Picture your January weekend at W Riverton",
+    "preheader": "A short story about a long weekend, with double points at the end.",
+    "body": "Friday, 6 pm. You roll in off the highway, hand your keys to the valet, and the elevator opens on a room that was fully redone this past April.\n\nSaturday starts slow. Bath amenities by Maison Verde, a Mobile Key that means no line at the desk, and a city bike out along the harbor, which is barely a minute from the front door. Your meeting at the Riverton Convention Center? A ten-minute stroll.\n\nBy evening the spa is calling (treatments are billed separately, but worth it). Back upstairs, your Wonderful King came in at $294 a night including the $35 destination fee, plus taxes.\n\nSunday, you register for Winter Double Up and collect double base points on the stay. Even better, Winter Double Up covers stays through March 31.\n\nMissed our Black Friday Flash Sale? It's still running: 30% off.\n\nAnd save the date: our Valentine's Weekend Escape is open for booking now.\n\nRegister here: https://bonvoy.example/promotions/winter-double-up\nBook your weekend: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

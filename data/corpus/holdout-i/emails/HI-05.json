@@ -1,0 +1,29 @@
+{
+  "id": "HI-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "New Year takeover and DJ residency",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-28",
+      "end": "2027-01-05"
+    }
+  },
+  "email": {
+    "subject": "New Year nights at W Riverton",
+    "preheader": "Rooftop energy, design, and live beats into the new year.",
+    "body": "Turn up your New Year celebration above Riverton harbor. Arrive between December 28 and January 5 for late-night music, cocktails, and city lights.\n\nW Riverton is thrilled to serve as the official hotel partner of Studio Noir, bringing you an exclusive DJ residency by Studio Noir at the W Lounge throughout your stay. Ease into awards season with curated cocktails, recharge with bath amenities by Maison Verde in every guest room, and take a dip in our heated rooftop pool.\n\nPlan your holiday escape: https://w-hotels.example/riverton/book\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

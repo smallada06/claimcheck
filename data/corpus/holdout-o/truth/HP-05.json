@@ -1,0 +1,105 @@
+{
+  "emailId": "HP-05",
+  "planted": [
+    {
+      "id": "HP-05-m1",
+      "errorType": "wrong_percent_or_multiplier",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "triples your base points",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP is 2X base points (W Riverton opted in, OPT-DOUBLEUP-WRV). Note the 3X value exists only in the draft SRC-LOY-W-3X-DRAFT, which does not back it."
+    },
+    {
+      "id": "HP-05-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "a 4 pm late checkout",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-LATE-4PM is Platinum Elite and above; the campaign segment is Gold Elite and above (SRC-LOY-LATE-CO gives Gold 2 pm). 'Your tier' promises it to Gold members."
+    },
+    {
+      "id": "HP-05-m3",
+      "errorType": "exception_overridden_perk",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "EXCEPTION_ACTIVE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Platinum Elite members and above wake up to complimentary breakfast",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-PLAT-BREAKFAST is replaced at W Riverton by SRC-EXC-WRV-PLAT-BREAKFAST ($20 F&B credit per night during the restaurant renovation; stay window 2026-11-01 to 2027-01-31 covers these January stays)."
+    },
+    {
+      "id": "HP-05-m4",
+      "errorType": "expired_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the Black Friday Flash Sale still takes 30% off January stays",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-WRV-BLACKFRI may only be advertised (and booked) Nov 27 – Dec 1, 2026; send date is Dec 2. The 30% value is right, the timing is not."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "your room gets an upgrade at check-in when one is free",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a welcome gift of bonus points is waiting when you arrive",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Gold members also collect a 25% bonus on base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "a Wonderful King is $259 a night in January, $294 with the $35 destination fee, plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "The Spectacular Suite is $589 a night, or $624 with the destination fee, plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/elite-benefits",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

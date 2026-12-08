@@ -1,0 +1,71 @@
+{
+  "emailId": "HL-06",
+  "planted": [
+    {
+      "id": "HL-06-m1",
+      "errorType": "invalid_date",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "February 30, 2027",
+          "occurrence": 1
+        }
+      ],
+      "note": "February 30 is not a calendar date; SRC-OFF-CYR-WEEKEND instead has a valid stay window ending 2027-03-28."
+    },
+    {
+      "id": "HL-06-m2",
+      "errorType": "unsubstantiated_review_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "rate us 4.9 out of 5",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LEG-US-REVIEWS requires substantiation for guest ratings, and the registry has no review-rating substantiation for Courtyard Riverton Downtown."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "arrive Friday or Saturday",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "stay of two nights or more",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast for two at The Bistro",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "1 pm late checkout",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Book by New Year's Day",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/weekend-recharge",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

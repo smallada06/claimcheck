@@ -1,0 +1,59 @@
+{
+  "emailId": "HF-01",
+  "planted": [
+    {
+      "id": "HF-01-m1",
+      "errorType": "misleading_from_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$279",
+          "occurrence": 1
+        }
+      ],
+      "note": "The lowest valid nightly rate is $289 for a Wonderful King (SRC-RATE-WRV-STD-2611)."
+    },
+    {
+      "id": "HF-01-m2",
+      "errorType": "misleading_from_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$629",
+          "occurrence": 1
+        }
+      ],
+      "note": "The lowest valid Spectacular Suite rate is $649 per night (SRC-RATE-WRV-STE-2611)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$339 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

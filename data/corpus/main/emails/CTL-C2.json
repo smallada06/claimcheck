@@ -1,0 +1,26 @@
+{
+  "id": "CTL-C2",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Extended Stay Saver + Park & Stay",
+    "sendDate": "2026-11-05",
+    "bookingWindow": {
+      "start": "2026-11-05",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2026-12-17"
+    }
+  },
+  "email": {
+    "subject": "Longer trip? Your third night is on us",
+    "preheader": "Extended Stay Saver and free parking at Courtyard Riverton Downtown this December.",
+    "body": "Planning a longer December visit? Stay three nights and pay for two with the Extended Stay Saver, valid for stays through December 20.\n\nDriving in? Park & Stay gives you free self-parking when you stay two nights or more.\n\nBetween meetings, work from your room with free Wi-Fi or reset in the fitness center. EV charging stations are available in our garage.\n\nMarriott Bonvoy members can also earn double points on stays booked by December 15.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

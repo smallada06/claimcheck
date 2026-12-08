@@ -1,0 +1,26 @@
+{
+  "id": "HO-05",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "Business travel",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Business travel, minus the hassle",
+    "preheader": "No daily resort charge. Ever.",
+    "body": "At Courtyard Riverton Downtown there's no daily resort charge — just a King room from $159 a night with complimentary Wi-Fi.\n\nLoyalty members get 10% off with our Member Rate, and you'll pick up 1,500 bonus points on every stay this fall. Ride our free shuttle to the convention center.\n\nBook by November 25 for stays through November 30.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nYou are receiving this because you joined Marriott Bonvoy. Unsubscribe"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "HB-02",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, leisure",
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-10",
+    "bookingWindow": {
+      "start": "2026-11-10",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Deck the halls. Then the rooftop.",
+    "preheader": "Holiday Weekend Takeover: one-fifth off, December 18 to January 3.",
+    "body": "Celebrate the season with the Holiday Weekend Takeover — take one-fifth off your two-night stay from Dec. 18 through Jan. 3.\n\nMembers also rack up 3x points on holiday stays booked by Dec 15.\n\nOur concierge is on call 24/7 and every guest enjoys complimentary valet.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

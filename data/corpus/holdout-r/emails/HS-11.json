@@ -1,0 +1,29 @@
+{
+  "id": "HS-11",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Early-flight travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Park, Sleep & Fly",
+    "sendDate": "2026-11-18",
+    "bookingWindow": {
+      "start": "2026-11-18",
+      "end": "2027-03-30"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2027-03-31"
+    }
+  },
+  "email": {
+    "subject": "Early flight? Sleep here, park here.",
+    "preheader": "One night, a week of parking and the shuttle, all for $199.",
+    "body": "8 pm: Check in, five minutes from the terminal.\n9 pm: Swim a few laps. The indoor heated pool is open until 10, and the whirlpool is right next to it.\n5 am: Coffee from The Market, open 24/7.\n5:30 am: Hop on the free airport shuttle; it leaves every 30 minutes. It also runs around the clock, so no flight is too early.\n\nThat's Park, Sleep & Fly: one night in a King room, self-parking for up to 14 days, and shuttle rides both ways, for $199 plus taxes. It runs through March 31, and you can book through March 30.\n\nNo destination fee. Traveling with a pet? A $75 cleaning fee per stay applies. Need to print a boarding pass? The business center never closes.\n\nWe're an eco-friendly hotel, through and through. The building is LEED Silver certified.\n\nShuttle times: https://courtyard.example/riverton-airport/shuttle\nBook the package: https://courtyard.example/riverton-airport/offers/park-sleep-fly\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

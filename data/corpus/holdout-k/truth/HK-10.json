@@ -1,0 +1,53 @@
+{
+  "emailId": "HK-10",
+  "planted": [
+    {
+      "id": "HK-10-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "at least 7 days ahead",
+          "occurrence": 1
+        }
+      ],
+      "note": "The Advance Purchase Saver (SRC-OFF-CYA-ADVANCE) requires booking 14 or more days ahead."
+    },
+    {
+      "id": "HK-10-m2",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "free cancellation",
+          "occurrence": 1
+        }
+      ],
+      "note": "The Advance Purchase Saver (SRC-OFF-CYA-ADVANCE) is prepaid and non-refundable."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "Advance Purchase Saver",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$134 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

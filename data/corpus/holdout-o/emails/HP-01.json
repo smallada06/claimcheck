@@ -1,0 +1,29 @@
+{
+  "id": "HP-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton holiday leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Weekend Takeover",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-20"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "The holidays, turned all the way up",
+    "preheader": "Twenty percent off two nights or more, Dec 18 – Jan 3.",
+    "body": "Your holiday plans just got louder.\n\nThe Holiday Weekend Takeover is on for stays from December 18 to January 3. Twenty percent comes off the Best Available Rate, and there's a cocktail for each of you the moment you walk in. Even a single night qualifies, so there's no excuse.\n\nDays belong to the heated pool on the roof, which stays open all winter. Nights belong to the W Lounge, where DJs spin seven nights a week. Recover over eggs and coffee at The Bistro, then let the Whatever/Whenever desk sort dinner tables, gifts and every last-minute ask, around the clock.\n\nWi-Fi is on us everywhere in the building, and your rooms got a full refresh this year.\n\nLock it in by December 20: https://w-hotels.example/riverton/offers/holiday-weekend-takeover\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

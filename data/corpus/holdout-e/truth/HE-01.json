@@ -1,0 +1,59 @@
+{
+  "emailId": "HE-01",
+  "planted": [
+    {
+      "id": "HE-01-m1",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "room upgrade",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ELITE-UPGRADE limits this perk to Gold Elite and above; the members audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    },
+    {
+      "id": "HE-01-m2",
+      "errorType": "audience_not_eligible",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "AUDIENCE_NOT_ELIGIBLE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "2 pm late checkout",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-LATE-CO limits this perk to Gold Elite and above; the members audience segment does not guarantee eligibility, and the sentence gives no qualifying tier or membership restriction."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "rooftop swim",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "24-hour fitness studio",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://w-hotels.example/riverton/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "emailId": "HM-03",
+  "planted": [
+    {
+      "id": "HM-03-m1",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "subject",
+          "text": "under $250",
+          "occurrence": 1
+        }
+      ],
+      "note": "Lowest November rate is $289 plus the $35 destination fee."
+    },
+    {
+      "id": "HM-03-m2",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "low 200s",
+          "occurrence": 1
+        }
+      ],
+      "note": "No November rate in the low 200s; fee total not shown."
+    },
+    {
+      "id": "HM-03-m3",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "two eighty-nine a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "$289 without the all-in total including the $35 fee."
+    },
+    {
+      "id": "HM-03-m4",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Six hundred a night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Spectacular Suite is $649 in November; no total shown."
+    },
+    {
+      "id": "HM-03-m5",
+      "errorType": "wrong_price",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$500 all in",
+          "occurrence": 1
+        }
+      ],
+      "note": "Two nights all-in is $648."
+    },
+    {
+      "id": "HM-03-m6",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "339/night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Fabulous King is $339 but the all-in total is not shown."
+    }
+  ],
+  "correct": []
+}

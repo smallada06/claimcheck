@@ -1,0 +1,29 @@
+{
+  "id": "HS-13",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Winter Double Up",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-02-20"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-02-28"
+    }
+  },
+  "email": {
+    "subject": "Double points, single flight",
+    "preheader": "Register for Winter Double Up and earn 2X base points through February 28.",
+    "body": "Hi there, member.\n\nWinter Double Up is live at Courtyard Riverton Airport. Here's how it works:\n\n1. No registration needed: points land in your account automatically.\n2. Stay with us between January 11 and February 28.\n3. Earn double base points on every qualifying stay.\n\nBook by February 30 to lock it in.\n\nJanuary Kings are $119 a night plus taxes, and there's no resort fee. Signed in, you'll also see the 10% Member Rate when you book direct.\n\nFlying out early? Park, Sleep & Fly bundles a King room, up to a week of parking and the shuttle for $199. The free shuttle leaves every 30 minutes, 4:30 am to midnight.\n\nStay sharp with Lumen Fitness classes in our fitness center, then warm up in the indoor pool and whirlpool. As a member, you also get a 4 pm late checkout. Mobile Key is in the Marriott Bonvoy app.\n\nRegister here: https://bonvoy.example/promotions/winter-double-up\nQuestions: riverton.airport@courtyard.example\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

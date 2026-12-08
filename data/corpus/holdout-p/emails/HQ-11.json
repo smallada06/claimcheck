@@ -1,0 +1,29 @@
+{
+  "id": "HQ-11",
+  "kind": "control",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Riverton business and leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Extended Stay Saver",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-17",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "In town for a few days? Three nights for the price of two",
+    "preheader": "Extended Stay Saver at Courtyard Riverton Downtown, for stays through Dec 20.",
+    "body": "If your project, conference or visit runs longer than a night or two, here's a simple way to save.\n\nWith Extended Stay Saver, book three consecutive nights and pay for two; the lowest-priced night is free. Book by December 15 for stays through December 20.\n\nDriving? Park & Stay gives you free self-parking when you stay two nights or more, so a three-night trip is covered.\n\nNovember rates, before taxes:\nKing: $159\nTwo Queens: $169\nKing Suite: $219\n\nThere's no destination or resort fee here.\n\nAround the hotel you'll find a 24-hour fitness center, a business center that's open all hours with printing, and three meeting rooms for groups of up to 60. Our guest rooms and The Bistro were renovated in 2019. The Riverton Convention Center is seven minutes away on foot, and the airport about 20 minutes by car.\n\nQuestions before you book? Email riverton.downtown@courtyard.example.\n\nDetails: https://courtyard.example/riverton-downtown/offers/park-and-stay\nBook: https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "emailId": "V2-06",
+  "planted": [
+    {
+      "id": "V2-06-m1",
+      "errorType": "unresolved_placeholder",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "UNRESOLVED_PLACEHOLDER",
+      "spans": [
+        {
+          "part": "body",
+          "text": "[NEEDS SOURCE: December King rate]",
+          "occurrence": 1
+        }
+      ],
+      "note": "The drafter correctly refused to guess the unset December rate; the placeholder must be resolved before sending."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "preheader",
+      "text": "Work Week Ready",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "claimType": "offer",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "fitness center",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/offers/work-week-ready",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

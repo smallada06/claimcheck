@@ -1,0 +1,145 @@
+{
+  "emailId": "HR-13",
+  "planted": [
+    {
+      "id": "HR-13-m1",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the indoor heated pool is open until midnight",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYA: indoor heated pool open 6 am - 10 pm."
+    },
+    {
+      "id": "HR-13-m2",
+      "errorType": "partner_agreement_expired",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "EXPIRED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Morning classes by Lumen Fitness run in the gym on weekends",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-RGT-CYA-LUMEN-FITNESS ended 2026-09-30 and is retired."
+    },
+    {
+      "id": "HR-13-m3",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://riverton-roadtrips.example/courtyard-airport",
+          "occurrence": 1
+        }
+      ],
+      "note": "riverton-roadtrips.example is an unknown domain, not in the approved link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Pets stay with you",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "preheader",
+      "text": "a $75 cleaning fee",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "One $75 cleaning fee covers the whole stay, not each night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "$124 for a King",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$134 for Two Queens",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Outdoor parking is $12 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "six charging stations, paid by use",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the fitness center itself never closes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The Market sells snacks around the clock",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Breakfast at The Bistro is available to buy each morning",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Wi-Fi is free",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Mobile Key lets you skip the desk",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The 24-hour business center prints boarding passes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The free shuttle reaches the terminal in about five minutes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "riverton.airport@courtyard.example",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

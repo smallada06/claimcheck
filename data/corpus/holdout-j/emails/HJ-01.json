@@ -1,0 +1,29 @@
+{
+  "id": "HJ-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "November hotel stays",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-13",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "November at W Riverton",
+    "preheader": "A rooftop swim and a Wonderful King stay.",
+    "body": "Make room for Riverton nights. Our heated rooftop pool is open to hotel guests. A Wonderful King is $279 per night — $314 total per night including the $35 nightly destination fee. Book at https://w-hotels.example/riverton/book.\n\nW Riverton · 100 Harbor Street, Riverton, IN 46000\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

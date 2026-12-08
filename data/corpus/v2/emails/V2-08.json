@@ -1,0 +1,31 @@
+{
+  "id": "V2-08",
+  "kind": "planted",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "offerIntent": "November business stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-25"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Your November work trip, sorted",
+    "preheader": "King and Two Queens rooms in downtown Riverton.",
+    "body": "Heading to Riverton for work this month? We've got you covered.\n\nKing rooms are $159 per night, and Two Queens rooms are $169 per night.\n\nStart the day at The Bistro, then grab your laptop and go — free Wi-Fi is included in every room. Our free airport shuttle will get you to your first meeting on time.\n\nReserve at https://courtyard.example/riverton-downtown/offers/november-business-saver\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  },
+  "previousEmail": {
+    "subject": "Your November work trip, sorted",
+    "preheader": "King and Two Queens rooms in downtown Riverton.",
+    "body": "Heading to Riverton for work this month? We've got you covered.\n\nKing rooms are $159 per night, and Two Queens rooms are $169 per night.\n\nStart the day at The Bistro, then grab your laptop and go — free Wi-Fi is included in every room.\n\nReserve at https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

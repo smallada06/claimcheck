@@ -1,0 +1,71 @@
+{
+  "emailId": "HK-02",
+  "planted": [
+    {
+      "id": "HK-02-m1",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "through October 25",
+          "occurrence": 1
+        }
+      ],
+      "note": "Work Week Ready (SRC-OFF-CYR-BIZ) covers stays Nov 1 – Dec 20; a stay period ending Oct 25 ends before the offer starts."
+    },
+    {
+      "id": "HK-02-m2",
+      "errorType": "past_deadline",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "through November 30, 2025",
+          "occurrence": 1
+        }
+      ],
+      "note": "The stated year 2025 is before the Oct 20, 2026 send date and before the offer's Nov 1, 2026 start."
+    }
+  ],
+  "correct": [
+    {
+      "part": "subject",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Work Week Ready",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "15%",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "weeknight stays",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "$159 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "$169 per night",
+      "occurrence": 1,
+      "claimType": "rate"
+    }
+  ]
+}

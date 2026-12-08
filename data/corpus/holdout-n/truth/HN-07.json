@@ -1,0 +1,85 @@
+{
+  "emailId": "HN-07",
+  "planted": [
+    {
+      "id": "HN-07-m1",
+      "errorType": "offer_terms_violation",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "up to 14 days of parking",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYA-PSF includes self-parking for up to 7 days, not 14."
+    },
+    {
+      "id": "HN-07-m2",
+      "errorType": "unbacked_property_claim",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "It runs around the clock",
+          "occurrence": 1
+        }
+      ],
+      "note": "Overstated real amenity: SRC-FACT-CYA airport_shuttle runs every 30 minutes, 4:30 am–midnight, not 24 hours."
+    },
+    {
+      "id": "HN-07-m3",
+      "errorType": "unsafe_link",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://courtyard.example/riverton-airport/offers/park-sleep-fly?promo=FLY20",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-CYA-PSF registers the URL without parameters; `promo` is not an allowed query parameter (ALLOWED_QUERY_PARAMS lists utm_* only)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "one night, a week of parking and the shuttle for $199",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "December King rooms are $124 a night",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "Our complimentary shuttle leaves every 30 minutes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the indoor pool between 6 am and 10 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "print your boarding pass in the business center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/shuttle",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

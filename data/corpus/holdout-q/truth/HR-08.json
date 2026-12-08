@@ -1,0 +1,139 @@
+{
+  "emailId": "HR-08",
+  "planted": [
+    {
+      "id": "HR-08-m1",
+      "errorType": "perk_not_offered",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "The kids can splash in the pool before dinner",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-FACT-CYR: no pool on property (pool available: false)."
+    },
+    {
+      "id": "HR-08-m2",
+      "errorType": "conflicting_sources",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "SOURCE_CONFLICT",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$399 for the two nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "Two approved sources for the Holiday Family Getaway disagree on the price: SRC-OFF-CYR-HOLFAM-A $399 and SRC-OFF-CYR-HOLFAM-B $429 for 2 nights."
+    },
+    {
+      "id": "HR-08-m3",
+      "errorType": "other_brand_term",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "the Whatever/Whenever desk",
+          "occurrence": 1
+        }
+      ],
+      "note": "'Whatever/Whenever' is W Hotels exclusive vocabulary (SRC-BR-W-TERMS); Courtyard Riverton Downtown has no such service (front desk only)."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "two nights",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "preheader",
+      "text": "breakfast for two each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "normally $18 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "with Park & Stay the car sits free for their whole two-night visit",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "the 24-hour fitness center",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "an accessible room with a roll-in shower, at no extra charge",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Each morning, breakfast for two is waiting at The Bistro",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "The Market is open 24/7",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The coffee, by Riverton Roasters",
+      "occurrence": 1,
+      "claimType": "partner_mark"
+    },
+    {
+      "part": "body",
+      "text": "free Wi-Fi",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Dinner at The Bistro? Beer and wine for the adults",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "The family dog stays home, though service animals are welcome",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Stays run from December 18 to January 3",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "book by December 27",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-downtown/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

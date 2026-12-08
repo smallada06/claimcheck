@@ -1,0 +1,29 @@
+{
+  "id": "HI-06",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Holiday pop-up and winter preview",
+    "sendDate": "2026-11-15",
+    "bookingWindow": {
+      "start": "2026-11-15",
+      "end": "2026-12-10"
+    },
+    "stayWindow": {
+      "start": "2026-12-05",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Winter pop-up preview at W Riverton",
+    "preheader": "Holiday style, heated rooftop pool, and fresh design.",
+    "body": "Get ahead of the holiday rush in Riverton. Settle into bold luxury with views across the harbor.\n\nThis season brings an exclusive holiday pop-up by Atelier Sol to our lobby living room, featuring curated winter gifts and local designer goods. Fuel your morning with artisan coffee by Riverton Roasters before unwinding at the heated rooftop pool. Soak in the tournament season atmosphere on the WET Deck and enjoy luxury bath amenities by Maison Verde in every room.\n\nExplore the scene: https://w-hotels.example/riverton\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

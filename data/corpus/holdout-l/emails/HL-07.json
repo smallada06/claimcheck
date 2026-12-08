@@ -1,0 +1,29 @@
+{
+  "id": "HL-07",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Airport travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Advance Purchase Saver",
+    "sendDate": "2026-11-06",
+    "bookingWindow": {
+      "start": "2026-11-06",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-20",
+      "end": "2026-11-30"
+    }
+  },
+  "email": {
+    "subject": "Plan ahead, then take it easy",
+    "preheader": "An airport stay with a little less to arrange.",
+    "body": "Advance Purchase Saver gives you 15% off when booked at least 14 days ahead; this rate is prepaid and non-refundable. Save $49 per night on a King room with Advance Purchase Saver. Or choose a room at $62 per person.\n\nOur award-winning hotel is Riverton’s No. 1 airport stay, with a complimentary airport shuttle. Ask us about arrivals at riverton.airport@courtyard.example.\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

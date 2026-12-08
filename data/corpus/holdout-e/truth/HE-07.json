@@ -1,0 +1,42 @@
+{
+  "emailId": "HE-07",
+  "planted": [],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "shuttle",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "$124 per night",
+      "claimType": "rate",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "complimentary shuttle runs to and from Riverton International Airport every 30 minutes from 4:30 am to midnight",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "room upgrade",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "2 pm late checkout",
+      "claimType": "loyalty_perk",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "claimType": "link",
+      "occurrence": 1
+    }
+  ]
+}

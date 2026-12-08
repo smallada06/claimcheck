@@ -1,0 +1,30 @@
+{
+  "id": "HP-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Gold Elite and above, January",
+    "audienceSegment": {
+      "kind": "min_tier",
+      "minTier": "Gold"
+    },
+    "offerIntent": "Winter Double Up for elite members",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-01-30"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-01-31"
+    }
+  },
+  "email": {
+    "subject": "Your January, upgraded",
+    "preheader": "Elite perks, Winter Double Up and a suite worth the trip.",
+    "body": "You've earned the good stuff. Here's January.\n\nRegister for Winter Double Up and every stay from January 11 triples your base points: https://bonvoy.example/promotions/winter-double-up\n\nAt Gold Elite and above, your room gets an upgrade at check-in when one is free, and a welcome gift of bonus points is waiting when you arrive. Gold members also collect a 25% bonus on base points, every stay. Your tier also unlocks a 4 pm late checkout.\n\nPlatinum Elite members and above wake up to complimentary breakfast.\n\nRooms: a Wonderful King is $259 a night in January, $294 with the $35 destination fee, plus taxes. Want space? The Spectacular Suite is $589 a night, or $624 with the destination fee, plus taxes. And yes, the Black Friday Flash Sale still takes 30% off January stays.\n\nAll your benefits: https://bonvoy.example/elite-benefits\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

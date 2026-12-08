@@ -1,0 +1,26 @@
+{
+  "id": "HO-01",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, Riverton metro",
+    "offerIntent": "November weekend rooms",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-07",
+      "end": "2026-11-22"
+    }
+  },
+  "email": {
+    "subject": "Your Riverton weekend is calling",
+    "preheader": "Rooms at 289 USD per night, plus a $35 destination charge.",
+    "body": "This is your sign to book the weekend. Our Wonderful King rooms go for 289 USD per night (a $35 per-night destination charge applies at checkout).\n\nSpend Saturday at the pool, Sunday at the spa, and every night at the W Lounge.\n\nMembers, enjoy Wifi on the house and late check-out when available.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

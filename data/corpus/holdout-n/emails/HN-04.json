@@ -1,0 +1,29 @@
+{
+  "id": "HN-04",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers to downtown Riverton",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Work Week Ready",
+    "sendDate": "2026-11-17",
+    "bookingWindow": {
+      "start": "2026-11-17",
+      "end": "2026-12-15"
+    },
+    "stayWindow": {
+      "start": "2026-11-22",
+      "end": "2026-12-20"
+    }
+  },
+  "email": {
+    "subject": "Your weekday base downtown",
+    "preheader": "Save 15% on Sunday–Thursday nights with Work Week Ready.",
+    "body": "Heading downtown for work? Work Week Ready trims 15% off every night you stay, weekends included, so a longer trip costs less.\n\nWe're a two-minute stroll from the convention center, so you can skip the cab line. Need to print a deck at midnight? The business center is open 24 hours. Hosting a client session? Our three meeting rooms seat up to 60.\n\nWhen the workday wraps, unwind on our rooftop terrace by the fire pits. Wi-Fi is free throughout the hotel, and Marriott Bonvoy members earn 1,000 bonus points per stay.\n\nOffer details: https://courtyard.example/riverton-downtown/offers/work-week-ready\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

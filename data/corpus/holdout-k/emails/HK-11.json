@@ -1,0 +1,29 @@
+{
+  "id": "HK-11",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Marriott Bonvoy members in the Riverton area",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Black Friday sale",
+    "sendDate": "2026-11-27",
+    "bookingWindow": {
+      "start": "2026-11-27",
+      "end": "2026-12-01"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2027-03-31"
+    }
+  },
+  "email": {
+    "subject": "Black Friday at W Riverton",
+    "preheader": "Winter weekends, booked early.",
+    "body": "Black Friday Flash Sale: 30% off stays December through March, with no blackout dates.\n\nRates are prepaid and non-refundable.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

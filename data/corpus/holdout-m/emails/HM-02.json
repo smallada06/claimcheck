@@ -1,0 +1,29 @@
+{
+  "id": "HM-02",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekday stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "A smarter work week downtown",
+    "preheader": "Everything you need between meetings.",
+    "body": "King rooms are $159 per night this November.\n\nStart the morning with a few laps, then let our team park your car at the door. After a long day, order dinner straight to your room or book a massage downstairs.\n\nTraveling with your dog? Four-legged guests are always welcome.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

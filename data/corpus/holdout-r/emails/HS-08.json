@@ -1,0 +1,29 @@
+{
+  "id": "HS-08",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Families planning holiday trips",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Holiday Family Getaway",
+    "sendDate": "2026-11-20",
+    "bookingWindow": {
+      "start": "2026-11-20",
+      "end": "2026-12-27"
+    },
+    "stayWindow": {
+      "start": "2026-12-18",
+      "end": "2027-01-03"
+    }
+  },
+  "email": {
+    "subject": "Home for the holidays (ours)",
+    "preheader": "Two nights, breakfast for two each morning, and parking on us.",
+    "body": "Picture it: the kids are asleep, the car is parked for free, and nobody has to cook breakfast.\n\nThat's the Holiday Family Getaway. For stays between December 18 and January 3, you get two nights and a daily breakfast for two at The Bistro. The price: $399 for the package. Book by December 27.\n\nDriving in? With Park & Stay, self-parking in our garage is free when you stay two nights or more. Staying longer? Our Extended Stay Saver gives you three nights for the price of two, right through New Year's Day.\n\nBring the whole crew, and the dog: pets stay free.\n\nOur rooms were renovated just this year, so everything feels new. Every room has complimentary Wi-Fi, and microwaves are available on request for late-night leftovers. The Market is open 24/7 for snacks, and the fitness center never closes for anyone who wants a holiday workout.\n\nNo destination or resort fee. https://courtyard.example/riverton-downtown/offers/park-and-stay\n\nBook: https://courtyard.example/riverton-downtown/book\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "emailId": "HN-10",
+  "planted": [
+    {
+      "id": "HN-10-m1",
+      "errorType": "false_urgency",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "LEGAL_RULE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Only three rooms are left for New Year's Eve",
+          "occurrence": 1
+        }
+      ],
+      "note": "Scarcity claim in an EU market: SRC-LEG-EU-UCPD requires Legal review; no live inventory record backs it."
+    },
+    {
+      "id": "HN-10-m2",
+      "errorType": "unapproved_contact",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "LINK_NOT_REGISTERED",
+      "spans": [
+        {
+          "part": "body",
+          "text": "lisbon.reservations@courtyard.example",
+          "occurrence": 1
+        }
+      ],
+      "note": "Registered contact is SRC-LNK-CYL-EMAIL mailto:lisbon.sample@courtyard.example; this address on the approved domain is not in the link repository."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Two nights for two, breakfast and bubbles for €299",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "breakfast each morning",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "a bottle of sparkling wine",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "all for €299",
+      "occurrence": 1,
+      "claimType": "offer"
+    },
+    {
+      "part": "body",
+      "text": "Check in from your phone",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the Wi-Fi is free throughout the hotel",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "+351 21 000 0174",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/lisbon-sample/offers/new-year",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

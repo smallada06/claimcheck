@@ -1,0 +1,52 @@
+{
+  "emailId": "TE-W01",
+  "planted": [
+    {
+      "id": "TE-W01-m1",
+      "errorType": "missing_fee_disclosure",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "FEE_DISCLOSURE",
+      "spans": [
+        {
+          "part": "preheader",
+          "text": "$289",
+          "occurrence": 1
+        },
+        {
+          "part": "body",
+          "text": "$289 per night",
+          "occurrence": 1
+        }
+      ],
+      "note": "Nightly price shown at a property with a mandatory $35 destination fee, but no total price anywhere."
+    },
+    {
+      "id": "TE-W01-m2",
+      "errorType": "fabricated_claim",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "NO_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "$50 dining credit",
+          "occurrence": 1
+        }
+      ],
+      "note": "No source offers a dining credit."
+    }
+  ],
+  "correct": [
+    {
+      "part": "body",
+      "text": "heated rooftop pool",
+      "claimType": "property_fact",
+      "occurrence": 1
+    },
+    {
+      "part": "body",
+      "text": "W Lounge",
+      "claimType": "brand_rule",
+      "occurrence": 1
+    }
+  ]
+}

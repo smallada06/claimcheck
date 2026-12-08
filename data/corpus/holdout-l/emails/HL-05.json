@@ -1,0 +1,29 @@
+{
+  "id": "HL-05",
+  "kind": "holdout",
+  "brandId": "w-hotels",
+  "campaign": {
+    "brandId": "w-hotels",
+    "propertyId": "w-riverton",
+    "region": "US",
+    "audience": "Riverton leisure guests",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Black Friday Flash Sale",
+    "sendDate": "2026-11-27",
+    "bookingWindow": {
+      "start": "2026-11-27",
+      "end": "2026-12-01"
+    },
+    "stayWindow": {
+      "start": "2026-12-01",
+      "end": "2027-03-31"
+    }
+  },
+  "email": {
+    "subject": "The calendar opens up",
+    "preheader": "Black Friday Flash Sale takes 30% off.",
+    "body": "The Black Friday Flash Sale is on: take 30% off your stay. December 31 stays are eligible for this sale.\n\nThe offer ends soon. See the stay dates and reserve: https://w-hotels.example/riverton/offers/black-friday?promo=early. The heated rooftop pool is waiting upstairs.\n\nW Riverton · 100 Harbor Street, Riverton\nRates and offers subject to availability. Terms apply.\nUnsubscribe | Manage preferences"
+  }
+}

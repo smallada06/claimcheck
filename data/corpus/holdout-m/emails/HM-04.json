@@ -1,0 +1,29 @@
+{
+  "id": "HM-04",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-downtown",
+    "region": "US",
+    "audience": "Business travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "November weekday stays",
+    "sendDate": "2026-10-20",
+    "bookingWindow": {
+      "start": "2026-10-20",
+      "end": "2026-11-20"
+    },
+    "stayWindow": {
+      "start": "2026-11-02",
+      "end": "2026-11-20"
+    }
+  },
+  "email": {
+    "subject": "More points for your November stays",
+    "preheader": "Members earn faster this month.",
+    "body": "Marriott Bonvoy members pocket triple points on every weekday stay this November, plus a 5,000-point welcome bonus.\n\nMembers also take 15 percent off our best available rate, and your points never expire.\n\nEvery member gets a guaranteed 4 pm checkout.\n\nKing rooms are $159 per night.\n\nCourtyard Riverton Downtown · 250 Market Avenue, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}

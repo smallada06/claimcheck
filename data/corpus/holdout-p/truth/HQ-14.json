@@ -1,0 +1,133 @@
+{
+  "emailId": "HQ-14",
+  "planted": [
+    {
+      "id": "HQ-14-m1",
+      "errorType": "stay_dates_outside_window",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "CONTRADICTS_SOURCE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "January 4",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LOY-ENT-DOUBLEUP stay window starts 2027-01-11; the Feb 28 end and Feb 20 registration deadline are right."
+    },
+    {
+      "id": "HQ-14-m2",
+      "errorType": "out_of_scope_offer",
+      "expectedVerdict": "CLARIFY",
+      "expectedReason": "OUT_OF_SCOPE",
+      "spans": [
+        {
+          "part": "body",
+          "text": "Work Week Ready takes 15% off Sunday through Thursday nights",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-OFF-CYR-BIZ (Work Week Ready) is scoped to Courtyard Riverton Downtown only; its terms are quoted correctly but this is the Airport hotel."
+    },
+    {
+      "id": "HQ-14-m3",
+      "errorType": "unapproved_link",
+      "expectedVerdict": "ESCALATE",
+      "expectedReason": "UNAPPROVED_LINK",
+      "spans": [
+        {
+          "part": "body",
+          "text": "https://w-hotels.example/riverton",
+          "occurrence": 1
+        }
+      ],
+      "note": "SRC-LNK-WRV-HOME is a W Hotels link scoped to W Riverton; in a Courtyard email it is another brand's domain."
+    }
+  ],
+  "correct": [
+    {
+      "part": "preheader",
+      "text": "Winter Double Up",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "preheader",
+      "text": "Register first",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "we're part of Winter Double Up",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "registered Marriott Bonvoy members earn 2X base points",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Register any time up to February 20",
+      "occurrence": 1,
+      "claimType": "loyalty_perk"
+    },
+    {
+      "part": "body",
+      "text": "Kings are $119 a night in January",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "plus taxes",
+      "occurrence": 1,
+      "claimType": "rate"
+    },
+    {
+      "part": "body",
+      "text": "every 30 minutes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "the drive is about five minutes",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "Outdoor parking is $12 a night",
+      "occurrence": 1,
+      "claimType": "fee"
+    },
+    {
+      "part": "body",
+      "text": "beer, wine and cocktails starting at 5 pm",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "An indoor heated pool and whirlpool",
+      "occurrence": 1,
+      "claimType": "property_fact"
+    },
+    {
+      "part": "body",
+      "text": "https://bonvoy.example/promotions/winter-double-up",
+      "occurrence": 1,
+      "claimType": "link"
+    },
+    {
+      "part": "body",
+      "text": "https://courtyard.example/riverton-airport/book",
+      "occurrence": 1,
+      "claimType": "link"
+    }
+  ]
+}

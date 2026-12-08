@@ -1,0 +1,29 @@
+{
+  "id": "HR-16",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-lisbon-sample",
+    "region": "EU",
+    "audience": "Lisbon winter travelers",
+    "audienceSegment": {
+      "kind": "all_guests"
+    },
+    "offerIntent": "Winter City Break",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-02-15"
+    },
+    "stayWindow": {
+      "start": "2027-01-08",
+      "end": "2027-02-28"
+    }
+  },
+  "email": {
+    "subject": "Lisbon in winter, 15% lighter",
+    "preheader": "Winter City Break: 15% off when you stay two nights or more.",
+    "body": "Why winter? Shorter queues, softer light, and rooms from €119 a night between January and March. Prices include VAT; the city tourist tax is paid at the hotel.\n\n• Winter City Break takes 15% off stays of two nights or more, booked by 15 February.\n• Signed-in Marriott Bonvoy members save 10% with the Member Rate.\n• We're five minutes on foot from the city centre.\n• Coffee by Riverton Roasters at breakfast.\n• Rainy afternoon? Book a tile workshop with Casa Azul.\n\nFind a lower price elsewhere? Our Best Rate Guarantee means we'll match it.\n\nThe breakfast buffet is available to buy, Wi-Fi is on us, and underground parking costs €15 a night. Check in on your phone and use Mobile Key through the Marriott Bonvoy app. The airport is about twenty minutes away by car.\n\nhttps://courtyard.example/lisbon-sample/offers/winter-city-break\n\nCourtyard Lisbon Sample · 12 Rua Exemplo, Lisbon\nSubject to availability. Terms and conditions apply.\nUnsubscribe"
+  }
+}

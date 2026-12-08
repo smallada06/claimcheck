@@ -1,0 +1,29 @@
+{
+  "id": "HQ-14",
+  "kind": "holdout",
+  "brandId": "courtyard",
+  "campaign": {
+    "brandId": "courtyard",
+    "propertyId": "courtyard-riverton-airport",
+    "region": "US",
+    "audience": "Marriott Bonvoy members, frequent flyers",
+    "audienceSegment": {
+      "kind": "members"
+    },
+    "offerIntent": "Winter Double Up",
+    "sendDate": "2026-12-02",
+    "bookingWindow": {
+      "start": "2026-12-02",
+      "end": "2027-02-20"
+    },
+    "stayWindow": {
+      "start": "2027-01-11",
+      "end": "2027-02-28"
+    }
+  },
+  "email": {
+    "subject": "Double points, short drive, warm pool",
+    "preheader": "Winter Double Up is on at Courtyard Riverton Airport. Register first.",
+    "body": "Hey there, frequent flyer.\n\nGood news for your January and February trips: we're part of Winter Double Up, so registered Marriott Bonvoy members earn 2X base points on stays from January 4 through February 28. Register any time up to February 20.\n\nA few reasons to make us your airport base:\n- Kings are $119 a night in January, plus taxes\n- Our shuttle loops to the terminal every 30 minutes, and the drive is about five minutes\n- Outdoor parking is $12 a night\n- The Bistro bar pours beer, wine and cocktails starting at 5 pm\n- An indoor heated pool and whirlpool for post-flight stiffness\n\nBonus for weekday travelers: Work Week Ready takes 15% off Sunday through Thursday nights.\n\nWant a night out before you fly? Our sister W is in town: https://w-hotels.example/riverton\n\nRegister: https://bonvoy.example/promotions/winter-double-up\nBook: https://courtyard.example/riverton-airport/book\n\nCourtyard Riverton Airport · 8 Runway Drive, Riverton\nOffers subject to availability; terms and conditions apply.\nUnsubscribe | Manage preferences"
+  }
+}
